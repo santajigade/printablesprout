@@ -36,10 +36,10 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 26 | done 2026-11-25 | hindi-ginti | Hindi Ginti 1 to 20 | hindi-marathi | 3-5, 6-8 | count objects, tap the Hindi number word; verify spellings | activities category |
 | 27 | done 2026-11-26 | place-value-game | Place Value Blocks | math | 6-8 | build a number with hundreds, tens and ones blocks | activities category |
 | 28 | done 2026-11-26 | letter-recognition-game | Letter Catch | english | 3-5, 6-8 | next level canvas game: move a basket to catch the falling letter that is asked for | thanksgiving-word-search |
-| 29 | todo | even-odd-sort | Even or Odd | math | 6-8 | send numbered balls down the even or odd chute | activities category |
+| 29 | done 2026-11-30 | even-and-odd-numbers-game | Even or Odd | math | 6-8 | send numbered balls down the even or odd chute | activities category |
 | 30 | done 2026-11-22 | mini-sudoku | Mini Sudoku 4x4 | brain | 6-8, 9-10 | 4x4 picture sudoku, then number sudoku | activities category |
-| 31 | todo | sight-words | Sight Word Pop | english | 3-5, 6-8 | hear a word, pop the bubble with it; word lists from a reliable reading source | activities category |
-| 32 | todo | skip-count-hop | Skip Count Hop | math | 6-8 | a bunny hops by 2s, 5s or 10s; tap the next stone | activities category |
+| 31 | done 2026-11-30 | sight-words-game | Sight Word Pop | english | 3-5, 6-8 | hear a word, pop the bubble with it; word lists from a reliable reading source | activities category |
+| 32 | skip (too close to number-line-jump) | skip-count-hop | Skip Count Hop | math | 6-8 | a bunny hops by 2s, 5s or 10s; tap the next stone | same hop along a line and tap mechanic as Number Line Jump, whose Jumps of 10 level already skip counts |
 | 33 | todo | road-signs | Road Sign Safety | life | 6-8 | match common road and crossing signs to what they mean; facts from official road safety sources | activities category |
 | 34 | todo | spot-difference | Spot the Difference | brain | 3-5, 6-8 | tap 5 differences between two original scenes | winter-scavenger-hunt |
 | 35 | todo | months-order | Months of the Year | life | 6-8 | order the months, then answer "which month comes before" | activities category |
@@ -48,9 +48,9 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 38 | todo | marathi-ankalipi | Marathi Numbers | hindi-marathi | 3-5, 6-8 | match Devanagari digits to counts; verify digits from a reliable source | activities category |
 | 39 | done 2026-11-25 | division-share | Fair Share | math | 9-10 | share sweets equally among friends, find leftovers | activities category |
 | 40 | todo | measure-it | Longer or Shorter | math | 3-5, 6-8 | compare and order lengths and heights | activities category |
-| 41 | todo | multiplication-arrays | Array Builder | math | 9-10 | build rows and columns to show a multiplication fact | activities category |
+| 41 | skip (too close to area-builder) | multiplication-arrays | Array Builder | math | 9-10 | build rows and columns to show a multiplication fact | painting a rows by columns rectangle on a grid is the Area and Perimeter Builder mechanic |
 | 42 | todo | weather-dress-up | Dress for the Weather | life | 3-5 | pick clothes that suit sunny, rainy or snowy days | activities category |
-| 43 | todo | word-ladder | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
+| 43 | done 2026-11-30 | word-ladder-game | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
 | 44 | todo | tangram-shapes | Shape Puzzle | brain | 6-8, 9-10 | slide simple shapes into an outline | activities category |
 | 45 | done 2026-11-24 | area-builder | Area and Perimeter Builder | math | 9-10 | paint rectangles on a grid to hit a target area and perimeter; later levels ask for two shapes with the same area but different perimeters | activities category |
 | 46 | todo | logic-grid | Logic Grid Detective | brain | 9-10 | solve who-has-what puzzles from 3 to 5 clues on a 3x3, then 4x4 grid; mark yes and no cells | activities category |
