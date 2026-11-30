@@ -23,8 +23,8 @@ The daily learning games run (3 games a day since 2026-11-25, at least 1 a big g
 
 ## Writing rules (follow every time)
 
-1. **Volume: 4 printables per day, never more** (one run daily at 6 AM IST; was 3 from 2026-11-16, raised to 4 on 2026-11-24 at the owner's request; the cap exists to avoid scaled content risk). Publishing fewer is better than publishing weak ones. Skip a slot rather than fill it.
-   **Focus: coloring pages and games.** At least 3 of the 4 daily printables are Coloring Pages or Activities (mazes, dot to dot, color by number, word search, bingo, spot the difference, two player games). Charts, routines and For Parents pages are at most 1 a day.
+1. **Volume: 2 printables per day, never more** (one run daily at 6 AM IST; was 3 from 2026-11-16, 4 from 2026-11-24, cut to 2 on 2026-11-30 at the owner's request; the cap exists to avoid scaled content risk). Publishing fewer is better than publishing weak ones. Skip a slot rather than fill it.
+   **Focus: coloring pages and games.** At least 1 of the 2 daily printables, and usually both, are Coloring Pages or Activities (mazes, dot to dot, color by number, word search, bingo, spot the difference, two player games). Charts, routines and For Parents pages are at most 1 a day.
    **Color, play, level up (owner's rule, 2026-11-24): kids must love it and stay engaged.** Every Coloring Page and Activity gives kids all three:
    - **Something fun to color:** characters, animals, vehicles, scenes or game pieces with lots of parts, never just empty grids, plain lists or a bare outline.
    - **Something to do with it:** a game, a mission or tiny story ("help the penguins win the snow fort"), cut-out pieces, a hunt, a count and find, a challenge or a story to finish. Coloring pages get at least one built-in activity on the sheet (count, find, match, name, finish the scene).
