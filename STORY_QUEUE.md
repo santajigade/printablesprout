@@ -1,6 +1,6 @@
 # Story queue
 
-The daily story run takes 3 rows a day. Rules:
+The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 
 - **Mix every day:** no two stories with the same theme on one day, and at least 1 original story (with the name swap). Holiday rows go first when the holiday is 3 to 30 days away.
 - **Classics** (`classic: <source>`) are retold in our own words from public domain tales only (published before 1929, or traditional folk tales). Never use film versions, their songs, character designs or added characters. Set `type: "classic"` and `retoldFrom`.

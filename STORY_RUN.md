@@ -1,12 +1,12 @@
-# Story run (scheduled daily: 3 stories)
+# Story run (scheduled daily: 2 stories, cut from 3 on 2026-12-01)
 
 Read `CLAUDE.md` first: the **Story rules** and the style, facts and "no dashes" rules apply to every story.
 
 ## 1. Set up
 Attach `santajigade/printablesprout` with push access and clone it (`git clone --depth 30`), then `npm ci`. Python needs `playwright`, `pyyaml`, `kokoro-onnx` and `soundfile` (`pip install ... --break-system-packages` if missing).
 
-## 2. Pick 3 topics
-From `STORY_QUEUE.md` take 3 `todo` rows: holiday rows first when the holiday is 3 to 30 days away, then from the top. Never two of the same theme on one day, and at least 1 `original`. For each, run `python3 scripts/dupes.py "<title>"` and look in `src/content/stories/`; skip anything already covered.
+## 2. Pick 2 topics
+From `STORY_QUEUE.md` take 2 `todo` rows: holiday rows first when the holiday is 3 to 30 days away, then from the top. Never two of the same theme on one day, and at least 1 `original`. For each, run `python3 scripts/dupes.py "<title>"` and look in `src/content/stories/`; skip anything already covered.
 
 ## 3. Research (only where facts appear)
 - Classics: read the public domain source text (for example Project Gutenberg) so the retelling follows the real tale. Retell it in your own words, kinder for small children where the original is harsh. Never borrow from film versions.
