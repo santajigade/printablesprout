@@ -37,7 +37,7 @@ export const CATEGORIES = [
 // Occasions drive the seasonal banner and the /holiday/ hub pages.
 // `next` = the next date of the occasion (update yearly, the daily run checks this).
 export const OCCASIONS = [
-  { name: 'Thanksgiving', slug: 'thanksgiving', next: '2026-11-26', label: 'Thanksgiving is Thursday, November 26' },
+  { name: 'Thanksgiving', slug: 'thanksgiving', next: '2027-11-25', label: 'Thanksgiving is Thursday, November 25' },
   { name: 'Christmas', slug: 'christmas', next: '2026-12-25', label: 'Christmas is Friday, December 25' },
   { name: 'Winter', slug: 'winter', next: '2026-12-21', label: 'Winter break activities' },
   { name: 'New Year', slug: 'new-year', next: '2027-01-01', label: 'New Year is Friday, January 1' },

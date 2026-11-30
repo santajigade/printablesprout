@@ -46,11 +46,11 @@ The daily run takes topics from this table. Rules:
 | 34 | todo | easter-bingo | Activities | easter | easter bingo printable | Four cards plus caller sheet |
 | 35 | todo | earth-day-coloring-page | Coloring Pages | earth-day | earth day coloring page | Planet and recycling icons with EPA tips |
 | 36 | todo | recycling-sorting-game | Activities | earth-day | recycling sorting game printable | Cut and sort cards using EPA recycling basics |
-| 37 | todo | garden-planting-chart-for-kids | Activities |  | kids garden chart printable | Seed to sprout tracker with drawing boxes |
-| 38 | todo | flower-coloring-page | Coloring Pages |  | flower coloring page | Flower parts labels for early science |
+| 37 | done 2026-11-29 | garden-planting-chart-for-kids | Activities |  | kids garden chart printable | Built as a bean sprout race: two named beans in window bags, day boxes for crack, root, shoot, leaves; plant maze challenge version |
+| 38 | done 2026-11-29 | flower-coloring-page | Coloring Pages |  | flower coloring page | Flower parts labels for early science |
 | 39 | todo | end-of-school-year-memory-page | Activities |  | end of school year memory book | One page memory sheet with editable grade |
 | 40 | done 2026-11-24 | ocean-animals-coloring-page | Coloring Pages |  | ocean coloring page | Fish, turtle and whale with NOAA ocean facts |
-| 41 | todo | camping-coloring-page | Coloring Pages |  | camping coloring page | Tent and campfire scene with safety tips link |
+| 41 | done 2026-11-29 | camping-coloring-page | Coloring Pages |  | camping coloring page | Tent and campfire scene with safety tips link |
 | 42 | todo | fourth-of-july-coloring-page | Coloring Pages |  | fourth of july coloring page | Fireworks and flag shapes, safety note |
 | 43 | done 2026-11-25 | road-trip-bingo | Activities |  | road trip bingo printable | Four cards with car window sights |
 | 44 | todo | back-to-school-all-about-me | Activities | back-to-school | all about me back to school | Editable grade and name, favorites boxes |
@@ -67,7 +67,7 @@ The daily run takes topics from this table. Rules:
 | 55 | todo | alphabet-tracing-practice | Activities |  | alphabet tracing printable | Upper and lower case with picture for each letter |
 | 56 | done 2026-11-25 | number-tracing-1-to-10 | Activities |  | number tracing printable | Count and color objects for each number |
 | 57 | done 2026-11-25 | shapes-coloring-page | Coloring Pages |  | shapes coloring page | Shape names and sides to count |
-| 58 | todo | birthday-coloring-page | Coloring Pages |  | birthday coloring page | Editable name and age on a cake to color |
+| 58 | done 2026-11-29 | birthday-coloring-page | Coloring Pages |  | birthday coloring page | Editable name and age on a cake to color |
 | 59 | done 2026-11-17 | turkey-color-by-number | Activities | thanksgiving | turkey color by number | Numbered shapes that work with tap to fill online, color key on the sheet |
 | 60 | done 2026-11-17 | thanksgiving-word-search | Activities | thanksgiving | thanksgiving word search printable | Big letters, circle words online with the pen, answer key version |
 | 61 | skip | christmas-maze | Activities | christmas | christmas maze printable | Easy and hard versions on one page, solve online with the pen |
