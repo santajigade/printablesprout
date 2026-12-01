@@ -115,3 +115,5 @@ The daily run takes topics from this table. Rules:
 | 103 | todo | summer-bucket-list-for-kids | For Parents |  | summer bucket list printable | Editable checklist, ideas by age |
 | 104 | todo | school-supply-checklist | For Parents | back-to-school | school supply checklist printable | Editable list by grade band |
 | 105 | todo | trick-or-treat-safety-checklist | For Parents | halloween | trick or treat safety checklist | Checklist built from official safety guidance |
+| 106 | done 2026-12-01 | christmas-i-spy | Activities | christmas | christmas i spy printable | Sleigh sack spilled rescue: count 8 kinds into boxes, find the hidden smiling star, add a total; easy 5 kinds version for preschool and answer key |
+| 107 | done 2026-12-01 | elf-coloring-page | Coloring Pages | christmas | elf coloring page | Original elf toy workshop: find and tick toys, fix the train missing a wheel, block letter word puzzle; Invent a Toy version; parent toy safety check from CPSC and AAP |
