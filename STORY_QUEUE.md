@@ -12,7 +12,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 1 | done 2026-11-25 | the-tortoise-and-the-hare | Classic Tales | classic: Aesop's Fables | Early reader | Slow and steady wins; talk about not giving up |
 | 2 | done 2026-11-26 | the-lion-and-the-mouse | Classic Tales | classic: Aesop's Fables | Read aloud | Small friends can help in big ways |
 | 3 | done 2026-11-30 | the-ant-and-the-grasshopper | Classic Tales | classic: Aesop's Fables | Early reader | Planning ahead and hard work |
-| 4 | todo | the-boy-who-cried-wolf | Classic Tales | classic: Aesop's Fables | Early reader | Why telling the truth matters |
+| 4 | done 2026-12-01 | the-boy-who-cried-wolf | Classic Tales | classic: Aesop's Fables | Early reader | Why telling the truth matters |
 | 5 | todo | the-crow-and-the-pitcher | Classic Tales | classic: Aesop's Fables | Read aloud | Thinking smart to solve a problem, with a water and pebbles try-it activity |
 | 6 | todo | the-town-mouse-and-the-country-mouse | Classic Tales | classic: Aesop's Fables | Early reader | Being happy with what you have |
 | 7 | todo | the-north-wind-and-the-sun | Classic Tales | classic: Aesop's Fables | Early reader | Kindness works better than force |
@@ -33,7 +33,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 22 | todo | how-the-elephant-got-its-trunk | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Curiosity and asking questions |
 | 23 | todo | how-the-camel-got-its-hump | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Why everyone should help with the work |
 | 24 | todo | how-the-leopard-got-its-spots | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Animal camouflage, with facts from a zoo source |
-| 25 | todo | leo-and-the-sparkly-teeth | Good Habits | original | Read aloud | Brushing twice a day, AAP tooth care facts |
+| 25 | done 2026-12-01 | leo-and-the-sparkly-teeth | Good Habits | original | Read aloud | Brushing twice a day, AAP tooth care facts |
 | 26 | todo | mia-and-the-messy-room | Good Habits | original | Early reader | Tidying up in small steps, with a cleanup game |
 | 27 | todo | sam-goes-to-bed-on-time | Good Habits | original | Read aloud | Bedtime routine, links to bedtime chart |
 | 28 | todo | rainbow-plate-day | Good Habits | original | Early reader | Trying colorful fruits and vegetables, MyPlate facts |
