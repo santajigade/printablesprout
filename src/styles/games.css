@@ -888,3 +888,69 @@
 @media (max-width: 480px) { .gk-wl-keys { grid-template-columns: repeat(7, minmax(0, 1fr)); } }
 @media (max-width: 720px) { .gk-wl-wrap { grid-template-columns: 1fr; } .gk-wl-scene { max-width: 420px; margin: 0 auto; } }
 @media (prefers-reduced-motion: reduce) { .gk-wl-flag, .gk-wl-cloud, .gk-wl-goat *, .gk-wl-tile { animation: none !important; } .gk-wl-goat { transition: none !important; } }
+
+/* Tangram Workshop */
+.gk-tg-scene { width: 100%; max-width: 760px; border-radius: 22px; overflow: hidden; border: 3px solid #2b2320; background: #fdf3dc; touch-action: none; }
+.gk-tg-scene.gk-tg-tall { max-width: 440px; }
+.gk-tg-svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
+.gk-tg-piece { cursor: grab; outline: none; transition: transform .18s ease-out; }
+.gk-tg-piece.held { cursor: grabbing; transition: none; filter: drop-shadow(0 8px 6px rgba(0,0,0,.28)); }
+.gk-tg-piece.sel polygon { stroke: #1d4ed8; stroke-width: 5; }
+.gk-tg-piece:focus-visible polygon { stroke: #1d4ed8; stroke-width: 6; }
+.gk-tg-piece.in polygon { filter: saturate(1.25) brightness(1.06); }
+.gk-tg-piece.snap polygon { animation: gk-tg-snap .35s ease-out; transform-box: fill-box; transform-origin: center; }
+.gk-tg-piece.spin polygon { animation: gk-tg-spin .25s ease-out; transform-box: fill-box; transform-origin: center; }
+.gk-tg-piece.won polygon { animation: gk-tg-snap .5s ease-out; transform-box: fill-box; transform-origin: center; }
+@keyframes gk-tg-snap { 40% { transform: scale(1.08); } 70% { transform: scale(.97); } }
+@keyframes gk-tg-spin { from { transform: rotate(-90deg) scale(.9); } }
+.gk-tg-shadow.glow polygon { fill: #ffd76a; stroke: #ffd76a; transition: fill .4s, stroke .4s; }
+.gk-tg-ghost { animation: gk-tg-pulse .8s ease-in-out infinite alternate; }
+@keyframes gk-tg-pulse { to { opacity: .35; } }
+.gk-tg-now { animation: gk-tg-pulse 1s ease-in-out infinite alternate; }
+.gk-tg-pom { transform-box: fill-box; transform-origin: 50% 100%; }
+.gk-tg-pom.yay { animation: gk-tg-yay .55s ease-out; }
+.gk-tg-pom.hmm { animation: gk-tg-hmm .6s ease-in-out; }
+@keyframes gk-tg-yay { 35% { transform: translateY(-9px) scale(1.06, .95); } 70% { transform: translateY(0) scale(.96, 1.04); } }
+@keyframes gk-tg-hmm { 30% { transform: rotate(-8deg); } 70% { transform: rotate(6deg); } }
+.gk-tg-eyes { animation: gk-tg-blink 4.5s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes gk-tg-blink { 0%, 93%, 100% { transform: scaleY(1); } 96% { transform: scaleY(.1); } }
+.gk-tg-twinkle { animation: gk-tg-pulse 1.6s ease-in-out infinite alternate; }
+.gk-tg-tools { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 12px; }
+.gk-tg-tools .gk-tool { min-height: 48px; min-width: 96px; font-size: 18px; }
+.gk-tg-tools .gk-tool:disabled { opacity: .45; cursor: default; }
+@media (prefers-reduced-motion: reduce) { .gk-tg-piece, .gk-tg-piece polygon, .gk-tg-pom, .gk-tg-eyes, .gk-tg-ghost, .gk-tg-now, .gk-tg-twinkle { animation: none !important; transition: none !important; } }
+
+/* Road Sign Town */
+.gk-rs-scene { width: 100%; max-width: 780px; border-radius: 22px; overflow: hidden; border: 3px solid #2b2320; }
+.gk-rs-svg { display: block; width: 100%; height: auto; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.gk-rs-opts { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; width: 100%; max-width: 780px; margin-top: 12px; }
+.gk-rs-card { width: 104px; height: 104px; padding: 8px; border-radius: 20px; border: 3px solid #2b2320; background: #fff8e8; box-shadow: 0 5px 0 #2b2320; cursor: grab; touch-action: none; transition: transform .12s; }
+.gk-rs-card:hover { transform: translateY(-3px); }
+.gk-rs-card.lifted { opacity: .35; }
+.gk-rs-ghost { position: fixed; z-index: 50; pointer-events: none; transform: rotate(-6deg) scale(1.08); box-shadow: 0 14px 14px rgba(0,0,0,.25); }
+.gk-rs-cardart { width: 100%; height: 100%; display: block; }
+.gk-rs-act { flex: 1 1 210px; max-width: 250px; min-height: 76px; padding: 10px 14px; border-radius: 20px; border: 3px solid #2b2320; background: #fff8e8; box-shadow: 0 5px 0 #2b2320; font: inherit; font-weight: 800; font-size: 17px; line-height: 1.25; color: #2b2320; cursor: pointer; }
+.gk-rs-act:active, .gk-rs-card:active { transform: translateY(4px); box-shadow: 0 1px 0 #2b2320; }
+.gk-rs-card:focus-visible, .gk-rs-act:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.gk-rs-zipbody { transform-box: fill-box; transform-origin: 50% 100%; }
+.gk-rs-zip.yay .gk-rs-zipbody { animation: gk-rs-hop .5s ease-out 2; }
+.gk-rs-zip.hmm .gk-rs-zipbody { animation: gk-rs-shake .5s ease-in-out; }
+@keyframes gk-rs-hop { 40% { transform: translateY(-14px) scale(1.04, .96); } 75% { transform: translateY(0) scale(.97, 1.03); } }
+@keyframes gk-rs-shake { 20% { transform: rotate(-5deg); } 50% { transform: rotate(4deg); } 80% { transform: rotate(-2deg); } }
+.gk-rs-eyes { animation: gk-rs-blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes gk-rs-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.gk-rs-pop { animation: gk-rs-pop .45s cubic-bezier(.3,1.6,.5,1); transform-box: fill-box; transform-origin: center; }
+@keyframes gk-rs-pop { from { transform: scale(.2); opacity: 0; } }
+.gk-rs-empty { animation: gk-rs-pulse 1s ease-in-out infinite alternate; }
+@keyframes gk-rs-pulse { to { opacity: .5; } }
+.gk-rs-lit { animation: gk-rs-pulse .9s ease-in-out infinite alternate; }
+.gk-rs-snow { transition: transform .35s ease-in, opacity .35s; transform-box: fill-box; transform-origin: center; }
+.gk-rs-snow.gone { transform: translateY(40px) scale(.3); opacity: 0; }
+.gk-rs-cloud { animation: gk-rs-drift 18s ease-in-out infinite alternate; }
+@keyframes gk-rs-drift { to { transform: translateX(40px); } }
+.gk-rs-flakes circle { animation: gk-rs-fall 7s linear infinite; }
+@keyframes gk-rs-fall { from { transform: translateY(-40px); } to { transform: translateY(460px); } }
+.gk-rs-kid { animation: gk-rs-bob .8s ease-in-out infinite alternate; }
+@keyframes gk-rs-bob { to { transform: translateY(-4px); } }
+@media (max-width: 480px) { .gk-rs-card { width: 92px; height: 92px; } .gk-rs-act { font-size: 16px; min-height: 66px; } }
+@media (prefers-reduced-motion: reduce) { .gk-rs-zipbody, .gk-rs-eyes, .gk-rs-pop, .gk-rs-empty, .gk-rs-lit, .gk-rs-cloud, .gk-rs-flakes circle, .gk-rs-kid { animation: none !important; } .gk-rs-zip { transition: none !important; } }

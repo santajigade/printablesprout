@@ -40,7 +40,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 30 | done 2026-11-22 | mini-sudoku | Mini Sudoku 4x4 | brain | 6-8, 9-10 | 4x4 picture sudoku, then number sudoku | activities category |
 | 31 | done 2026-11-30 | sight-words-game | Sight Word Pop | english | 3-5, 6-8 | hear a word, pop the bubble with it; word lists from a reliable reading source | activities category |
 | 32 | skip (too close to number-line-jump) | skip-count-hop | Skip Count Hop | math | 6-8 | a bunny hops by 2s, 5s or 10s; tap the next stone | same hop along a line and tap mechanic as Number Line Jump, whose Jumps of 10 level already skip counts |
-| 33 | todo | road-signs | Road Sign Safety | life | 6-8 | match common road and crossing signs to what they mean; facts from official road safety sources | activities category |
+| 33 | done 2026-12-01 | road-signs-game | Road Sign Safety | life | 6-8 | match common road and crossing signs to what they mean; facts from official road safety sources | activities category |
 | 34 | todo | spot-difference | Spot the Difference | brain | 3-5, 6-8 | tap 5 differences between two original scenes | winter-scavenger-hunt |
 | 35 | todo | months-order | Months of the Year | life | 6-8 | order the months, then answer "which month comes before" | activities category |
 | 36 | todo | compare-numbers | Greater or Less | math | 6-8 | choose >, < or = between two numbers | activities category |
@@ -51,7 +51,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 41 | skip (too close to area-builder) | multiplication-arrays | Array Builder | math | 9-10 | build rows and columns to show a multiplication fact | painting a rows by columns rectangle on a grid is the Area and Perimeter Builder mechanic |
 | 42 | todo | weather-dress-up | Dress for the Weather | life | 3-5 | pick clothes that suit sunny, rainy or snowy days | activities category |
 | 43 | done 2026-11-30 | word-ladder-game | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
-| 44 | todo | tangram-shapes | Shape Puzzle | brain | 6-8, 9-10 | slide simple shapes into an outline | activities category |
+| 44 | done 2026-12-01 | tangram-game | Shape Puzzle | brain | 6-8, 9-10 | slide simple shapes into an outline | activities category |
 | 45 | done 2026-11-24 | area-builder | Area and Perimeter Builder | math | 9-10 | paint rectangles on a grid to hit a target area and perimeter; later levels ask for two shapes with the same area but different perimeters | activities category |
 | 46 | todo | logic-grid | Logic Grid Detective | brain | 9-10 | solve who-has-what puzzles from 3 to 5 clues on a 3x3, then 4x4 grid; mark yes and no cells | activities category |
 | 47 | todo | coordinate-treasure | Treasure Map Coordinates | math | 9-10 | read clues as (x, y) points and dig on a grid to find treasure; last level uses all four quadrants | activities category |
