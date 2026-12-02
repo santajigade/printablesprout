@@ -13,7 +13,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 2 | done 2026-11-26 | the-lion-and-the-mouse | Classic Tales | classic: Aesop's Fables | Read aloud | Small friends can help in big ways |
 | 3 | done 2026-11-30 | the-ant-and-the-grasshopper | Classic Tales | classic: Aesop's Fables | Early reader | Planning ahead and hard work |
 | 4 | done 2026-12-01 | the-boy-who-cried-wolf | Classic Tales | classic: Aesop's Fables | Early reader | Why telling the truth matters |
-| 5 | todo | the-crow-and-the-pitcher | Classic Tales | classic: Aesop's Fables | Read aloud | Thinking smart to solve a problem, with a water and pebbles try-it activity |
+| 5 | done 2026-12-02 | the-crow-and-the-pitcher | Classic Tales | classic: Aesop's Fables | Read aloud | Thinking smart to solve a problem, with a water and pebbles try-it activity |
 | 6 | todo | the-town-mouse-and-the-country-mouse | Classic Tales | classic: Aesop's Fables | Early reader | Being happy with what you have |
 | 7 | todo | the-north-wind-and-the-sun | Classic Tales | classic: Aesop's Fables | Early reader | Kindness works better than force |
 | 8 | todo | the-fox-and-the-grapes | Classic Tales | classic: Aesop's Fables | Read aloud | Being honest about disappointment |
@@ -66,6 +66,6 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 55 | done 2026-11-30 | the-snowflake-who-was-different | Holiday Stories | original | Read aloud | Every snowflake is unique, NOAA facts |
 | 56 | done 2026-11-25 | the-christmas-cookie-mix-up | Holiday Stories | original | Early reader | Sharing and giving at Christmas |
 | 57 | done 2026-11-26 | the-reindeer-who-was-late | Holiday Stories | original | Early reader | Patience and teamwork (our own reindeer, no famous ones) |
-| 58 | todo | the-new-years-promise | Holiday Stories | original | Early reader | Setting a small goal for the new year |
+| 58 | done 2026-12-02 | the-new-years-promise | Holiday Stories | original | Early reader | Setting a small goal for the new year |
 | 59 | todo | the-valentines-surprise | Holiday Stories | original | Read aloud | Showing kindness to classmates |
 | 60 | todo | the-hundredth-day-party | Holiday Stories | original | Early reader | Counting to 100 at school |
