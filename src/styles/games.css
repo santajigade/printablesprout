@@ -954,3 +954,90 @@
 @keyframes gk-rs-bob { to { transform: translateY(-4px); } }
 @media (max-width: 480px) { .gk-rs-card { width: 92px; height: 92px; } .gk-rs-act { font-size: 16px; min-height: 66px; } }
 @media (prefers-reduced-motion: reduce) { .gk-rs-zipbody, .gk-rs-eyes, .gk-rs-pop, .gk-rs-empty, .gk-rs-lit, .gk-rs-cloud, .gk-rs-flakes circle, .gk-rs-kid { animation: none !important; } .gk-rs-zip { transition: none !important; } }
+
+/* Spot the Difference */
+.gk-sd-wrap { width: 100%; max-width: 900px; display: flex; flex-direction: column; gap: 12px; align-items: center; }
+.gk-sd-strip { display: block; width: 100%; height: auto; }
+.gk-sd-pics { display: flex; flex-wrap: wrap; gap: 14px; width: 100%; justify-content: center; transition: transform .4s; }
+.gk-sd-frame { flex: 1 1 340px; max-width: 440px; border-radius: 20px; overflow: hidden; border: 4px solid #6b4a8a; box-shadow: 0 6px 0 #4a3163; background: #fff; }
+.gk-sd-pic { display: block; width: 100%; height: auto; cursor: crosshair; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.gk-sd-pics.solved .gk-sd-frame { animation: gk-sd-stamp .7s cubic-bezier(.3,1.6,.5,1); border-color: #e4307a; }
+@keyframes gk-sd-stamp { 40% { transform: scale(1.04) rotate(-1deg); } }
+.gk-sd-tools { display: flex; justify-content: center; }
+.gk-sd-ring { stroke-dashoffset: 0; animation: gk-sd-draw .5s ease-out; }
+.gk-sd-ring.hint { animation: gk-sd-pulse .8s ease-in-out infinite alternate; }
+@keyframes gk-sd-draw { from { stroke-dasharray: 0 100; } to { stroke-dasharray: 100 0; } }
+@keyframes gk-sd-pulse { to { opacity: .35; } }
+.gk-sd-q { animation: gk-sd-rise .9s ease-out forwards; }
+@keyframes gk-sd-rise { to { transform: translateY(-24px); opacity: 0; } }
+.gk-sd-owlbody { transform-box: fill-box; transform-origin: 50% 100%; }
+.gk-sd-owl.yay .gk-sd-owlbody { animation: gk-sd-hop .45s ease-out 2; }
+.gk-sd-owl.hmm .gk-sd-owlbody { animation: gk-sd-tilt .7s ease-in-out; }
+@keyframes gk-sd-hop { 40% { transform: translateY(-12px) scale(1.05, .95); } 75% { transform: translateY(0) scale(.96, 1.04); } }
+@keyframes gk-sd-tilt { 30% { transform: rotate(-14deg); } 70% { transform: rotate(-14deg); } }
+.gk-sd-eyes { transform-box: fill-box; transform-origin: center; animation: gk-sd-blink 4s infinite; }
+@keyframes gk-sd-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.gk-sd-owl.sleep .gk-sd-eyes { animation: none; transform: scaleY(.12); }
+.gk-sd-zzz { opacity: 0; }
+.gk-sd-owl.sleep .gk-sd-zzz { animation: gk-sd-z 2s ease-in-out infinite; }
+@keyframes gk-sd-z { 0% { opacity: 0; transform: translateY(6px); } 50% { opacity: 1; } 100% { opacity: 0; transform: translateY(-10px); } }
+.gk-sd-glass { transform-box: fill-box; transform-origin: 50% 100%; }
+.gk-sd-owl.yay .gk-sd-glass { animation: gk-sd-wave .45s ease-in-out 2; }
+@keyframes gk-sd-wave { 50% { transform: rotate(-25deg); } }
+.gk-sd-pop { animation: gk-sd-popin .45s cubic-bezier(.3,1.6,.5,1); transform-box: fill-box; transform-origin: center; }
+@keyframes gk-sd-popin { from { transform: scale(.2); opacity: 0; } }
+@media (max-width: 480px) { .gk-sd-frame { flex-basis: 100%; } }
+.gk-sd-calm *, .gk-sd-calm .gk-sd-pics { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .gk-sd-owlbody, .gk-sd-eyes, .gk-sd-ring, .gk-sd-pop, .gk-sd-glass, .gk-sd-zzz, .gk-sd-frame { animation: none !important; } }
+
+/* Treasure Island Coordinates */
+.gk-ct-wrap { width: 100%; max-width: 640px; display: flex; flex-direction: column; gap: 10px; align-items: center; }
+.gk-ct-clue { width: 100%; box-sizing: border-box; padding: 12px 16px; border-radius: 18px; border: 3px solid #6b3f22; background: #fff6df; box-shadow: 0 5px 0 #6b3f22; font-size: 19px; font-weight: 700; line-height: 1.4; color: #3b2a20; }
+.gk-ct-num { display: inline-block; margin-right: 6px; padding: 2px 10px; border-radius: 12px; background: #6b3f22; color: #fff6df; font-size: 14px; vertical-align: 2px; }
+.gk-ct-clue .gx, .gk-ct-step.gx .gk-ct-lab { color: #1f6fd1; }
+.gk-ct-clue .gy, .gk-ct-step.gy .gk-ct-lab { color: #d9541e; }
+.gk-ct-pair { font-size: 1.2em; white-space: nowrap; }
+.gk-ct-bar { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; }
+.gk-ct-slot { width: 38px; height: 38px; border-radius: 10px; border: 2px dashed #c9a45a; background: #fffaf0; display: flex; align-items: center; justify-content: center; }
+.gk-ct-slot.on { border: 2px solid #6b3f22; background: #fff1b8; }
+.gk-ct-slot svg { width: 30px; height: 30px; }
+.gk-ct-mapwrap { width: 100%; border-radius: 22px; overflow: hidden; border: 4px solid #2e7fa3; box-shadow: 0 6px 0 #1f5f7c; }
+.gk-ct-map { display: block; width: 100%; height: auto; cursor: pointer; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.gk-ct-map:focus-visible { outline: 4px solid var(--blue); outline-offset: -4px; }
+.gk-ct-ctrl { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; align-items: center; width: 100%; }
+.gk-ct-step { display: flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 20px; border: 3px solid #6b3f22; background: #fff6df; }
+.gk-ct-lab { font-size: 24px; font-weight: 800; font-style: italic; width: 20px; text-align: center; }
+.gk-ct-val { min-width: 40px; text-align: center; font-size: 28px; font-weight: 800; color: #3b2a20; }
+.gk-ct-pm { width: 52px; height: 52px; border-radius: 50%; border: 3px solid #6b3f22; background: #fff; font: inherit; font-size: 26px; font-weight: 800; color: #3b2a20; cursor: pointer; box-shadow: 0 3px 0 #6b3f22; }
+.gk-ct-go { min-height: 62px; padding: 10px 26px; border-radius: 22px; border: 3px solid #6b3f22; background: #ffd23f; box-shadow: 0 5px 0 #6b3f22; font: inherit; font-size: 21px; font-weight: 800; color: #3b2a20; cursor: pointer; }
+.gk-ct-go:active, .gk-ct-pm:active { transform: translateY(3px); box-shadow: 0 1px 0 #6b3f22; }
+.gk-ct-go:focus-visible, .gk-ct-pm:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.gk-ct-cocobody { transform-box: fill-box; transform-origin: 50% 100%; }
+.gk-ct-coco.walk .gk-ct-cocobody { animation: gk-ct-scuttle .22s ease-in-out infinite alternate; }
+.gk-ct-coco.dig .gk-ct-cocobody { animation: gk-ct-dig .16s ease-in-out 4; }
+.gk-ct-coco.yay .gk-ct-cocobody { animation: gk-ct-hop .45s ease-out 3; }
+.gk-ct-coco.hmm .gk-ct-cocobody { animation: gk-ct-shrug .8s ease-in-out; }
+.gk-ct-coco.yay .gk-ct-claws { animation: gk-ct-clap .22s ease-in-out 6 alternate; transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes gk-ct-scuttle { from { transform: rotate(-6deg); } to { transform: rotate(6deg) translateY(-2px); } }
+@keyframes gk-ct-dig { 50% { transform: translateY(4px) scale(1.08, .9); } }
+@keyframes gk-ct-hop { 40% { transform: translateY(-16px) scale(1.04, .96); } 75% { transform: translateY(0) scale(.96, 1.04); } }
+@keyframes gk-ct-shrug { 30%, 70% { transform: rotate(-10deg); } }
+@keyframes gk-ct-clap { to { transform: scaleX(.8); } }
+.gk-ct-eyes { animation: gk-ct-blink 4s infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes gk-ct-blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+.gk-ct-sand { animation: gk-ct-fly .7s ease-out forwards; }
+@keyframes gk-ct-fly { to { transform: translate(var(--dx), var(--dy)); opacity: 0; } }
+.gk-ct-chest { animation: gk-ct-rise .6s cubic-bezier(.3,1.6,.5,1); transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes gk-ct-rise { from { transform: translateY(16px) scale(.3); opacity: 0; } }
+.gk-ct-loot { animation: gk-ct-shine .8s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+@keyframes gk-ct-shine { to { transform: translateY(-4px) scale(1.12); } }
+.gk-ct-pop { animation: gk-ct-popin .45s cubic-bezier(.3,1.6,.5,1); transform-box: fill-box; transform-origin: 50% 100%; }
+@keyframes gk-ct-popin { from { transform: scale(.2); opacity: 0; } }
+.gk-ct-x { animation: gk-ct-pulse .9s ease-in-out infinite alternate; }
+.gk-ct-hint { animation: gk-ct-pulse .8s ease-in-out infinite alternate; }
+@keyframes gk-ct-pulse { to { opacity: .4; } }
+.gk-ct-wave { animation: gk-ct-bob 3s ease-in-out infinite alternate; }
+.gk-ct-boat { animation: gk-ct-bob 2.4s ease-in-out infinite alternate; }
+@keyframes gk-ct-bob { to { transform: translateY(5px); } }
+@media (max-width: 480px) { .gk-ct-slot { width: 32px; height: 32px; } .gk-ct-bar { gap: 4px; } .gk-ct-clue { font-size: 17px; } .gk-ct-pm { width: 48px; height: 48px; } .gk-ct-go { font-size: 19px; padding: 10px 18px; } }
+@media (prefers-reduced-motion: reduce) { .gk-ct-cocobody, .gk-ct-claws, .gk-ct-eyes, .gk-ct-sand, .gk-ct-chest, .gk-ct-loot, .gk-ct-pop, .gk-ct-x, .gk-ct-hint, .gk-ct-wave, .gk-ct-boat { animation: none !important; } }
