@@ -42,7 +42,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 32 | skip (too close to number-line-jump) | skip-count-hop | Skip Count Hop | math | 6-8 | a bunny hops by 2s, 5s or 10s; tap the next stone | same hop along a line and tap mechanic as Number Line Jump, whose Jumps of 10 level already skip counts |
 | 33 | done 2026-12-01 | road-signs-game | Road Sign Safety | life | 6-8 | match common road and crossing signs to what they mean; facts from official road safety sources | activities category |
 | 34 | done 2026-12-02 | spot-the-difference-game | Spot the Difference | brain | 3-5, 6-8 | tap 5 differences between two original scenes | winter-scavenger-hunt |
-| 35 | todo | months-order | Months of the Year | life | 6-8 | order the months, then answer "which month comes before" | activities category |
+| 35 | done 2026-12-03 | months-of-the-year-game | Months of the Year | life | 6-8 | order the months, then answer "which month comes before" | activities category |
 | 36 | todo | compare-numbers | Greater or Less | math | 6-8 | choose >, < or = between two numbers | activities category |
 | 37 | done 2026-11-26 | compound-words-game | Word Glue | english | 6-8, 9-10 | join two picture words into a compound word | activities category |
 | 38 | todo | marathi-ankalipi | Marathi Numbers | hindi-marathi | 3-5, 6-8 | match Devanagari digits to counts; verify digits from a reliable source | activities category |
@@ -53,7 +53,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 43 | done 2026-11-30 | word-ladder-game | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
 | 44 | done 2026-12-01 | tangram-game | Shape Puzzle | brain | 6-8, 9-10 | slide simple shapes into an outline | activities category |
 | 45 | done 2026-11-24 | area-builder | Area and Perimeter Builder | math | 9-10 | paint rectangles on a grid to hit a target area and perimeter; later levels ask for two shapes with the same area but different perimeters | activities category |
-| 46 | todo | logic-grid | Logic Grid Detective | brain | 9-10 | solve who-has-what puzzles from 3 to 5 clues on a 3x3, then 4x4 grid; mark yes and no cells | activities category |
+| 46 | done 2026-12-03 | logic-grid-puzzle-game | Logic Grid Detective | brain | 9-10 | solve who-has-what puzzles from 3 to 5 clues on a 3x3, then 4x4 grid; mark yes and no cells | activities category |
 | 47 | done 2026-12-02 | coordinate-grid-game | Treasure Map Coordinates | math | 9-10 | read clues as (x, y) points and dig on a grid to find treasure; last level uses all four quadrants | activities category |
 | 48 | todo | balance-algebra | Balance Scale Puzzles | math | 9-10 | find the weight of the mystery box that keeps the scale level; two step and two box levels | activities category |
 | 49 | done 2026-11-23 | disc-tower | Disc Tower Puzzle | brain | 6-8, 9-10 | move discs between three pegs, never a big disc on a small one; 3 to 6 discs with a move counter | activities category |
