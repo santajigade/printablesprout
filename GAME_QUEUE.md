@@ -82,23 +82,23 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 72 | todo | number-bonds | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
 | 73 | todo | hindi-matra | Hindi Matra Builder | hindi-marathi | 6-8, 9-10 | add the right vowel sign (matra) to a consonant to spell a picture word; verify every word twice | activities category |
 | 74 | todo | ordering-fractions | Fraction Line Up | math | 9-10 | drag fraction cards into order from smallest to biggest, then place them on a number line | activities category |
-| 71 | todo | bus-stop-math | Bus Stop Math | math | 6-8 | people get on and off a bus at each stop; drag riders on and off, then say how many are on board | activities category |
-| 72 | todo | feed-the-number-monster | Number Bonds Monster | math | 3-5, 6-8 | drag two snacks that make the monster's number (bonds to 5 and 10) | activities category |
-| 73 | todo | rounding-game | Rounding Hills | math | 9-10 | roll a ball over a hill to the nearest ten, hundred or thousand; ball rolls back if the number is on the wrong side | activities category |
-| 74 | todo | long-division-game | Long Division Bakery | math | 9-10 | pack cookies into boxes step by step: divide, multiply, subtract, bring down; 3 levels from 2 digit to 4 digit | activities category |
-| 75 | todo | perimeter-fence-game | Farm Fence Builder | math | 9-10 | drag fence pieces to build pens with a given perimeter and the biggest area; last level has a fixed fence budget | activities category |
-| 76 | todo | syllables-game | Syllable Drums | english | 3-5, 6-8 | tap a drum once for each syllable in the picture word | activities category |
-| 77 | todo | story-order-game | Story Sequence | english | 6-8 | drag four picture cards into the order of a short story, then pick the best ending | thanksgiving-word-search |
-| 78 | todo | prefix-suffix-game | Word Workshop | english | 9-10 | build words on a conveyor belt by adding prefixes and suffixes (un-, re-, -ful, -less) to match a meaning; 3 levels | activities category |
-| 79 | todo | parts-of-speech-game | Sentence Sorting Factory | english | 9-10 | sort the words of a sentence into noun, verb and adjective bins, then build a new sentence from the bins | activities category |
-| 80 | todo | hindi-matra-game | Hindi Matra Builder | hindi-marathi | 6-8 | add the right vowel sign to a consonant to make the sound shown; verify every form in 2 sources | activities category |
-| 81 | todo | marathi-days-game | Marathi Days of the Week | hindi-marathi | 6-8 | put the Marathi day names in order on a weekly train; verify spellings in 2 sources | weekly-chore-chart |
-| 82 | todo | hindi-fruits-game | Hindi Fruit Market | hindi-marathi | 3-5 | a shopper asks for a fruit in Hindi; drag it into the basket; verify words in 2 dictionaries | activities category |
-| 83 | todo | toothbrushing-game | Brush the Teeth | life | 3-5 | scrub each tooth area with a brush for the right number of strokes while a timer plays; facts from ADA or CDC pages | morning-routine-chart |
-| 84 | todo | traffic-light-game | Crossing Guard | life | 3-5, 6-8 | help animals cross only when the walk signal shows; facts from NHTSA pages read in the run | activities category |
-| 85 | todo | lemonade-stand-game | Lemonade Stand | life | 9-10 | set prices, buy lemons and cups over five days of weather and track profit and loss; 3 levels | reward-sticker-chart |
-| 86 | todo | map-skills-game | Compass Map Quest | life | 9-10 | follow N, S, E, W directions and a map scale to reach landmarks on a town map | activities category |
-| 87 | todo | jigsaw-game | Jigsaw Puzzle | brain | 3-5, 6-8 | drag pieces into an original picture; 6, 9, then 16 pieces | activities category |
-| 88 | todo | river-crossing-game | River Crossing Puzzle | brain | 9-10 | ferry animals across a river in a small boat without breaking the rules; 3 puzzles of rising difficulty | activities category |
-| 89 | todo | nonogram-game | Picture Logic Grid | brain | 9-10 | fill cells using row and column number clues to reveal a picture on 5x5, 8x8 and 10x10 boards | activities category |
-| 90 | todo | block-slide-game | Traffic Jam Puzzle | brain | 6-8, 9-10 | slide cars up, down, left and right to free the red car; more cars each level, with a move counter | activities category |
+| 75 | todo | bus-stop-math | Bus Stop Math | math | 6-8 | people get on and off a bus at each stop; drag riders on and off, then say how many are on board | activities category |
+| 76 | todo | shape-attributes-game | Shape Detective | math | 6-8 | open a gate only for shapes that fit a rule (4 sides, a right angle, no corners); later rules combine two attributes | activities category |
+| 77 | todo | rounding-game | Rounding Hills | math | 9-10 | roll a ball over a hill to the nearest ten, hundred or thousand; ball rolls back if the number is on the wrong side | activities category |
+| 78 | todo | long-division-game | Long Division Bakery | math | 9-10 | pack cookies into boxes step by step: divide, multiply, subtract, bring down; 3 levels from 2 digit to 4 digit | activities category |
+| 79 | todo | perimeter-fence-game | Farm Fence Builder | math | 9-10 | drag fence pieces to build pens with a given perimeter and the biggest area; last level has a fixed fence budget | activities category |
+| 80 | todo | syllables-game | Syllable Drums | english | 3-5, 6-8 | tap a drum once for each syllable in the picture word | activities category |
+| 81 | todo | story-order-game | Story Sequence | english | 6-8 | drag four picture cards into the order of a short story, then pick the best ending | thanksgiving-word-search |
+| 82 | todo | prefix-suffix-game | Word Workshop | english | 9-10 | build words on a conveyor belt by adding prefixes and suffixes (un-, re-, -ful, -less) to match a meaning; 3 levels | activities category |
+| 83 | todo | parts-of-speech-game | Sentence Sorting Factory | english | 9-10 | sort the words of a sentence into noun, verb and adjective bins, then build a new sentence from the bins | activities category |
+| 84 | todo | marathi-colors-game | Marathi Colors | hindi-marathi | 3-5 | paint parts of a picture by reading the Marathi color word; verify every word in 2 dictionaries | activities category |
+| 85 | todo | marathi-days-game | Marathi Days of the Week | hindi-marathi | 6-8 | put the Marathi day names in order on a weekly train; verify spellings in 2 sources | weekly-chore-chart |
+| 86 | todo | hindi-fruits-game | Hindi Fruit Market | hindi-marathi | 3-5 | a shopper asks for a fruit in Hindi; drag it into the basket; verify words in 2 dictionaries | activities category |
+| 87 | todo | toothbrushing-game | Brush the Teeth | life | 3-5 | scrub each tooth area with a brush for the right number of strokes while a timer plays; facts from ADA or CDC pages | morning-routine-chart |
+| 88 | todo | traffic-light-game | Crossing Guard | life | 3-5, 6-8 | help animals cross only when the walk signal shows; facts from NHTSA pages read in the run | activities category |
+| 89 | todo | lemonade-stand-game | Lemonade Stand | life | 9-10 | set prices, buy lemons and cups over five days of weather and track profit and loss; 3 levels | reward-sticker-chart |
+| 90 | todo | map-skills-game | Compass Map Quest | life | 9-10 | follow N, S, E, W directions and a map scale to reach landmarks on a town map | activities category |
+| 91 | todo | jigsaw-game | Jigsaw Puzzle | brain | 3-5, 6-8 | drag pieces into an original picture; 6, 9, then 16 pieces | activities category |
+| 92 | todo | river-crossing-game | River Crossing Puzzle | brain | 9-10 | ferry animals across a river in a small boat without breaking the rules; 3 puzzles of rising difficulty | activities category |
+| 93 | todo | nonogram-game | Picture Logic Grid | brain | 9-10 | fill cells using row and column number clues to reveal a picture on 5x5, 8x8 and 10x10 boards | activities category |
+| 94 | todo | block-slide-game | Traffic Jam Puzzle | brain | 6-8, 9-10 | slide cars up, down, left and right to free the red car; more cars each level, with a move counter | activities category |
