@@ -16,7 +16,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 5 | done 2026-12-02 | the-crow-and-the-pitcher | Classic Tales | classic: Aesop's Fables | Read aloud | Thinking smart to solve a problem, with a water and pebbles try-it activity |
 | 6 | done 2026-12-03 | the-town-mouse-and-the-country-mouse | Classic Tales | classic: Aesop's Fables | Early reader | Being happy with what you have |
 | 7 | done 2026-12-04 | the-north-wind-and-the-sun | Classic Tales | classic: Aesop's Fables | Early reader | Kindness works better than force |
-| 8 | todo | the-fox-and-the-grapes | Classic Tales | classic: Aesop's Fables | Read aloud | Being honest about disappointment |
+| 8 | done 2026-12-06 | the-fox-and-the-grapes | Classic Tales | classic: Aesop's Fables | Read aloud | Being honest about disappointment |
 | 9 | todo | the-monkey-and-the-crocodile | Classic Tales | classic: Panchatantra | Early reader | Quick thinking and true friendship |
 | 10 | todo | the-clever-rabbit-and-the-lion | Classic Tales | classic: Panchatantra | Early reader | Brains over strength |
 | 11 | todo | the-talkative-tortoise | Classic Tales | classic: Panchatantra | Early reader | Knowing when to stay quiet |
@@ -36,7 +36,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 25 | done 2026-12-01 | leo-and-the-sparkly-teeth | Good Habits | original | Read aloud | Brushing twice a day, AAP tooth care facts |
 | 26 | done 2026-12-03 | mia-and-the-messy-room | Good Habits | original | Early reader | Tidying up in small steps, with a cleanup game |
 | 27 | done 2026-12-04 | sam-goes-to-bed-on-time | Good Habits | original | Read aloud | Bedtime routine, links to bedtime chart |
-| 28 | todo | rainbow-plate-day | Good Habits | original | Early reader | Trying colorful fruits and vegetables, MyPlate facts |
+| 28 | done 2026-12-06 | rainbow-plate-day | Good Habits | original | Early reader | Trying colorful fruits and vegetables, MyPlate facts |
 | 29 | todo | the-piggy-bank-plan | Good Habits | original | Confident reader | Saving money for a goal |
 | 30 | todo | the-screen-time-timer | Good Habits | original | Early reader | Balancing screens and play |
 | 31 | todo | washing-hands-superhero | Good Habits | original | Read aloud | Handwashing steps from the CDC |
