@@ -45,9 +45,9 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 35 | done 2026-12-03 | months-of-the-year-game | Months of the Year | life | 6-8 | order the months, then answer "which month comes before" | activities category |
 | 36 | done 2026-12-04 | greater-than-less-than-game | Hungry Croc Compare | math | 6-8 | choose >, < or = between two numbers | activities category |
 | 37 | done 2026-11-26 | compound-words-game | Word Glue | english | 6-8, 9-10 | join two picture words into a compound word | activities category |
-| 38 | todo | marathi-ankalipi | Marathi Numbers | hindi-marathi | 3-5, 6-8 | match Devanagari digits to counts; verify digits from a reliable source | activities category |
+| 38 | skip (too close to hindi-ginti) | marathi-ankalipi | Marathi Numbers | hindi-marathi | 3-5, 6-8 | match Devanagari digits to counts; verify digits from a reliable source | Hindi Ginti already has kids drag a count into a basket with the Devanagari digit shown |
 | 39 | done 2026-11-25 | division-share | Fair Share | math | 9-10 | share sweets equally among friends, find leftovers | activities category |
-| 40 | todo | measure-it | Longer or Shorter | math | 3-5, 6-8 | compare and order lengths and heights | activities category |
+| 40 | done 2026-12-06 | measuring-length-game | Longer or Shorter | math | 3-5, 6-8 | compare and order lengths and heights | activities category |
 | 41 | skip (too close to area-builder) | multiplication-arrays | Array Builder | math | 9-10 | build rows and columns to show a multiplication fact | painting a rows by columns rectangle on a grid is the Area and Perimeter Builder mechanic |
 | 42 | todo | weather-dress-up | Dress for the Weather | life | 3-5 | pick clothes that suit sunny, rainy or snowy days | activities category |
 | 43 | done 2026-11-30 | word-ladder-game | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
@@ -60,7 +60,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 50 | done 2026-12-04 | secret-code-game | Owl Code Club | english | 9-10 | decode a secret message with a letter and number key, then crack a shift code from a hint | activities category |
 | 51 | todo | decimal-dash | Decimal Dash | math | 9-10 | place tenths and hundredths on a zooming number line and compare decimals | activities category |
 | 52 | todo | angle-golf | Angle Mini Golf | math | 9-10 | set the angle in degrees and the power to putt the ball into the hole on a canvas course; learn acute, right and obtuse | activities category |
-| 53 | todo | elapsed-time | Train Timetable | life | 9-10 | read a simple timetable and work out how long trips take and when to leave | activities category |
+| 53 | done 2026-12-06 | elapsed-time-game | Train Timetable | life | 9-10 | read a simple timetable and work out how long trips take and when to leave | activities category |
 | 54 | todo | sum-squares | Sum Squares | brain | 9-10 | fill a small cross-sum grid so every row and column adds to its target | activities category |
 | 55 | todo | bubble-pop-count | Bubble Pop Count | math | 3-5 | pop exactly the number of bubbles asked for, then say how many are left | turkey-color-by-number |
 | 56 | todo | animal-homes | Animal Homes | life | 3-5 | drag each animal to its home (nest, hive, pond, den); facts from zoo or wildlife agency pages | activities category |
