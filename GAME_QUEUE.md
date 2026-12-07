@@ -49,13 +49,13 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 39 | done 2026-11-25 | division-share | Fair Share | math | 9-10 | share sweets equally among friends, find leftovers | activities category |
 | 40 | done 2026-12-06 | measuring-length-game | Longer or Shorter | math | 3-5, 6-8 | compare and order lengths and heights | activities category |
 | 41 | skip (too close to area-builder) | multiplication-arrays | Array Builder | math | 9-10 | build rows and columns to show a multiplication fact | painting a rows by columns rectangle on a grid is the Area and Perimeter Builder mechanic |
-| 42 | todo | weather-dress-up | Dress for the Weather | life | 3-5 | pick clothes that suit sunny, rainy or snowy days | activities category |
+| 42 | done 2026-12-07 | dress-for-the-weather-game | Dress for the Weather | life | 3-5 | pick clothes that suit sunny, rainy or snowy days | activities category |
 | 43 | done 2026-11-30 | word-ladder-game | Word Ladder | english | 9-10 | change one letter at a time to climb from one word to another | activities category |
 | 44 | done 2026-12-01 | tangram-game | Shape Puzzle | brain | 6-8, 9-10 | slide simple shapes into an outline | activities category |
 | 45 | done 2026-11-24 | area-builder | Area and Perimeter Builder | math | 9-10 | paint rectangles on a grid to hit a target area and perimeter; later levels ask for two shapes with the same area but different perimeters | activities category |
 | 46 | done 2026-12-03 | logic-grid-puzzle-game | Logic Grid Detective | brain | 9-10 | solve who-has-what puzzles from 3 to 5 clues on a 3x3, then 4x4 grid; mark yes and no cells | activities category |
 | 47 | done 2026-12-02 | coordinate-grid-game | Treasure Map Coordinates | math | 9-10 | read clues as (x, y) points and dig on a grid to find treasure; last level uses all four quadrants | activities category |
-| 48 | todo | balance-algebra | Balance Scale Puzzles | math | 9-10 | find the weight of the mystery box that keeps the scale level; two step and two box levels | activities category |
+| 48 | done 2026-12-07 | balance-scale-equations-game | Balance Scale Puzzles | math | 9-10 | find the weight of the mystery box that keeps the scale level; two step and two box levels | activities category |
 | 49 | done 2026-11-23 | disc-tower | Disc Tower Puzzle | brain | 6-8, 9-10 | move discs between three pegs, never a big disc on a small one; 3 to 6 discs with a move counter | activities category |
 | 50 | done 2026-12-04 | secret-code-game | Owl Code Club | english | 9-10 | decode a secret message with a letter and number key, then crack a shift code from a hint | activities category |
 | 51 | todo | decimal-dash | Decimal Dash | math | 9-10 | place tenths and hundredths on a zooming number line and compare decimals | activities category |
