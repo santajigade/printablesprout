@@ -17,7 +17,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 6 | done 2026-12-03 | the-town-mouse-and-the-country-mouse | Classic Tales | classic: Aesop's Fables | Early reader | Being happy with what you have |
 | 7 | done 2026-12-04 | the-north-wind-and-the-sun | Classic Tales | classic: Aesop's Fables | Early reader | Kindness works better than force |
 | 8 | done 2026-12-06 | the-fox-and-the-grapes | Classic Tales | classic: Aesop's Fables | Read aloud | Being honest about disappointment |
-| 9 | todo | the-monkey-and-the-crocodile | Classic Tales | classic: Panchatantra | Early reader | Quick thinking and true friendship |
+| 9 | done 2026-12-07 | the-monkey-and-the-crocodile | Classic Tales | classic: Jataka Tales (Babbitt 1912; same tale is in the Panchatantra) | Early reader | Quick thinking and true friendship |
 | 10 | todo | the-clever-rabbit-and-the-lion | Classic Tales | classic: Panchatantra | Early reader | Brains over strength |
 | 11 | todo | the-talkative-tortoise | Classic Tales | classic: Panchatantra | Early reader | Knowing when to stay quiet |
 | 12 | todo | the-blue-jackal | Classic Tales | classic: Panchatantra | Confident reader | Being yourself |
@@ -37,7 +37,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 26 | done 2026-12-03 | mia-and-the-messy-room | Good Habits | original | Early reader | Tidying up in small steps, with a cleanup game |
 | 27 | done 2026-12-04 | sam-goes-to-bed-on-time | Good Habits | original | Read aloud | Bedtime routine, links to bedtime chart |
 | 28 | done 2026-12-06 | rainbow-plate-day | Good Habits | original | Early reader | Trying colorful fruits and vegetables, MyPlate facts |
-| 29 | todo | the-piggy-bank-plan | Good Habits | original | Confident reader | Saving money for a goal |
+| 29 | done 2026-12-07 | the-piggy-bank-plan | Good Habits | original | Confident reader | Saving money for a goal |
 | 30 | todo | the-screen-time-timer | Good Habits | original | Early reader | Balancing screens and play |
 | 31 | todo | washing-hands-superhero | Good Habits | original | Read aloud | Handwashing steps from the CDC |
 | 32 | todo | helping-dad-in-the-kitchen | Family and Respect | original | Early reader | Helping parents and saying thank you |
