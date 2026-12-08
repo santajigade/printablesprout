@@ -13,3 +13,12 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
   RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 </IfModule>
+# Free PDF downloads: point each Letter and A4 PDF to its printable page as the canonical URL,
+# so Google indexes the page and does not report the two PDFs as duplicates (Search Console, Dec 2026).
+<IfModule mod_rewrite.c>
+  RewriteRule ^pdf/(.+)-(letter|a4)\.pdf$ - [E=PDFPAGE:$1]
+</IfModule>
+<IfModule mod_headers.c>
+  Header set Link "<https://printablesprout.com/%{PDFPAGE}e/>; rel=\"canonical\"" env=PDFPAGE
+  Header set Link "<https://printablesprout.com/%{REDIRECT_PDFPAGE}e/>; rel=\"canonical\"" env=REDIRECT_PDFPAGE
+</IfModule>
