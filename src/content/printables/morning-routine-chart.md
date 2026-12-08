@@ -1,7 +1,7 @@
 ---
-title: "Morning Routine Chart for Kids: Free Printable With Pictures"
+title: "Morning Routine Chart for Kids: Free Printable Picture Checklist"
 slug: "morning-routine-chart"
-description: "Free morning routine chart for kids with picture steps and Monday to Friday check circles. Edit the steps, add a name, print on Letter or A4."
+description: "Free printable morning routine chart for kids: picture steps, a time for each step and Monday to Friday check circles. Edit steps, add a name, Letter or A4."
 date: 2026-11-16T05:40:00-05:00
 category: "Daily Routines"
 tags: ["morning routine", "routine chart", "school mornings", "visual schedule"]

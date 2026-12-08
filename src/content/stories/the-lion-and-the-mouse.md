@@ -1,7 +1,7 @@
 ---
-title: "The Lion and the Mouse: A Short Aesop Fable for Kids About Kindness"
+title: "The Lion and the Mouse Story for Kids: Aesop Fable With a Quiz"
 slug: "the-lion-and-the-mouse"
-description: "A big lion spares a tiny mouse, and one day the mouse saves him from the hunters' ropes. A gentle read aloud Aesop fable about kindness, with a quiz."
+description: "A big lion spares a tiny mouse, and one day the mouse saves him from the hunters' ropes. A short Aesop fable about kindness, with pictures and quiz questions."
 date: 2026-11-25T23:17:00-05:00
 level: "Read aloud"
 ages: "3 to 5"

@@ -1,7 +1,7 @@
 ---
-title: "Christmas Countdown Calendar for Kids: Color One Ornament a Day"
+title: "Printable Christmas Countdown Calendar for Kids: Free Coloring Page"
 slug: "christmas-countdown-calendar"
-description: "Free printable Christmas countdown for kids. Color one ornament each day from December 1 to 25. Add a name, color online or print on Letter and A4."
+description: "Free printable Christmas countdown calendar for kids: color one ornament a day from December 1 to 25. Add a name, color online or print on Letter or A4."
 date: 2026-11-16T06:00:00-05:00
 category: "Holiday Printables"
 occasion: "christmas"

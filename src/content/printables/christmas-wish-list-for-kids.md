@@ -1,7 +1,7 @@
 ---
-title: "Christmas Wish List for Kids: Free Printable Letter to Santa"
+title: "Printable Christmas Wish List for Kids: Free Letter to Santa Template"
 slug: "christmas-wish-list-for-kids"
-description: "Free Christmas wish list for kids with picture boxes for little ones, writing lines for readers, a gift to give line and an editable name. Letter or A4."
+description: "Printable Christmas wish list for kids: picture boxes for little ones, writing lines for readers, a gift to give line and an editable name. Free, Letter or A4."
 date: 2026-11-20T19:46:00-05:00
 category: "Holiday Printables"
 occasion: "christmas"
