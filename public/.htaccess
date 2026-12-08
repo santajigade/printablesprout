@@ -19,6 +19,6 @@ ErrorDocument 404 /404.html
   RewriteRule ^pdf/(.+)-(letter|a4)\.pdf$ - [E=PDFPAGE:$1]
 </IfModule>
 <IfModule mod_headers.c>
-  Header set Link "<https://printablesprout.com/%{PDFPAGE}e/>; rel=\"canonical\"" env=PDFPAGE
-  Header set Link "<https://printablesprout.com/%{REDIRECT_PDFPAGE}e/>; rel=\"canonical\"" env=REDIRECT_PDFPAGE
+  Header set Link "<https://printablesprout.com/%{PDFPAGE}e/>; rel=canonical" env=PDFPAGE
+  Header set Link "<https://printablesprout.com/%{REDIRECT_PDFPAGE}e/>; rel=canonical" env=REDIRECT_PDFPAGE
 </IfModule>
