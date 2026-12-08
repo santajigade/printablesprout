@@ -34,6 +34,7 @@ The daily run takes topics from this table. Rules:
 | 22 | done 2026-11-20 | all-about-me-new-year | Activities | new-year | all about me printable | Time capsule page with height, favorites, drawing box |
 | 23 | done 2026-11-20 | kindness-challenge-calendar | Activities |  | kindness challenge for kids | 30 days of small kind acts, color one a day |
 | 24 | done 2026-11-21 | 100th-day-of-school-printable | Activities |  | 100th day of school printable | Count to 100 chart, I can do 100 things page |
+| 24a | todo | christmas-memory-matching-game | Activities | christmas | printable memory matching game | PRIORITY (Search Console 2026-12-08: "matching games printable" and "memory game printable" get impressions but we rank 55 to 85). Cut-out picture cards to color (24 cards, 12 pairs), easy and hard sets, rules by age, links to the online memory match game |
 | 25 | todo | valentines-coloring-page | Coloring Pages | valentines-day | valentines day coloring page | Hearts and animals, write a kind message |
 | 26 | todo | valentines-bingo | Activities | valentines-day | valentines bingo printable | Four cards plus caller sheet for class parties |
 | 27 | todo | heart-pattern-coloring-page | Coloring Pages | valentines-day | heart coloring page | Pattern practice, symmetry talk |

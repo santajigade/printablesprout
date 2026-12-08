@@ -1,7 +1,7 @@
 ---
-title: "Kindness Challenge for Kids: Free 30 Day Printable Calendar"
+title: "Kindness Calendar for Kids: Free Printable 30 Day Kindness Challenge"
 slug: "kindness-challenge-calendar"
-description: "Free 30 day kindness challenge for kids: one small kind act a day, with a heart to color when it is done. Editable name and start date. Letter or A4."
+description: "Printable kindness calendar for kids: a free 30 day kindness challenge, one small kind act a day with a heart to color. Add a name and start date. Letter or A4."
 date: 2026-11-20T19:46:00-05:00
 category: "Activities"
 tags: ["kindness", "kindness challenge", "character building", "family activity", "december"]

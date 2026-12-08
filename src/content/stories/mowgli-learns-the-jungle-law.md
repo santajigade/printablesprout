@@ -1,7 +1,7 @@
 ---
-title: "Mowgli Learns the Jungle Law: A Jungle Book Story for Kids"
+title: "Mowgli Learns the Jungle Law: Baloo's Rules, a Jungle Book Story"
 slug: "mowgli-learns-the-jungle-law"
-description: "Baloo teaches Mowgli the Master Words, but Mowgli plays with the monkeys instead. A gentle Jungle Book retelling about listening to good teachers."
+description: "Baloo teaches Mowgli the rules of the jungle and the Master Words, but Mowgli runs off with the monkeys. A gentle Jungle Book retelling with quiz questions."
 date: 2026-11-25T23:19:00-05:00
 level: "Confident reader"
 ages: "8 to 10"

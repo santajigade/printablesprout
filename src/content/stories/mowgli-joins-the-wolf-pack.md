@@ -1,7 +1,7 @@
 ---
-title: "Mowgli Joins the Wolf Pack: A Jungle Book Story for Kids"
+title: "Mowgli Joins the Wolf Pack: Jungle Book Story With Questions"
 slug: "mowgli-joins-the-wolf-pack"
-description: "A gentle retelling of Kipling's Jungle Book: a lost baby finds a home with a wolf family, and a bear and a panther speak up for him. With a quiz for kids."
+description: "Kipling's Jungle Book retold for kids: a lost baby finds a home with a wolf family as a bear and a panther speak up for him. With quiz questions and answers."
 date: 2026-11-25T00:05:00-05:00
 level: "Confident reader"
 ages: "8 to 10"
