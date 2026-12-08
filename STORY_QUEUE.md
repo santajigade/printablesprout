@@ -18,7 +18,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 7 | done 2026-12-04 | the-north-wind-and-the-sun | Classic Tales | classic: Aesop's Fables | Early reader | Kindness works better than force |
 | 8 | done 2026-12-06 | the-fox-and-the-grapes | Classic Tales | classic: Aesop's Fables | Read aloud | Being honest about disappointment |
 | 9 | done 2026-12-07 | the-monkey-and-the-crocodile | Classic Tales | classic: Jataka Tales (Babbitt 1912; same tale is in the Panchatantra) | Early reader | Quick thinking and true friendship |
-| 10 | todo | the-clever-rabbit-and-the-lion | Classic Tales | classic: Panchatantra | Early reader | Brains over strength |
+| 10 | done 2026-12-08 | the-clever-rabbit-and-the-lion | Classic Tales | classic: Panchatantra (read from the Hitopadesa version, Wiggin and Smith 1922) | Early reader | Brains over strength |
 | 11 | todo | the-talkative-tortoise | Classic Tales | classic: Panchatantra | Early reader | Knowing when to stay quiet |
 | 12 | todo | the-blue-jackal | Classic Tales | classic: Panchatantra | Confident reader | Being yourself |
 | 13 | todo | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
@@ -38,7 +38,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 27 | done 2026-12-04 | sam-goes-to-bed-on-time | Good Habits | original | Read aloud | Bedtime routine, links to bedtime chart |
 | 28 | done 2026-12-06 | rainbow-plate-day | Good Habits | original | Early reader | Trying colorful fruits and vegetables, MyPlate facts |
 | 29 | done 2026-12-07 | the-piggy-bank-plan | Good Habits | original | Confident reader | Saving money for a goal |
-| 30 | todo | the-screen-time-timer | Good Habits | original | Early reader | Balancing screens and play |
+| 30 | done 2026-12-08 | the-screen-time-timer | Good Habits | original | Early reader | Balancing screens and play |
 | 31 | todo | washing-hands-superhero | Good Habits | original | Read aloud | Handwashing steps from the CDC |
 | 32 | todo | helping-dad-in-the-kitchen | Family and Respect | original | Early reader | Helping parents and saying thank you |
 | 33 | todo | grandpas-garden-secret | Family and Respect | original | Early reader | Respecting elders and learning from them |
