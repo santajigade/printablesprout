@@ -59,11 +59,11 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 49 | done 2026-11-23 | disc-tower | Disc Tower Puzzle | brain | 6-8, 9-10 | move discs between three pegs, never a big disc on a small one; 3 to 6 discs with a move counter | activities category |
 | 50 | done 2026-12-04 | secret-code-game | Owl Code Club | english | 9-10 | decode a secret message with a letter and number key, then crack a shift code from a hint | activities category |
 | 51 | done 2026-12-08 | decimal-number-line-game | Decimal Dash | math | 9-10 | place tenths and hundredths on a zooming number line and compare decimals | activities category |
-| 52 | todo | angle-golf | Angle Mini Golf | math | 9-10 | set the angle in degrees and the power to putt the ball into the hole on a canvas course; learn acute, right and obtuse | activities category |
+| 52 | done 2026-12-09 | angles-game | Angle Mini Golf | math | 9-10 | set the angle in degrees and the power to putt the ball into the hole on a canvas course; learn acute, right and obtuse | activities category |
 | 53 | done 2026-12-06 | elapsed-time-game | Train Timetable | life | 9-10 | read a simple timetable and work out how long trips take and when to leave | activities category |
 | 54 | done 2026-12-08 | math-square-puzzle-game | Sum Squares Pond | brain | 9-10 | fill a small cross-sum grid so every row and column adds to its target | activities category |
 | 55 | todo | bubble-pop-count | Bubble Pop Count | math | 3-5 | pop exactly the number of bubbles asked for, then say how many are left | turkey-color-by-number |
-| 56 | todo | animal-homes | Animal Homes | life | 3-5 | drag each animal to its home (nest, hive, pond, den); facts from zoo or wildlife agency pages | activities category |
+| 56 | done 2026-12-09 | animal-homes-game | Animal Homes | life | 3-5 | drag each animal to its home (nest, hive, pond, den); facts from zoo or wildlife agency pages | activities category |
 | 57 | todo | big-small-sort | Big, Middle, Small | brain | 3-5 | line up three to five pictures from smallest to biggest | activities category |
 | 58 | todo | hindi-vyanjan | Hindi Vyanjan Match | hindi-marathi | 3-5, 6-8 | see a picture word, tap its first Hindi consonant; verify every word and letter from 2 sources | activities category |
 | 59 | todo | sentence-builder | Sentence Builder | english | 6-8 | tap word tiles in order to make a sentence that matches the picture | thanksgiving-word-search |
