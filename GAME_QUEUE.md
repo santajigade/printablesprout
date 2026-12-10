@@ -62,7 +62,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 52 | done 2026-12-09 | angles-game | Angle Mini Golf | math | 9-10 | set the angle in degrees and the power to putt the ball into the hole on a canvas course; learn acute, right and obtuse | activities category |
 | 53 | done 2026-12-06 | elapsed-time-game | Train Timetable | life | 9-10 | read a simple timetable and work out how long trips take and when to leave | activities category |
 | 54 | done 2026-12-08 | math-square-puzzle-game | Sum Squares Pond | brain | 9-10 | fill a small cross-sum grid so every row and column adds to its target | activities category |
-| 55 | todo | bubble-pop-count | Bubble Pop Count | math | 3-5 | pop exactly the number of bubbles asked for, then say how many are left | turkey-color-by-number |
+| 55 | done 2026-12-10 | subtraction-game | Bubble Bath Take Away | math | 3-5 | pop exactly the number of bubbles asked for, then say how many are left | number-tracing-1-to-10 |
 | 56 | done 2026-12-09 | animal-homes-game | Animal Homes | life | 3-5 | drag each animal to its home (nest, hive, pond, den); facts from zoo or wildlife agency pages | activities category |
 | 57 | todo | big-small-sort | Big, Middle, Small | brain | 3-5 | line up three to five pictures from smallest to biggest | activities category |
 | 58 | todo | hindi-vyanjan | Hindi Vyanjan Match | hindi-marathi | 3-5, 6-8 | see a picture word, tap its first Hindi consonant; verify every word and letter from 2 sources | activities category |
@@ -70,7 +70,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 60 | todo | shadow-match | Shadow Match | brain | 3-5, 6-8 | match each picture to its shadow outline; later levels rotate the shadow | activities category |
 | 61 | todo | healthy-plate | Build a Plate | life | 6-8 | fill a plate with foods from each group; facts from MyPlate (USDA) pages read in the run | activities category |
 | 62 | todo | missing-number | Missing Number Grid | math | 6-8 | find the missing numbers on a hundred chart patch | activities category |
-| 63 | todo | punctuation-fix | Punctuation Fixer | english | 6-8, 9-10 | tap where the period, question mark or capital letter belongs | activities category |
+| 63 | done 2026-12-10 | punctuation-game | Inky's Print Shop | english | 6-8, 9-10 | drag end marks, commas and apostrophes into sentences and tap words that need capitals; 5 levels | christmas-thank-you-notes-for-kids |
 | 64 | todo | marathi-shabd | Marathi Picture Words | hindi-marathi | 6-8 | match simple Marathi words to pictures; verify words in 2 dictionaries | activities category |
 | 65 | todo | lights-out | Lights Out Grid | brain | 9-10 | tap a light to flip it and its neighbors; turn every light off on 3x3, 4x4 and 5x5 boards with a move counter | activities category |
 | 66 | todo | pipe-connect | Water Pipes | brain | 9-10 | rotate pipe tiles so water flows from the tank to the garden; bigger boards and dead ends each level | activities category |
