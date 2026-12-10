@@ -10,7 +10,7 @@ The daily learning games run (2 games a day since 2026-12-01, at least 1 a big g
 - `src/content/printables/<slug>.md` : one printable page (frontmatter + page text)
 - `src/art/<slug>.svg` : the printable's original line art (inlined into the page, rendered to PNG/PDF)
 - `public/images/<slug>.png`, `public/og/<slug>.png`, `public/pins/<slug>.png` (1000x1500 Pinterest pin), `public/pdf/<slug>-letter.pdf`, `public/pdf/<slug>-a4.pdf` : made by `python3 scripts/render.py <slug>`
-- `src/pages/pins.xml.ts` : Pinterest auto-publish RSS feed at `/pins.xml` (new printables become Pins automatically)
+- `src/pages/pins.xml.ts`, `src/pages/pins/[board].xml.ts`, `src/lib/pinfeed.ts` : Pinterest auto-publish RSS feeds, `/pins.xml` (everything) and one per board at `/pins/<board>.xml` (coloring-pages, activities, holiday, charts-routines, stories)
 - `src/content/pages/*.md` : trust pages (about, editorial policy, corrections, contact, privacy, terms, disclaimer)
 - `src/lib/site.ts` : site name, categories, occasions (with next dates for the seasonal banner), nav, author, AdSense and GA4 ids
 - `public/js/sprout.js` : the online coloring tool (tap to fill, watercolor wash and brush, crayon, undo, print, PNG download, name fields, versions)
