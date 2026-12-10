@@ -44,9 +44,8 @@ Body: story text with 3 or 4 specific `##` headings and 2 to 4 pictures, then th
 Write `scripts/stories/<slug>.py` using `scripts/stories/kit.py` (3D style is the default), like `scripts/stories/maya-thankful-leaf-garland.py`. Animal heroes: build friendly original animals from simple shapes (body, head, ears, eyes with highlights) with `F()` shading; `scripts/stories/animals.py` already has a sitting wolf/fox/cat/panther (`sitter`), `bear`, side view `walker`, `hare`, `tortoise`, plus `boulder`, `bush`, `flag`, `moon` and `stars`. Save each scene with a descriptive keyword file name. Run it, open the SVGs as PNG (Playwright screenshot) and look at every picture; fix overlaps or cut-off parts. Then:
 ```
 python3 scripts/stories/render_story.py <slug>
-python3 scripts/stories/narrate.py <slug>
 ```
-`narrate.py` records the Read Story narration in the cute child-like voice (Kokoro Indian voice `hf_alpha`, pitched up; owner's choice); the model downloads once from GitHub. It takes several minutes per story, so start it in the background as soon as the story text is final. If the text changes later, run it again: the page only uses the recording when its paragraph count matches the story.
+No narration: the Read Story button was removed on 2026-12-10 at the owner's request, so do not run `narrate.py`.
 
 ## 6. Check, build, publish
 ```
