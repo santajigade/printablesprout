@@ -1225,6 +1225,29 @@ export const GAMES: Game[] = [
     ],
     related: ['christmas-thank-you-notes-for-kids', 'christmas-wish-list-for-kids'],
   },
+  {
+    slug: '2x2-cube-solver', name: 'Cube Coach', blurb: 'Scan or paint your real 2x2 cube and Kubo the robot shows every turn to solve it on a 3D cube. Learn the cube letters and solve practice cubes too.',
+    ageLabel: 'Ages 8 to 10', ages: ['9-10'], minAge: 8, maxAge: 10, subjects: ['brain'],
+    sheet: '/category/activities-games/', sheetName: 'Activities and games',
+    alt: 'A mixed 2x2 puzzle cube with a pink turning arrow and a small friendly robot with a screen face',
+    title: '2x2 Cube Solver: Scan Your Cube, Solve It Step by Step',
+    description: 'Free 2x2 cube solver game for ages 8 to 10. Scan or paint all 6 sides and Kubo the robot shows each turn on a 3D cube. Plus notation and practice.',
+    keywords: '2x2 cube solver, 2x2 solver, pocket cube solver, how to solve a 2x2 cube, cube notation for kids, puzzle cube game, 2x2 cube solver with camera',
+    h1: 'Cube Coach: Scan Your 2x2 Cube and Solve It With Kubo',
+    intro: 'Your child shows Kubo the robot all 6 sides of a real 2x2 cube, by camera or by tapping colors, and Kubo checks that the colors make a real cube. Then Kubo finds a short solution and shows each turn on a 3D cube with a big arrow, one turn at a time, until every side is one color.',
+    sections: [
+      { h: 'Solving a real cube with Kubo', html: '<ol><li>Choose <strong>Scan with the camera</strong> (a grown-up taps Allow) or <strong>Tap to paint the colors</strong>.</li><li>Show the sides in order: front, right, back, left, then top and bottom. Kubo turns the 3D cube to match each step, so your child can see which side comes next.</li><li>Check the colors. Tap any square to fix it. Each color needs exactly 4 squares, and the counter on each paint color shows how many are used.</li><li>Press <strong>Solve it</strong>. If the colors cannot make a real cube, Kubo says what looks wrong: too many of one color, colors that cannot share a corner, or a corner that looks twisted.</li><li>Hold the cube like the first side, with the same side on top. Do each turn shown by the pink arrow, then press <strong>I did it</strong>. <strong>Show again</strong> replays the turn and <strong>Back</strong> undoes it.</li></ol>' },
+      { h: 'The cube letters your child learns', html: '<p>Cube solutions are written with letters for the sides. The game uses the three that its solutions need: <strong>R</strong> for the right side, <strong>U</strong> for the top (up) and <strong>F</strong> for the front. A plain letter turns that side clockwise, an apostrophe (said “prime”) turns it counterclockwise, and a 2 means a half turn. This is the same notation used in cube competitions, so your child can read solution guides later. The <strong>Learn the moves</strong> level plays a turn on the 3D cube and asks which letter it was, and <strong>Practice cube</strong> has three cubes to solve on screen with the R, U and F buttons, with a hint whenever your child is stuck.</p><p>Kubo only uses the right, top and front sides. That keeps the back bottom left corner still, which is why your child must keep holding the cube the same way for the whole solve.</p>' },
+      { h: 'About the camera, for grown-ups', html: '<p>The camera is optional. The picture is read on your device to guess the 4 colors on each side, and it is never saved, uploaded or sent anywhere. The camera turns off after the sixth side, or right away if you stop it. Color guessing is not perfect: red and orange, and white and yellow, can look alike in yellow kitchen light, so the game always lets your child check and fix each square. Daylight from a window works best. If you would rather not use the camera, tapping the colors works just as well.</p>' },
+      { h: 'Make it a family challenge', html: '<table><thead><tr><th>Round</th><th>Who mixes</th><th>Goal</th></tr></thead><tbody><tr><td>1</td><td>A grown-up does 3 turns</td><td>Solve it with Practice cube hints in your head, no screen</td></tr><tr><td>2</td><td>Your child mixes it fully</td><td>Scan it and follow Kubo, reading each letter out loud</td></tr><tr><td>3</td><td>Swap and mix again</td><td>Write Kubo’s letters on paper first, then solve from the paper only</td></tr></tbody></table><p>Reading the letters from paper is a real step toward solving without help. For more thinking games, try <a href="/games/disc-tower/">Disc Tower Puzzle</a> or <a href="/games/tangram-game/">Tangram Workshop</a>, and on paper the <a href="/dots-and-boxes-game/">dots and boxes game</a> and <a href="/santa-sleigh-maze/">Santa sleigh maze</a> keep the puzzle mood going.</p>' },
+    ],
+    faq: [
+      { q: 'Do I need a real 2x2 cube to play?', a: 'For level 1, yes: Kubo solves the cube in your hands. Levels 2 and 3 need no cube at all. They teach the turn letters and give three mixed cubes to solve on screen.' },
+      { q: 'Kubo says my colors cannot be a real cube. What now?', a: 'Usually one square was read or tapped wrong, often red and orange or white and yellow. Drag the 3D cube around and compare each side with your cube, or check the counters so every color has exactly 4 squares. Also check that the top and bottom were shown with the front edge in the right place.' },
+      { q: 'Does this work with any color cube?', a: 'It works with the usual six colors: white, yellow, red, orange, blue and green, in any arrangement. Kubo works out which colors are opposite each other from the cube itself.' },
+    ],
+    related: ['dots-and-boxes-game', 'santa-sleigh-maze'],
+  },
 ];
 
 export const gameBySlug = (s: string) => GAMES.find((g) => g.slug === s);

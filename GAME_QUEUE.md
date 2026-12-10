@@ -102,3 +102,4 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 92 | todo | river-crossing-game | River Crossing Puzzle | brain | 9-10 | ferry animals across a river in a small boat without breaking the rules; 3 puzzles of rising difficulty | activities category |
 | 93 | todo | nonogram-game | Picture Logic Grid | brain | 9-10 | fill cells using row and column number clues to reveal a picture on 5x5, 8x8 and 10x10 boards | activities category |
 | 94 | todo | block-slide-game | Traffic Jam Puzzle | brain | 6-8, 9-10 | slide cars up, down, left and right to free the red car; more cars each level, with a move counter | activities category |
+| 95 | done 2026-12-10 | 2x2-cube-solver | Cube Coach | brain | 9-10 | scan (camera) or paint a real 2x2 cube, then follow the 3D turn by turn solution; also learn R, U, F notation and solve 3 practice cubes; special request from Santaji, not a daily slot | activities category |
