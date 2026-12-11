@@ -22,7 +22,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 11 | done 2026-12-09 | the-talkative-tortoise | Classic Tales | classic: Jataka Tales (Jacobs, Indian Fairy Tales 1892; same tale is in the Panchatantra) | Early reader | Knowing when to stay quiet |
 | 12 | done 2026-12-10 | the-blue-jackal | Classic Tales | classic: Panchatantra | Confident reader | Being yourself |
 | 13 | todo | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
-| 14 | todo | the-elves-and-the-shoemaker | Classic Tales | classic: Brothers Grimm | Early reader | Gratitude and giving back |
+| 14 | done 2026-12-11 | the-elves-and-the-shoemaker | Classic Tales | classic: Brothers Grimm | Early reader | Gratitude and giving back |
 | 15 | todo | the-ugly-duckling | Classic Tales | classic: Hans Christian Andersen | Early reader | Everyone grows in their own time |
 | 16 | todo | the-emperors-new-clothes | Classic Tales | classic: Hans Christian Andersen | Confident reader | Speaking up honestly |
 | 17 | todo | birbal-and-the-crows | Classic Tales | classic: Akbar and Birbal folk tales | Confident reader | Clever answers and good humor |
@@ -41,7 +41,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 30 | done 2026-12-08 | the-screen-time-timer | Good Habits | original | Early reader | Balancing screens and play |
 | 31 | done 2026-12-09 | washing-hands-superhero | Good Habits | original | Read aloud | Handwashing steps from the CDC |
 | 32 | done 2026-12-10 | helping-dad-in-the-kitchen | Family and Respect | original | Early reader | Helping parents and saying thank you |
-| 33 | todo | grandpas-garden-secret | Family and Respect | original | Early reader | Respecting elders and learning from them |
+| 33 | done 2026-12-11 | grandpas-garden-secret | Family and Respect | original | Early reader | Respecting elders and learning from them |
 | 34 | todo | listening-to-mom | Family and Respect | original | Read aloud | Why we listen to parents, gently told |
 | 35 | todo | the-family-chore-team | Family and Respect | original | Early reader | Everyone helps at home, links to chore chart |
 | 36 | todo | a-letter-for-grandma | Family and Respect | original | Confident reader | Showing love to grandparents |
