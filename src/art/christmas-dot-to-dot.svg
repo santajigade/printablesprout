@@ -1,0 +1,423 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100">
+<rect x="20" y="20" width="810" height="1060" rx="28" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<text x="425" y="82" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="44" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Mystery Visitor" data-empty="Mystery Christmas Visitor">Mystery Christmas Visitor</text>
+<rect x="40.0" y="132.0" width="770.0" height="560.0" rx="22.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<path d="M96,170 A34,34 0 1 0 136,218 A26,26 0 1 1 96,170 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<polygon points="200.0,160.0 203.2,167.6 211.4,168.3 205.1,173.7 207.1,181.7 200.0,177.4 192.9,181.7 194.9,173.7 188.6,168.3 196.8,167.6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<polygon points="640.0,157.0 642.9,164.0 650.5,164.6 644.7,169.5 646.5,176.9 640.0,172.9 633.5,176.9 635.3,169.5 629.5,164.6 637.1,164.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<polygon points="230.0,239.0 232.4,244.7 238.6,245.2 233.9,249.3 235.3,255.3 230.0,252.1 224.7,255.3 226.1,249.3 221.4,245.2 227.6,244.7" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<polygon points="626.0,253.0 628.4,258.7 634.6,259.2 629.9,263.3 631.3,269.3 626.0,266.1 620.7,269.3 622.1,263.3 617.4,259.2 623.6,258.7" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<polygon points="700.0,150.0 702.6,156.4 709.5,156.9 704.3,161.4 705.9,168.1 700.0,164.5 694.1,168.1 695.7,161.4 690.5,156.9 697.4,156.4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<polygon points="48.0,372.0 128.0,292.0 212.0,372.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<rect x="160.0" y="296.0" width="26.0" height="50.0" rx="2.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="56.0" y="372.0" width="150.0" height="310.0" rx="0.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<rect x="78.0" y="420.0" width="32.0" height="32.0" rx="0.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="78.0" y="452.0" width="32.0" height="32.0" rx="0.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="110.0" y="420.0" width="32.0" height="32.0" rx="0.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="110.0" y="452.0" width="32.0" height="32.0" rx="0.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="72.0" y="484.0" width="76.0" height="10.0" rx="2.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="138.0" y="560.0" width="56.0" height="122.0" rx="4.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<circle cx="166.0" cy="592.0" r="16.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<circle cx="166.0" cy="592.0" r="8.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+<circle cx="184.0" cy="626.0" r="3.5" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+<rect x="708.0" y="630.0" width="24.0" height="50.0" rx="2.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<polygon points="720.0,350.0 800.0,640.0 640.0,640.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<polygon points="720.0,290.0 785.0,500.0 655.0,500.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<polygon points="720.0,236.0 770.0,380.0 670.0,380.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<polygon points="720.0,212.0 724.2,222.2 735.2,223.1 726.8,230.2 729.4,240.9 720.0,235.2 710.6,240.9 713.2,230.2 704.8,223.1 715.8,222.2" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<circle cx="706.0" cy="340.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<circle cx="742.0" cy="430.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<circle cx="690.0" cy="470.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<circle cx="758.0" cy="570.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<circle cx="680.0" cy="600.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<circle cx="726.0" cy="540.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<rect x="252.0" y="632.0" width="66.0" height="50.0" rx="3.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="246.0" y="620.0" width="78.0" height="14.0" rx="3.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<line x1="285.0" y1="620.0" x2="285.0" y2="682.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<path d="M285,620 C268,602 262,620 285,620 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<path d="M285,620 C302,602 308,620 285,620 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<rect x="548.0" y="644.0" width="50.0" height="38.0" rx="3.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<rect x="544.0" y="634.0" width="58.0" height="12.0" rx="3.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<line x1="573.0" y1="634.0" x2="573.0" y2="682.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<path d="M42,680 Q200,664 330,682 Q470,698 600,680 Q720,666 808,682 L808,690 L42,690 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<g transform="rotate(-20 128 318)">
+<path d="M120,308 Q128,304 136,308 L129,338 Q128,340 127,338 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="124.0" y1="316.0" x2="129.0" y2="316.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="126.0" y1="325.0" x2="131.0" y2="325.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M128,306 Q120,294 122,290 M128,306 L128,290 M128,306 Q136,294 134,290" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(0 98 512)">
+<path d="M90,502 Q98,498 106,502 L99,532 Q98,534 97,532 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="94.0" y1="510.0" x2="99.0" y2="510.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="96.0" y1="519.0" x2="101.0" y2="519.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M98,500 Q90,488 92,484 M98,500 L98,484 M98,500 Q106,488 104,484" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(70 232 676)">
+<path d="M224,666 Q232,662 240,666 L233,696 Q232,698 231,696 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="228.0" y1="674.0" x2="233.0" y2="674.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="230.0" y1="683.0" x2="235.0" y2="683.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M232,664 Q224,652 226,648 M232,664 L232,648 M232,664 Q240,652 238,648" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(10 618 664)">
+<path d="M610,654 Q618,650 626,654 L619,684 Q618,686 617,684 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="614.0" y1="662.0" x2="619.0" y2="662.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="616.0" y1="671.0" x2="621.0" y2="671.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M618,652 Q610,640 612,636 M618,652 L618,636 M618,652 Q626,640 624,636" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(15 700 682)">
+<path d="M692,672 Q700,668 708,672 L701,702 Q700,704 699,702 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="696.0" y1="680.0" x2="701.0" y2="680.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="698.0" y1="689.0" x2="703.0" y2="689.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M700,670 Q692,658 694,654 M700,670 L700,654 M700,670 Q708,658 706,654" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(-15 750 614)">
+<path d="M742,604 Q750,600 758,604 L751,634 Q750,636 749,634 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="746.0" y1="612.0" x2="751.0" y2="612.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="748.0" y1="621.0" x2="753.0" y2="621.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M750,602 Q742,590 744,586 M750,602 L750,586 M750,602 Q758,590 756,586" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<rect x="40.0" y="706.0" width="520.0" height="340.0" rx="18.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<text x="60.0" y="740.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none" >Christmas Eve Mission</text>
+<text x="60.0" y="818.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >2. Who came to visit? Draw its eyes, nose and smile.</text>
+<text x="60.0" y="856.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >3. Find 6 carrots someone left for the visitor.</text>
+<text x="82.0" y="898.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >Color one for each:</text>
+<g transform="rotate(20 260 896)">
+<path d="M252,886 Q260,882 268,886 L261,916 Q260,918 259,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="256.0" y1="894.0" x2="261.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="258.0" y1="903.0" x2="263.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M260,884 Q252,872 254,868 M260,884 L260,868 M260,884 Q268,872 266,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(20 304 896)">
+<path d="M296,886 Q304,882 312,886 L305,916 Q304,918 303,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="300.0" y1="894.0" x2="305.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="302.0" y1="903.0" x2="307.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M304,884 Q296,872 298,868 M304,884 L304,868 M304,884 Q312,872 310,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(20 348 896)">
+<path d="M340,886 Q348,882 356,886 L349,916 Q348,918 347,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="344.0" y1="894.0" x2="349.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="346.0" y1="903.0" x2="351.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M348,884 Q340,872 342,868 M348,884 L348,868 M348,884 Q356,872 354,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(20 392 896)">
+<path d="M384,886 Q392,882 400,886 L393,916 Q392,918 391,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="388.0" y1="894.0" x2="393.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="390.0" y1="903.0" x2="395.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M392,884 Q384,872 386,868 M392,884 L392,868 M392,884 Q400,872 398,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(20 436 896)">
+<path d="M428,886 Q436,882 444,886 L437,916 Q436,918 435,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="432.0" y1="894.0" x2="437.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="434.0" y1="903.0" x2="439.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M436,884 Q428,872 430,868 M436,884 L436,868 M436,884 Q444,872 442,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<g transform="rotate(20 480 896)">
+<path d="M472,886 Q480,882 488,886 L481,916 Q480,918 479,916 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.2" />
+<line x1="476.0" y1="894.0" x2="481.0" y2="894.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<line x1="478.0" y1="903.0" x2="483.0" y2="903.0" stroke="#222" stroke-width="1.6" stroke-linecap="round" />
+<path d="M480,884 Q472,872 474,868 M480,884 L480,868 M480,884 Q488,872 486,868" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+</g>
+<text x="60.0" y="938.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >4. Name the visitor:</text>
+<text x="240.0" y="938.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" data-field="visitor" data-tpl="{visitor}" data-empty="______________">______________</text>
+<text x="60.0" y="976.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >5. Color the house, the tree, the gifts and the sky.</text>
+<!-- level line per variant -->
+<rect x="575.0" y="706.0" width="235.0" height="340.0" rx="18.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" />
+<text x="692.0" y="744.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#222" pointer-events="none" >Reindeer Fact</text>
+<text x="692.0" y="784.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >Reindeer and caribou</text>
+<text x="692.0" y="810.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >are the same kind of</text>
+<text x="692.0" y="836.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >animal. Boy and girl</text>
+<text x="692.0" y="862.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >reindeer both grow</text>
+<text x="692.0" y="888.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >antlers. In most other</text>
+<text x="692.0" y="914.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none" >deer, only boys do!</text>
+<line x1="692.0" y1="975.0" x2="692.0" y2="949.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="959.4" x2="687.0" y2="953.4" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="959.4" x2="697.0" y2="953.4" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="975.0" x2="714.5" y2="962.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="705.5" y1="967.2" x2="708.2" y2="959.9" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="705.5" y1="967.2" x2="713.2" y2="968.6" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="975.0" x2="714.5" y2="988.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="705.5" y1="982.8" x2="713.2" y2="981.4" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="705.5" y1="982.8" x2="708.2" y2="990.1" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="975.0" x2="692.0" y2="1001.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="990.6" x2="697.0" y2="996.6" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="990.6" x2="687.0" y2="996.6" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="975.0" x2="669.5" y2="988.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="678.5" y1="982.8" x2="675.8" y2="990.1" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="678.5" y1="982.8" x2="670.8" y2="981.4" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="692.0" y1="975.0" x2="669.5" y2="962.0" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="678.5" y1="967.2" x2="670.8" y2="968.6" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<line x1="678.5" y1="967.2" x2="675.8" y2="959.9" stroke="#222" stroke-width="2.5" stroke-linecap="round" />
+<circle cx="692.0" cy="975.0" r="8.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2" />
+<g data-variant="ones">
+<text x="425.0" y="118.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none" >Someone landed in the snow on Christmas Eve. Connect 1 to 40 to see who!</text>
+<text x="60.0" y="778.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >1. Connect the dots from 1 to 40, then back to 1.</text>
+<text x="60.0" y="1012.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#222" pointer-events="none" >Level up: try the Count by 5s or 10s version.</text>
+<text x="444.0" y="672.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >1</text>
+<circle cx="441.0" cy="650.8" r="4.6" fill="#222"/>
+<text x="476.7" y="659.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >2</text>
+<circle cx="466.6" cy="641.2" r="4.6" fill="#222"/>
+<text x="504.2" y="625.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >3</text>
+<circle cx="489.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="518.0" y="574.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >4</text>
+<circle cx="501.8" cy="564.4" r="4.6" fill="#222"/>
+<text x="537.4" y="522.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >5</text>
+<circle cx="521.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="547.5" y="462.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >6</text>
+<circle cx="530.6" cy="455.6" r="4.6" fill="#222"/>
+<text x="545.2" y="427.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >7</text>
+<circle cx="530.6" cy="414.0" r="4.6" fill="#222"/>
+<text x="612.4" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >8</text>
+<circle cx="607.4" cy="372.4" r="4.6" fill="#222"/>
+<text x="561.8" y="338.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >9</text>
+<circle cx="562.6" cy="350.0" r="4.6" fill="#222"/>
+<text x="512.5" y="404.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >10</text>
+<circle cx="511.4" cy="382.0" r="4.6" fill="#222"/>
+<text x="485.5" y="361.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >11</text>
+<circle cx="469.8" cy="362.8" r="4.6" fill="#222"/>
+<text x="509.1" y="310.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >12</text>
+<circle cx="495.4" cy="295.6" r="4.6" fill="#222"/>
+<text x="587.8" y="233.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >13</text>
+<circle cx="572.2" cy="234.8" r="4.6" fill="#222"/>
+<text x="506.2" y="243.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >14</text>
+<circle cx="492.2" cy="247.6" r="4.6" fill="#222"/>
+<text x="548.1" y="162.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >15</text>
+<circle cx="537.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="489.8" y="200.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >16</text>
+<circle cx="485.8" cy="212.4" r="4.6" fill="#222"/>
+<text x="478.3" y="165.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >17</text>
+<circle cx="460.2" cy="154.8" r="4.6" fill="#222"/>
+<text x="446.4" y="226.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >18</text>
+<circle cx="463.4" cy="222.0" r="4.6" fill="#222"/>
+<text x="470.6" y="293.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >19</text>
+<circle cx="453.8" cy="286.0" r="4.6" fill="#222"/>
+<text x="452.0" y="383.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >20</text>
+<circle cx="441.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="398.0" y="383.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >21</text>
+<circle cx="409.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="379.4" y="293.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >22</text>
+<circle cx="396.2" cy="286.0" r="4.6" fill="#222"/>
+<text x="403.6" y="226.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >23</text>
+<circle cx="386.6" cy="222.0" r="4.6" fill="#222"/>
+<text x="371.7" y="165.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >24</text>
+<circle cx="389.8" cy="154.8" r="4.6" fill="#222"/>
+<text x="360.2" y="200.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >25</text>
+<circle cx="364.2" cy="212.4" r="4.6" fill="#222"/>
+<text x="301.9" y="162.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >26</text>
+<circle cx="313.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="343.8" y="243.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >27</text>
+<circle cx="357.8" cy="247.6" r="4.6" fill="#222"/>
+<text x="262.2" y="233.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >28</text>
+<circle cx="277.8" cy="234.8" r="4.6" fill="#222"/>
+<text x="340.9" y="310.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >29</text>
+<circle cx="354.6" cy="295.6" r="4.6" fill="#222"/>
+<text x="364.5" y="361.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >30</text>
+<circle cx="380.2" cy="362.8" r="4.6" fill="#222"/>
+<text x="337.5" y="404.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >31</text>
+<circle cx="338.6" cy="382.0" r="4.6" fill="#222"/>
+<text x="288.2" y="338.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >32</text>
+<circle cx="287.4" cy="350.0" r="4.6" fill="#222"/>
+<text x="237.6" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >33</text>
+<circle cx="242.6" cy="372.4" r="4.6" fill="#222"/>
+<text x="304.8" y="427.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >34</text>
+<circle cx="319.4" cy="414.0" r="4.6" fill="#222"/>
+<text x="302.5" y="462.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >35</text>
+<circle cx="319.4" cy="455.6" r="4.6" fill="#222"/>
+<text x="312.6" y="522.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >36</text>
+<circle cx="329.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="332.0" y="574.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >37</text>
+<circle cx="348.2" cy="564.4" r="4.6" fill="#222"/>
+<text x="345.8" y="625.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >38</text>
+<circle cx="361.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="373.3" y="659.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >39</text>
+<circle cx="383.4" cy="641.2" r="4.6" fill="#222"/>
+<text x="406.0" y="672.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >40</text>
+<circle cx="409.0" cy="650.8" r="4.6" fill="#222"/>
+</g>
+<g data-variant="fives" style="display:none">
+<text x="425.0" y="118.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none" >Count by 5s! Connect 5, 10, 15, 20 and keep going all the way to 200.</text>
+<text x="60.0" y="778.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >1. Count by 5s from 5 to 200, then back to 5.</text>
+<text x="60.0" y="1012.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#222" pointer-events="none" >Big kid: say each number out loud as you go.</text>
+<text x="444.0" y="672.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >5</text>
+<circle cx="441.0" cy="650.8" r="4.6" fill="#222"/>
+<text x="476.7" y="659.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >10</text>
+<circle cx="466.6" cy="641.2" r="4.6" fill="#222"/>
+<text x="504.2" y="625.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >15</text>
+<circle cx="489.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="518.0" y="574.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >20</text>
+<circle cx="501.8" cy="564.4" r="4.6" fill="#222"/>
+<text x="537.4" y="522.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >25</text>
+<circle cx="521.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="547.5" y="462.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >30</text>
+<circle cx="530.6" cy="455.6" r="4.6" fill="#222"/>
+<text x="545.2" y="427.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >35</text>
+<circle cx="530.6" cy="414.0" r="4.6" fill="#222"/>
+<text x="612.4" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >40</text>
+<circle cx="607.4" cy="372.4" r="4.6" fill="#222"/>
+<text x="561.8" y="338.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >45</text>
+<circle cx="562.6" cy="350.0" r="4.6" fill="#222"/>
+<text x="512.5" y="404.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >50</text>
+<circle cx="511.4" cy="382.0" r="4.6" fill="#222"/>
+<text x="485.5" y="361.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >55</text>
+<circle cx="469.8" cy="362.8" r="4.6" fill="#222"/>
+<text x="509.1" y="310.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >60</text>
+<circle cx="495.4" cy="295.6" r="4.6" fill="#222"/>
+<text x="587.8" y="233.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >65</text>
+<circle cx="572.2" cy="234.8" r="4.6" fill="#222"/>
+<text x="506.2" y="243.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >70</text>
+<circle cx="492.2" cy="247.6" r="4.6" fill="#222"/>
+<text x="548.1" y="162.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >75</text>
+<circle cx="537.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="489.8" y="200.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >80</text>
+<circle cx="485.8" cy="212.4" r="4.6" fill="#222"/>
+<text x="478.3" y="165.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >85</text>
+<circle cx="460.2" cy="154.8" r="4.6" fill="#222"/>
+<text x="446.4" y="226.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >90</text>
+<circle cx="463.4" cy="222.0" r="4.6" fill="#222"/>
+<text x="470.6" y="293.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >95</text>
+<circle cx="453.8" cy="286.0" r="4.6" fill="#222"/>
+<text x="454.6" y="387.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >100</text>
+<circle cx="441.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="395.4" y="387.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >105</text>
+<circle cx="409.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="375.4" y="294.2" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >110</text>
+<circle cx="396.2" cy="286.0" r="4.6" fill="#222"/>
+<text x="407.6" y="225.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >115</text>
+<circle cx="386.6" cy="222.0" r="4.6" fill="#222"/>
+<text x="372.6" y="161.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >120</text>
+<circle cx="389.8" cy="154.8" r="4.6" fill="#222"/>
+<text x="359.3" y="197.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >125</text>
+<circle cx="364.2" cy="212.4" r="4.6" fill="#222"/>
+<text x="299.3" y="159.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >130</text>
+<circle cx="313.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="340.5" y="240.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >135</text>
+<circle cx="357.8" cy="247.6" r="4.6" fill="#222"/>
+<text x="258.6" y="231.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >140</text>
+<circle cx="277.8" cy="234.8" r="4.6" fill="#222"/>
+<text x="337.7" y="313.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >145</text>
+<circle cx="354.6" cy="295.6" r="4.6" fill="#222"/>
+<text x="360.8" y="359.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >150</text>
+<circle cx="380.2" cy="362.8" r="4.6" fill="#222"/>
+<text x="337.3" y="408.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >155</text>
+<circle cx="338.6" cy="382.0" r="4.6" fill="#222"/>
+<text x="288.4" y="334.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >160</text>
+<circle cx="287.4" cy="350.0" r="4.6" fill="#222"/>
+<text x="233.6" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >165</text>
+<circle cx="242.6" cy="372.4" r="4.6" fill="#222"/>
+<text x="301.4" y="429.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >170</text>
+<circle cx="319.4" cy="414.0" r="4.6" fill="#222"/>
+<text x="298.5" y="462.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >175</text>
+<circle cx="319.4" cy="455.6" r="4.6" fill="#222"/>
+<text x="308.7" y="523.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >180</text>
+<circle cx="329.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="328.2" y="575.8" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >185</text>
+<circle cx="348.2" cy="564.4" r="4.6" fill="#222"/>
+<text x="342.2" y="626.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >190</text>
+<circle cx="361.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="371.0" y="663.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >195</text>
+<circle cx="383.4" cy="641.2" r="4.6" fill="#222"/>
+<text x="405.3" y="676.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >200</text>
+<circle cx="409.0" cy="650.8" r="4.6" fill="#222"/>
+</g>
+<g data-variant="tens" style="display:none">
+<text x="425.0" y="118.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none" >Count by 10s! Connect 10, 20, 30, 40 and keep going all the way to 400.</text>
+<text x="60.0" y="778.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >1. Count by 10s from 10 to 400, then back to 10.</text>
+<text x="60.0" y="1012.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#222" pointer-events="none" >Big kid: what number would come after 400?</text>
+<text x="444.0" y="672.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >10</text>
+<circle cx="441.0" cy="650.8" r="4.6" fill="#222"/>
+<text x="476.7" y="659.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >20</text>
+<circle cx="466.6" cy="641.2" r="4.6" fill="#222"/>
+<text x="504.2" y="625.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >30</text>
+<circle cx="489.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="518.0" y="574.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >40</text>
+<circle cx="501.8" cy="564.4" r="4.6" fill="#222"/>
+<text x="537.4" y="522.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >50</text>
+<circle cx="521.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="547.5" y="462.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >60</text>
+<circle cx="530.6" cy="455.6" r="4.6" fill="#222"/>
+<text x="545.2" y="427.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >70</text>
+<circle cx="530.6" cy="414.0" r="4.6" fill="#222"/>
+<text x="612.4" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >80</text>
+<circle cx="607.4" cy="372.4" r="4.6" fill="#222"/>
+<text x="561.8" y="338.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >90</text>
+<circle cx="562.6" cy="350.0" r="4.6" fill="#222"/>
+<text x="512.7" y="408.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >100</text>
+<circle cx="511.4" cy="382.0" r="4.6" fill="#222"/>
+<text x="489.2" y="359.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >110</text>
+<circle cx="469.8" cy="362.8" r="4.6" fill="#222"/>
+<text x="512.3" y="313.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >120</text>
+<circle cx="495.4" cy="295.6" r="4.6" fill="#222"/>
+<text x="591.4" y="231.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >130</text>
+<circle cx="572.2" cy="234.8" r="4.6" fill="#222"/>
+<text x="509.5" y="240.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >140</text>
+<circle cx="492.2" cy="247.6" r="4.6" fill="#222"/>
+<text x="550.7" y="159.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >150</text>
+<circle cx="537.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="490.7" y="197.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >160</text>
+<circle cx="485.8" cy="212.4" r="4.6" fill="#222"/>
+<text x="477.4" y="161.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >170</text>
+<circle cx="460.2" cy="154.8" r="4.6" fill="#222"/>
+<text x="442.4" y="225.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >180</text>
+<circle cx="463.4" cy="222.0" r="4.6" fill="#222"/>
+<text x="474.6" y="294.2" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >190</text>
+<circle cx="453.8" cy="286.0" r="4.6" fill="#222"/>
+<text x="454.6" y="387.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >200</text>
+<circle cx="441.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="395.4" y="387.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >210</text>
+<circle cx="409.0" cy="366.0" r="4.6" fill="#222"/>
+<text x="375.4" y="294.2" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >220</text>
+<circle cx="396.2" cy="286.0" r="4.6" fill="#222"/>
+<text x="407.6" y="225.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >230</text>
+<circle cx="386.6" cy="222.0" r="4.6" fill="#222"/>
+<text x="372.6" y="161.4" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >240</text>
+<circle cx="389.8" cy="154.8" r="4.6" fill="#222"/>
+<text x="359.3" y="197.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >250</text>
+<circle cx="364.2" cy="212.4" r="4.6" fill="#222"/>
+<text x="299.3" y="159.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >260</text>
+<circle cx="313.0" cy="170.8" r="4.6" fill="#222"/>
+<text x="340.5" y="240.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >270</text>
+<circle cx="357.8" cy="247.6" r="4.6" fill="#222"/>
+<text x="258.6" y="231.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >280</text>
+<circle cx="277.8" cy="234.8" r="4.6" fill="#222"/>
+<text x="337.7" y="313.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >290</text>
+<circle cx="354.6" cy="295.6" r="4.6" fill="#222"/>
+<text x="360.8" y="359.9" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >300</text>
+<circle cx="380.2" cy="362.8" r="4.6" fill="#222"/>
+<text x="337.3" y="408.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >310</text>
+<circle cx="338.6" cy="382.0" r="4.6" fill="#222"/>
+<text x="288.4" y="334.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >320</text>
+<circle cx="287.4" cy="350.0" r="4.6" fill="#222"/>
+<text x="233.6" y="361.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >330</text>
+<circle cx="242.6" cy="372.4" r="4.6" fill="#222"/>
+<text x="301.4" y="429.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >340</text>
+<circle cx="319.4" cy="414.0" r="4.6" fill="#222"/>
+<text x="298.5" y="462.3" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >350</text>
+<circle cx="319.4" cy="455.6" r="4.6" fill="#222"/>
+<text x="308.7" y="523.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >360</text>
+<circle cx="329.0" cy="513.2" r="4.6" fill="#222"/>
+<text x="328.2" y="575.8" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >370</text>
+<circle cx="348.2" cy="564.4" r="4.6" fill="#222"/>
+<text x="342.2" y="626.7" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >380</text>
+<circle cx="361.0" cy="612.4" r="4.6" fill="#222"/>
+<text x="371.0" y="663.1" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >390</text>
+<circle cx="383.4" cy="641.2" r="4.6" fill="#222"/>
+<text x="405.3" y="676.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none" >400</text>
+<circle cx="409.0" cy="650.8" r="4.6" fill="#222"/>
+</g>
+<g data-variant="key" style="display:none">
+<text x="425.0" y="118.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none" >Answer key: a reindeer came to visit! The 6 carrots are circled.</text>
+<text x="60.0" y="778.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="400" fill="#222" pointer-events="none" >1. Connect the dots in order, then back to the start.</text>
+<text x="60.0" y="1012.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#222" pointer-events="none" >All done? Color the reindeer and the night sky.</text>
+<polygon points="441.0,650.8 466.6,641.2 489.0,612.4 501.8,564.4 521.0,513.2 530.6,455.6 530.6,414.0 607.4,372.4 562.6,350.0 511.4,382.0 469.8,362.8 495.4,295.6 572.2,234.8 492.2,247.6 537.0,170.8 485.8,212.4 460.2,154.8 463.4,222.0 453.8,286.0 441.0,366.0 409.0,366.0 396.2,286.0 386.6,222.0 389.8,154.8 364.2,212.4 313.0,170.8 357.8,247.6 277.8,234.8 354.6,295.6 380.2,362.8 338.6,382.0 287.4,350.0 242.6,372.4 319.4,414.0 319.4,455.6 329.0,513.2 348.2,564.4 361.0,612.4 383.4,641.2 409.0,650.8" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5" />
+<circle cx="401.0" cy="455.6" r="5.0" fill="#222"/>
+<circle cx="449.0" cy="455.6" r="5.0" fill="#222"/>
+<circle cx="425.0" cy="606.0" r="19.2" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<path d="M405.8,636.4 Q425.0,647.6 444.2,636.4" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" />
+<circle cx="128.0" cy="315.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="98.0" cy="509.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="232.0" cy="673.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="618.0" cy="661.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="700.0" cy="679.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+<circle cx="750.0" cy="611.0" r="24.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" stroke-dasharray="5 5"/>
+</g>
+<text x="805" y="1068" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="13" fill="#888">printablesprout.com</text>
+</svg>
