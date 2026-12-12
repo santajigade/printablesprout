@@ -21,7 +21,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 10 | done 2026-12-08 | the-clever-rabbit-and-the-lion | Classic Tales | classic: Panchatantra (read from the Hitopadesa version, Wiggin and Smith 1922) | Early reader | Brains over strength |
 | 11 | done 2026-12-09 | the-talkative-tortoise | Classic Tales | classic: Jataka Tales (Jacobs, Indian Fairy Tales 1892; same tale is in the Panchatantra) | Early reader | Knowing when to stay quiet |
 | 12 | done 2026-12-10 | the-blue-jackal | Classic Tales | classic: Panchatantra | Confident reader | Being yourself |
-| 13 | todo | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
+| 13 | done 2026-12-12 | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
 | 14 | done 2026-12-11 | the-elves-and-the-shoemaker | Classic Tales | classic: Brothers Grimm | Early reader | Gratitude and giving back |
 | 15 | todo | the-ugly-duckling | Classic Tales | classic: Hans Christian Andersen | Early reader | Everyone grows in their own time |
 | 16 | todo | the-emperors-new-clothes | Classic Tales | classic: Hans Christian Andersen | Confident reader | Speaking up honestly |
@@ -42,7 +42,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 31 | done 2026-12-09 | washing-hands-superhero | Good Habits | original | Read aloud | Handwashing steps from the CDC |
 | 32 | done 2026-12-10 | helping-dad-in-the-kitchen | Family and Respect | original | Early reader | Helping parents and saying thank you |
 | 33 | done 2026-12-11 | grandpas-garden-secret | Family and Respect | original | Early reader | Respecting elders and learning from them |
-| 34 | todo | listening-to-mom | Family and Respect | original | Read aloud | Why we listen to parents, gently told |
+| 34 | done 2026-12-12 | listening-to-mom | Family and Respect | original | Read aloud | Why we listen to parents, gently told |
 | 35 | todo | the-family-chore-team | Family and Respect | original | Early reader | Everyone helps at home, links to chore chart |
 | 36 | todo | a-letter-for-grandma | Family and Respect | original | Confident reader | Showing love to grandparents |
 | 37 | todo | the-new-baby-sister | Family and Respect | original | Early reader | Big sibling feelings and helping |
@@ -69,3 +69,33 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 58 | done 2026-12-02 | the-new-years-promise | Holiday Stories | original | Early reader | Setting a small goal for the new year |
 | 59 | todo | the-valentines-surprise | Holiday Stories | original | Read aloud | Showing kindness to classmates |
 | 60 | todo | the-hundredth-day-party | Holiday Stories | original | Early reader | Counting to 100 at school |
+| 61 | todo | the-christmas-giving-box | Holiday Stories | original | Early reader | Giving toys and food at Christmas, with a family giving box activity |
+| 62 | todo | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
+| 63 | todo | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
+| 64 | todo | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
+| 65 | todo | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
+| 66 | todo | the-gingerbread-man | Classic Tales | classic: American folk tale (St. Nicholas Magazine, 1875) | Read aloud | Gentle ending; staying close and not trusting tricksters |
+| 67 | todo | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
+| 68 | todo | the-princess-and-the-pea | Classic Tales | classic: Hans Christian Andersen | Early reader | Noticing small things and being yourself |
+| 69 | todo | the-dog-and-his-reflection | Classic Tales | classic: Aesop's Fables | Read aloud | Being happy with what you have |
+| 70 | todo | the-milkmaid-and-her-pail | Classic Tales | classic: Aesop's Fables | Early reader | Dream big, but take one step at a time |
+| 71 | todo | how-the-rhinoceros-got-his-skin | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Good manners and sharing food |
+| 72 | todo | the-white-seal | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Never giving up on finding a safe home, told gently |
+| 73 | todo | how-the-whale-got-his-throat | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Thinking your way out of trouble |
+| 74 | todo | the-butterfly-that-stamped | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Not bragging, and keeping peace at home |
+| 75 | todo | the-ready-for-school-race | Good Habits | original | Read aloud | Getting ready in the morning, links to morning routine chart |
+| 76 | todo | the-water-bottle-buddy | Good Habits | original | Early reader | Drinking water during the day, CDC facts |
+| 77 | todo | the-library-book-promise | Good Habits | original | Early reader | Taking care of borrowed things |
+| 78 | todo | the-coat-flip-trick | Good Habits | original | Read aloud | Learning to do things by yourself |
+| 79 | todo | the-grandparents-video-call | Family and Respect | original | Read aloud | Kind words and good manners with faraway family |
+| 80 | todo | the-homework-helper-sibling | Family and Respect | original | Early reader | Patience and helping a younger brother or sister |
+| 81 | todo | the-family-game-night | Family and Respect | original | Early reader | Taking turns and losing kindly |
+| 82 | todo | the-inside-voice-outside-voice | Good Communication | original | Read aloud | Using the right voice for the place |
+| 83 | todo | waiting-my-turn-to-talk | Good Communication | original | Early reader | Not interrupting, with a talking stick activity |
+| 84 | todo | the-thank-you-letter | Good Communication | original | Confident reader | Writing a real thank you note, links to Christmas thank you notes |
+| 85 | todo | the-snow-day-helpers | Kindness and Friends | original | Early reader | Helping a neighbor after a snowfall |
+| 86 | todo | when-best-friends-disagree | Kindness and Friends | original | Confident reader | Solving a disagreement kindly |
+| 87 | todo | the-card-for-everyone | Kindness and Friends | original | Read aloud | Including every classmate |
+| 88 | todo | why-the-moon-changes-shape | Learning and Science | original | Early reader | Moon phases, NASA facts, with a moon diary activity |
+| 89 | todo | the-penguin-and-polar-bear-mix-up | Learning and Science | original | Read aloud | Penguins live in the south, polar bears in the north, NOAA or zoo facts |
+| 90 | todo | the-dream-kindness-paper-chain | Holiday Stories | original | Early reader | Kindness and fairness for Martin Luther King Jr. Day, facts from official sources, no likeness of real people |
