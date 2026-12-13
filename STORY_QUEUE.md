@@ -69,9 +69,9 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 58 | done 2026-12-02 | the-new-years-promise | Holiday Stories | original | Early reader | Setting a small goal for the new year |
 | 59 | todo | the-valentines-surprise | Holiday Stories | original | Read aloud | Showing kindness to classmates |
 | 60 | todo | the-hundredth-day-party | Holiday Stories | original | Early reader | Counting to 100 at school |
-| 61 | todo | the-christmas-giving-box | Holiday Stories | original | Early reader | Giving toys and food at Christmas, with a family giving box activity |
+| 61 | done 2026-12-13 | the-christmas-giving-box | Holiday Stories | original | Early reader | Giving toys and food at Christmas, with a family giving box activity |
 | 62 | todo | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
-| 63 | todo | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
+| 63 | done 2026-12-13 | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
 | 64 | todo | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
 | 65 | todo | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
 | 66 | todo | the-gingerbread-man | Classic Tales | classic: American folk tale (St. Nicholas Magazine, 1875) | Read aloud | Gentle ending; staying close and not trusting tricksters |
