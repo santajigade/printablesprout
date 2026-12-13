@@ -67,14 +67,14 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 57 | skip (too close to measuring-length-game, which has a Line them up level) | big-small-sort | Big, Middle, Small | brain | 3-5 | line up three to five pictures from smallest to biggest | activities category |
 | 58 | done 2026-12-11 | hindi-consonants-game | Hindi Vyanjan Match | hindi-marathi | 3-5, 6-8 | see a picture word, tap its first Hindi consonant; verify every word and letter from 2 sources | activities category |
 | 59 | done 2026-12-12 | sentence-building-game | Benny's Word Bridge | english | 6-8 | tap word tiles in order to make a sentence that matches the picture | thanksgiving-word-search |
-| 60 | todo | shadow-match | Shadow Match | brain | 3-5, 6-8 | match each picture to its shadow outline; later levels rotate the shadow | activities category |
+| 60 | done 2026-12-13 | shadow-matching-game | Shadow Match | brain | 3-5, 6-8 | match each picture to its shadow outline; later levels rotate the shadow | activities category |
 | 61 | todo | healthy-plate | Build a Plate | life | 6-8 | fill a plate with foods from each group; facts from MyPlate (USDA) pages read in the run | activities category |
 | 62 | todo | missing-number | Missing Number Grid | math | 6-8 | find the missing numbers on a hundred chart patch | activities category |
 | 63 | done 2026-12-10 | punctuation-game | Inky's Print Shop | english | 6-8, 9-10 | drag end marks, commas and apostrophes into sentences and tap words that need capitals; 5 levels | christmas-thank-you-notes-for-kids |
 | 64 | todo | marathi-shabd | Marathi Picture Words | hindi-marathi | 6-8 | match simple Marathi words to pictures; verify words in 2 dictionaries | activities category |
 | 65 | done 2026-12-11 | lights-out-puzzle-game | Lights Out Grid | brain | 9-10 | tap a light to flip it and its neighbors; turn every light off on 3x3, 4x4 and 5x5 boards with a move counter | activities category |
 | 66 | done 2026-12-12 | pipe-puzzle-game | Moss's Water Pipes | brain | 9-10 | rotate pipe tiles so water flows from the tank to the garden; bigger boards and dead ends each level | activities category |
-| 67 | todo | factor-hunt | Factor Hunt | math | 9-10 | claim numbers on a 1 to 50 board by naming factors; two step scoring rounds against a friendly computer | activities category |
+| 67 | done 2026-12-13 | factor-game | Factor Hunt | math | 9-10 | claim numbers on a 1 to 50 board by naming factors; two step scoring rounds against a friendly computer | activities category |
 | 68 | todo | budget-shop | Pocket Money Planner | life | 9-10 | plan a shopping list under a budget over three trips, with change and savings goals | reward-sticker-chart |
 | 69 | todo | synonym-climb | Synonym Mountain | english | 9-10 | climb by picking words with the same meaning, then the opposite, then the best word for a sentence; words checked in a major dictionary | activities category |
 | 70 | todo | sliding-tiles | Sliding Picture Puzzle | brain | 9-10 | slide tiles to rebuild an original picture on 3x3, then 4x4, with a move counter and hint | activities category |
