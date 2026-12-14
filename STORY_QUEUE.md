@@ -23,7 +23,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 12 | done 2026-12-10 | the-blue-jackal | Classic Tales | classic: Panchatantra | Confident reader | Being yourself |
 | 13 | done 2026-12-12 | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
 | 14 | done 2026-12-11 | the-elves-and-the-shoemaker | Classic Tales | classic: Brothers Grimm | Early reader | Gratitude and giving back |
-| 15 | todo | the-ugly-duckling | Classic Tales | classic: Hans Christian Andersen | Early reader | Everyone grows in their own time |
+| 15 | done 2026-12-14 | the-ugly-duckling | Classic Tales | classic: Hans Christian Andersen | Early reader | Everyone grows in their own time |
 | 16 | todo | the-emperors-new-clothes | Classic Tales | classic: Hans Christian Andersen | Confident reader | Speaking up honestly |
 | 17 | todo | birbal-and-the-crows | Classic Tales | classic: Akbar and Birbal folk tales | Confident reader | Clever answers and good humor |
 | 18 | todo | tenali-rama-and-the-thieves | Classic Tales | classic: Tenali Rama folk tales | Confident reader | Smart thinking to stay safe |
@@ -70,7 +70,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 59 | todo | the-valentines-surprise | Holiday Stories | original | Read aloud | Showing kindness to classmates |
 | 60 | todo | the-hundredth-day-party | Holiday Stories | original | Early reader | Counting to 100 at school |
 | 61 | done 2026-12-13 | the-christmas-giving-box | Holiday Stories | original | Early reader | Giving toys and food at Christmas, with a family giving box activity |
-| 62 | todo | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
+| 62 | done 2026-12-14 | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
 | 63 | done 2026-12-13 | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
 | 64 | todo | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
 | 65 | todo | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
