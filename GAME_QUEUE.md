@@ -71,12 +71,12 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 61 | skip (MyPlate sidelined by the 2025-2030 Dietary Guidelines; food group advice in flux) | healthy-plate | Build a Plate | life | 6-8 | fill a plate with foods from each group; facts from MyPlate (USDA) pages read in the run | activities category |
 | 62 | done 2026-12-14 | hundred-chart-game | Missing Number Grid | math | 6-8 | find the missing numbers on a hundred chart patch | activities category |
 | 63 | done 2026-12-10 | punctuation-game | Inky's Print Shop | english | 6-8, 9-10 | drag end marks, commas and apostrophes into sentences and tap words that need capitals; 5 levels | christmas-thank-you-notes-for-kids |
-| 64 | todo | marathi-shabd | Marathi Picture Words | hindi-marathi | 6-8 | match simple Marathi words to pictures; verify words in 2 dictionaries | activities category |
+| 64 | done 2026-12-15 | marathi-words-game | Marathi Picture Words | hindi-marathi | 6-8 | match simple Marathi words to pictures; verify words in 2 dictionaries | activities category |
 | 65 | done 2026-12-11 | lights-out-puzzle-game | Lights Out Grid | brain | 9-10 | tap a light to flip it and its neighbors; turn every light off on 3x3, 4x4 and 5x5 boards with a move counter | activities category |
 | 66 | done 2026-12-12 | pipe-puzzle-game | Moss's Water Pipes | brain | 9-10 | rotate pipe tiles so water flows from the tank to the garden; bigger boards and dead ends each level | activities category |
 | 67 | done 2026-12-13 | factor-game | Factor Hunt | math | 9-10 | claim numbers on a 1 to 50 board by naming factors; two step scoring rounds against a friendly computer | activities category |
 | 68 | done 2026-12-14 | budgeting-game | Pocket Money Planner | life | 9-10 | plan a shopping list under a budget over three trips, with change and savings goals | reward-sticker-chart |
-| 69 | todo | synonym-climb | Synonym Mountain | english | 9-10 | climb by picking words with the same meaning, then the opposite, then the best word for a sentence; words checked in a major dictionary | activities category |
+| 69 | done 2026-12-15 | synonyms-game | Synonym Mountain | english | 9-10 | climb by picking words with the same meaning, then the opposite, then the best word for a sentence; words checked in a major dictionary | activities category |
 | 70 | todo | sliding-tiles | Sliding Picture Puzzle | brain | 9-10 | slide tiles to rebuild an original picture on 3x3, then 4x4, with a move counter and hint | activities category |
 | 71 | todo | feelings-faces | Feelings Faces | life | 3-5 | name the feeling on a simple drawn face and pick a calm-down idea; check wording with AAP pages | activities category |
 | 72 | todo | number-bonds | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
