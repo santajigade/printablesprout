@@ -24,7 +24,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 13 | done 2026-12-12 | the-monkey-king-bridge | Classic Tales | classic: Jataka Tales | Confident reader | A leader who cares for others |
 | 14 | done 2026-12-11 | the-elves-and-the-shoemaker | Classic Tales | classic: Brothers Grimm | Early reader | Gratitude and giving back |
 | 15 | done 2026-12-14 | the-ugly-duckling | Classic Tales | classic: Hans Christian Andersen | Early reader | Everyone grows in their own time |
-| 16 | todo | the-emperors-new-clothes | Classic Tales | classic: Hans Christian Andersen | Confident reader | Speaking up honestly |
+| 16 | done 2026-12-15 | the-emperors-new-clothes | Classic Tales | classic: Hans Christian Andersen | Confident reader | Speaking up honestly |
 | 17 | todo | birbal-and-the-crows | Classic Tales | classic: Akbar and Birbal folk tales | Confident reader | Clever answers and good humor |
 | 18 | todo | tenali-rama-and-the-thieves | Classic Tales | classic: Tenali Rama folk tales | Confident reader | Smart thinking to stay safe |
 | 19 | done 2026-11-25 | mowgli-joins-the-wolf-pack | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Belonging and family, told gently; our own character designs only |
@@ -43,7 +43,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 32 | done 2026-12-10 | helping-dad-in-the-kitchen | Family and Respect | original | Early reader | Helping parents and saying thank you |
 | 33 | done 2026-12-11 | grandpas-garden-secret | Family and Respect | original | Early reader | Respecting elders and learning from them |
 | 34 | done 2026-12-12 | listening-to-mom | Family and Respect | original | Read aloud | Why we listen to parents, gently told |
-| 35 | todo | the-family-chore-team | Family and Respect | original | Early reader | Everyone helps at home, links to chore chart |
+| 35 | done 2026-12-15 | the-family-chore-team | Family and Respect | original | Early reader | Everyone helps at home, links to chore chart |
 | 36 | todo | a-letter-for-grandma | Family and Respect | original | Confident reader | Showing love to grandparents |
 | 37 | todo | the-new-baby-sister | Family and Respect | original | Early reader | Big sibling feelings and helping |
 | 38 | todo | the-magic-words | Good Communication | original | Read aloud | Please, thank you and sorry |
