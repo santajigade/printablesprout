@@ -310,3 +310,11 @@ body { padding-top: var(--hh); }
 .type-tile strong { font-family: var(--head); font-weight: 600; font-size: 19px; padding: 0 4px; }
 .type-sub { font-size: 14px; color: #4f463f; padding: 0 4px; }
 @media (max-width: 600px) { .type-tile { padding: 8px 8px 12px; } .type-tile strong { font-size: 16px; } .type-sub { font-size: 13px; } .type-pic.is-sheet { padding: 6px 6px 0; } }
+
+/* home: name tracing tool promo */
+.tool-promo { display: flex; align-items: center; gap: 22px; background: #eaf4fb; border: 1px solid #cfe3f1; border-radius: 22px; padding: 16px 24px; text-decoration: none; color: var(--ink); margin-top: 10px; }
+.tool-promo img { width: 92px; height: auto; border-radius: 6px; box-shadow: 0 4px 12px rgba(40,60,80,.15); background: #fff; }
+.tool-promo span:not(.btn) { flex: 1; font-size: 16px; color: var(--muted); }
+.tool-promo strong { display: block; font-size: 21px; color: var(--ink); margin-bottom: 2px; }
+.tool-promo:hover { border-color: #9cc6e4; color: var(--ink); }
+@media (max-width: 640px) { .tool-promo { flex-wrap: wrap; } .tool-promo .btn { width: 100%; text-align: center; } }

@@ -17,6 +17,7 @@ The daily learning games run (2 games a day since 2026-12-01, at least 1 a big g
 - `src/lib/games.ts`, `src/pages/games/`, `public/js/games/` (`kit.js` = shared sounds, confetti and game frame), `public/images/games/`, `src/styles/games.css` : the learning games at /games/ (child directed: no analytics, ads or external links)
 - `scripts/check_games.py` and `scripts/playtest_games.py` : game checks and the browser play test
 - `src/content/stories/<slug>.md`, `public/stories/<slug>/<keyword-name>.svg`, `src/pages/stories/` : illustrated kids' stories at /stories/<slug>/ (blog style). Draw illustrations with `scripts/stories/kit.py`; share images with `python3 scripts/stories/render_story.py <slug>`; no Read Story narration (button removed 2026-12-10)
+- `src/pages/name-tracing-worksheet.astro`, `public/js/name-tracing.js`, `public/js/name-tracing-font.js` (Hershey Sans and EMS Allure single stroke letters) : the free Name Tracing Worksheet Maker at /name-tracing-worksheet/ (social images: `python3 scripts/render_name_tracing.py`)
 - `scripts/check.py` : quality checks, must pass before every push
 - `scripts/dupes.py` : duplicate check, run before every new topic
 - `scripts/social/` : daily social videos, thumbnails and jingle (see `SOCIAL_RUN.md`); output goes to `social-out/` (git ignored, never deployed)

@@ -47,6 +47,7 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [
     </form>
     <div class="chips">
       {OCCASIONS.filter((o) => items.some((p) => p.data.occasion === o.slug)).slice(0, 3).map((o) => <a class="chip" href={`/holiday/${o.slug}/`}>{o.name}</a>)}
+      <a class="chip" href="/name-tracing-worksheet/">Name tracing</a>
       <a class="chip" href="/category/chore-reward-charts/">Chore charts</a>
       <a class="chip" href="/category/coloring-pages/">Coloring pages</a>
     </div>
@@ -62,6 +63,14 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [
         </a>
       ))}
     </div>
+  </section>
+
+  <section class="wrap">
+    <a class="tool-promo" href="/name-tracing-worksheet/">
+      <img src="/images/name-tracing-worksheet.png" alt="Name tracing worksheet with the name Ava" width="600" height="776" loading="lazy" />
+      <span><strong>New: Name Tracing Worksheet Maker</strong>Type your child's name, pick print or cursive, and print a tracing sheet in seconds. Class sets for teachers too.</span>
+      <span class="btn btn-accent">Make a sheet</span>
+    </a>
   </section>
 
   <section class="wrap section">

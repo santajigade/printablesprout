@@ -49,6 +49,7 @@ def check(path):
     internal = re.findall(r'\]\((/[a-z0-9-]+/)\)', body)
     existing = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(ROOT, 'src/content/printables/*.md'))}
     pages = {os.path.basename(p)[:-3] for p in glob.glob(os.path.join(ROOT, 'src/content/pages/*.md'))}
+    pages |= {os.path.basename(p)[:-6] for p in glob.glob(os.path.join(ROOT, 'src/pages/*.astro'))}  # tool pages such as name-tracing-worksheet
     if len(existing) > 3 and len(internal) < 2: warn(slug, f'{len(internal)} internal links (aim 2 or 3)')
     for u in internal:
         s = u.strip('/')

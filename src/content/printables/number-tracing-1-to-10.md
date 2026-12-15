@@ -71,6 +71,6 @@ Every child learns at their own pace. If you have questions about how your child
 
 ## More counting fun
 
-When ten feels easy, the [100th day of school printable](/100th-day-of-school-printable/) stretches counting much further. Kids who like matching numbers to colors can try the [turkey color by number](/turkey-color-by-number/) or the [Christmas color by number](/christmas-color-by-number/).
+When ten feels easy, the [100th day of school printable](/100th-day-of-school-printable/) stretches counting much further. Kids who like matching numbers to colors can try the [turkey color by number](/turkey-color-by-number/) or the [Christmas color by number](/christmas-color-by-number/). For letters, make a [name tracing worksheet](/name-tracing-worksheet/) with your child's own name.
 
 General information, not professional advice.
