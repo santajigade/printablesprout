@@ -77,8 +77,8 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 67 | done 2026-12-13 | factor-game | Factor Hunt | math | 9-10 | claim numbers on a 1 to 50 board by naming factors; two step scoring rounds against a friendly computer | activities category |
 | 68 | done 2026-12-14 | budgeting-game | Pocket Money Planner | life | 9-10 | plan a shopping list under a budget over three trips, with change and savings goals | reward-sticker-chart |
 | 69 | done 2026-12-15 | synonyms-game | Synonym Mountain | english | 9-10 | climb by picking words with the same meaning, then the opposite, then the best word for a sentence; words checked in a major dictionary | activities category |
-| 70 | todo | sliding-tiles | Sliding Picture Puzzle | brain | 9-10 | slide tiles to rebuild an original picture on 3x3, then 4x4, with a move counter and hint | activities category |
-| 71 | todo | feelings-faces | Feelings Faces | life | 3-5 | name the feeling on a simple drawn face and pick a calm-down idea; check wording with AAP pages | activities category |
+| 70 | done 2026-12-16 | sliding-puzzle-game | Sliding Picture Puzzle | brain | 9-10 | slide tiles to rebuild an original picture on 3x3, then 4x4, with a move counter and hint | activities category |
+| 71 | done 2026-12-16 | feelings-game | Feelings Faces | life | 3-5 | name the feeling on a simple drawn face and pick a calm-down idea; check wording with AAP pages | activities category |
 | 72 | todo | number-bonds | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
 | 73 | todo | hindi-matra | Hindi Matra Builder | hindi-marathi | 6-8, 9-10 | add the right vowel sign (matra) to a consonant to spell a picture word; verify every word twice | activities category |
 | 74 | todo | ordering-fractions | Fraction Line Up | math | 9-10 | drag fraction cards into order from smallest to biggest, then place them on a number line | activities category |

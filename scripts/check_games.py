@@ -48,7 +48,7 @@ for b in blocks:
         elif href.startswith('/games/'):
             if href.strip('/').split('/')[-1] not in [field(x, 'slug') for x in blocks]: err(f'{slug}: link to missing game {href}')
         elif href.startswith('/category/') or href.startswith('/privacy'): pass
-        elif href.strip('/') not in printables: err(f'{slug}: internal link to missing page {href}')
+        elif href.strip('/') not in printables and not os.path.isfile(os.path.join(ROOT, 'src/pages', href.strip('/') + '.astro')): err(f'{slug}: internal link to missing page {href}')
     if len(re.findall(r'\{ h: ', b)) < 3: err(f'{slug}: needs at least 3 text sections')
     if len(re.findall(r'\{ q: ', b)) < 3: err(f'{slug}: needs at least 3 FAQs')
     text = re.sub(r'<[^>]+>', ' ', b)
