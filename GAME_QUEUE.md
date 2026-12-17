@@ -79,8 +79,8 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 69 | done 2026-12-15 | synonyms-game | Synonym Mountain | english | 9-10 | climb by picking words with the same meaning, then the opposite, then the best word for a sentence; words checked in a major dictionary | activities category |
 | 70 | done 2026-12-16 | sliding-puzzle-game | Sliding Picture Puzzle | brain | 9-10 | slide tiles to rebuild an original picture on 3x3, then 4x4, with a move counter and hint | activities category |
 | 71 | done 2026-12-16 | feelings-game | Feelings Faces | life | 3-5 | name the feeling on a simple drawn face and pick a calm-down idea; check wording with AAP pages | activities category |
-| 72 | todo | number-bonds | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
-| 73 | todo | hindi-matra | Hindi Matra Builder | hindi-marathi | 6-8, 9-10 | add the right vowel sign (matra) to a consonant to spell a picture word; verify every word twice | activities category |
+| 72 | done 2026-12-17 | number-bonds-game | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
+| 73 | done 2026-12-17 | hindi-matra-game | Hindi Matra Builder | hindi-marathi | 6-8, 9-10 | add the right vowel sign (matra) to a consonant to spell a picture word; verify every word twice | activities category |
 | 74 | todo | ordering-fractions | Fraction Line Up | math | 9-10 | drag fraction cards into order from smallest to biggest, then place them on a number line | activities category |
 | 75 | todo | bus-stop-math | Bus Stop Math | math | 6-8 | people get on and off a bus at each stop; drag riders on and off, then say how many are on board | activities category |
 | 76 | todo | shape-attributes-game | Shape Detective | math | 6-8 | open a gate only for shapes that fit a rule (4 sides, a right angle, no corners); later rules combine two attributes | activities category |
