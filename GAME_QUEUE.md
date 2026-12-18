@@ -81,13 +81,13 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 71 | done 2026-12-16 | feelings-game | Feelings Faces | life | 3-5 | name the feeling on a simple drawn face and pick a calm-down idea; check wording with AAP pages | activities category |
 | 72 | done 2026-12-17 | number-bonds-game | Number Bonds | math | 3-5, 6-8 | split a number into two parts with counters, all the ways to make 5, then 10 | activities category |
 | 73 | done 2026-12-17 | hindi-matra-game | Hindi Matra Builder | hindi-marathi | 6-8, 9-10 | add the right vowel sign (matra) to a consonant to spell a picture word; verify every word twice | activities category |
-| 74 | todo | ordering-fractions | Fraction Line Up | math | 9-10 | drag fraction cards into order from smallest to biggest, then place them on a number line | activities category |
+| 74 | done 2026-12-18 | ordering-fractions-game | Fraction Line Up | math | 9-10 | drag fraction cards into order from smallest to biggest, then place them on a number line | activities category |
 | 75 | todo | bus-stop-math | Bus Stop Math | math | 6-8 | people get on and off a bus at each stop; drag riders on and off, then say how many are on board | activities category |
 | 76 | todo | shape-attributes-game | Shape Detective | math | 6-8 | open a gate only for shapes that fit a rule (4 sides, a right angle, no corners); later rules combine two attributes | activities category |
 | 77 | todo | rounding-game | Rounding Hills | math | 9-10 | roll a ball over a hill to the nearest ten, hundred or thousand; ball rolls back if the number is on the wrong side | activities category |
 | 78 | todo | long-division-game | Long Division Bakery | math | 9-10 | pack cookies into boxes step by step: divide, multiply, subtract, bring down; 3 levels from 2 digit to 4 digit | activities category |
 | 79 | todo | perimeter-fence-game | Farm Fence Builder | math | 9-10 | drag fence pieces to build pens with a given perimeter and the biggest area; last level has a fixed fence budget | activities category |
-| 80 | todo | syllables-game | Syllable Drums | english | 3-5, 6-8 | tap a drum once for each syllable in the picture word | activities category |
+| 80 | done 2026-12-18 | syllable-counting-game | Syllable Drums | english | 3-5, 6-8 | tap a drum once for each syllable in the picture word | activities category |
 | 81 | todo | story-order-game | Story Sequence | english | 6-8 | drag four picture cards into the order of a short story, then pick the best ending | thanksgiving-word-search |
 | 82 | todo | prefix-suffix-game | Word Workshop | english | 9-10 | build words on a conveyor belt by adding prefixes and suffixes (un-, re-, -ful, -less) to match a meaning; 3 levels | activities category |
 | 83 | todo | parts-of-speech-game | Sentence Sorting Factory | english | 9-10 | sort the words of a sentence into noun, verb and adjective bins, then build a new sentence from the bins | activities category |
