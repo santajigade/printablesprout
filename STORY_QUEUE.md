@@ -31,7 +31,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 20 | done 2026-11-26 | mowgli-learns-the-jungle-law | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Listening to teachers and following good rules |
 | 21 | done 2026-11-30 | toomai-of-the-elephants | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Courage and caring for animals |
 | 22 | done 2026-12-18 | how-the-elephant-got-its-trunk | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Curiosity and asking questions |
-| 23 | todo | how-the-camel-got-its-hump | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Why everyone should help with the work |
+| 23 | done 2026-12-19 | how-the-camel-got-its-hump | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Why everyone should help with the work |
 | 24 | todo | how-the-leopard-got-its-spots | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Animal camouflage, with facts from a zoo source |
 | 25 | done 2026-12-01 | leo-and-the-sparkly-teeth | Good Habits | original | Read aloud | Brushing twice a day, AAP tooth care facts |
 | 26 | done 2026-12-03 | mia-and-the-messy-room | Good Habits | original | Early reader | Tidying up in small steps, with a cleanup game |
@@ -48,7 +48,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 37 | done 2026-12-17 | the-new-baby-sister | Family and Respect | original | Early reader | Big sibling feelings and helping |
 | 38 | done 2026-12-18 | the-magic-words | Good Communication | original | Read aloud | Please, thank you and sorry |
 | 39 | todo | the-big-sorry | Good Communication | original | Early reader | How to say sorry and fix it |
-| 40 | todo | the-listening-ears | Good Communication | original | Read aloud | Taking turns to talk and listen |
+| 40 | done 2026-12-19 | the-listening-ears | Good Communication | original | Read aloud | Taking turns to talk and listen |
 | 41 | todo | the-truth-about-the-broken-vase | Good Communication | original | Early reader | Telling the truth even when it is hard |
 | 42 | todo | using-words-not-shouts | Good Communication | original | Early reader | Naming feelings and calming down |
 | 43 | todo | asking-for-help-is-brave | Good Communication | original | Early reader | When and how to ask a grown up for help |
