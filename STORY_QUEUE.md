@@ -49,7 +49,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 38 | done 2026-12-18 | the-magic-words | Good Communication | original | Read aloud | Please, thank you and sorry |
 | 39 | todo | the-big-sorry | Good Communication | original | Early reader | How to say sorry and fix it |
 | 40 | done 2026-12-19 | the-listening-ears | Good Communication | original | Read aloud | Taking turns to talk and listen |
-| 41 | todo | the-truth-about-the-broken-vase | Good Communication | original | Early reader | Telling the truth even when it is hard |
+| 41 | done 2026-12-20 | the-truth-about-the-broken-vase | Good Communication | original | Early reader | Telling the truth even when it is hard |
 | 42 | todo | using-words-not-shouts | Good Communication | original | Early reader | Naming feelings and calming down |
 | 43 | todo | asking-for-help-is-brave | Good Communication | original | Early reader | When and how to ask a grown up for help |
 | 44 | todo | the-new-kid-at-school | Kindness and Friends | original | Early reader | Making a new friend feel welcome |
@@ -98,4 +98,4 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 87 | todo | the-card-for-everyone | Kindness and Friends | original | Read aloud | Including every classmate |
 | 88 | todo | why-the-moon-changes-shape | Learning and Science | original | Early reader | Moon phases, NASA facts, with a moon diary activity |
 | 89 | todo | the-penguin-and-polar-bear-mix-up | Learning and Science | original | Read aloud | Penguins live in the south, polar bears in the north, NOAA or zoo facts |
-| 90 | todo | the-dream-kindness-paper-chain | Holiday Stories | original | Early reader | Kindness and fairness for Martin Luther King Jr. Day, facts from official sources, no likeness of real people |
+| 90 | done 2026-12-20 | the-dream-kindness-paper-chain | Holiday Stories | original | Early reader | Kindness and fairness for Martin Luther King Jr. Day, facts from official sources, no likeness of real people |
