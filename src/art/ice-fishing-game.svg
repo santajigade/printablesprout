@@ -1,0 +1,660 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100">
+<rect x="20" y="20" width="810" height="1060" rx="28" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<g data-variant="points">
+<text x="425" y="92" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Ice Fishing Game" data-empty="Ice Fishing Catch and Add">Ice Fishing Catch and Add</text>
+<text x="425" y="128" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#222" pointer-events="none">Color the fish, cut out the cards, then catch the most points!</text>
+<rect x="50" y="146" width="750" height="330" rx="20" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M120,200 Q118,176 146,178 Q158,160 182,170 Q204,162 210,182 Q230,184 226,200 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300.0,163.0 L302.9,170.9 L311.3,169.5 L305.9,176.0 L311.3,182.5 L302.9,181.1 L300.0,189.0 L297.1,181.1 L288.7,182.5 L294.1,176.0 L288.7,169.5 L297.1,170.9 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760.0,174.0 L762.7,181.3 L770.4,180.0 L765.4,186.0 L770.4,192.0 L762.7,190.7 L760.0,198.0 L757.3,190.7 L749.6,192.0 L754.6,186.0 L749.6,180.0 L757.3,181.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500.0,158.0 L502.7,165.3 L510.4,164.0 L505.4,170.0 L510.4,176.0 L502.7,174.7 L500.0,182.0 L497.3,174.7 L489.6,176.0 L494.6,170.0 L489.6,164.0 L497.3,165.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52,262 Q120,236 200,258 L200,298 L52,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80.16" y="256.56" width="7.68" height="13.440000000000001" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M84,216.2 L108.0,256.6 Q84,248.6 60.0,256.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84,187.4 L102.7,230.6 Q84,222.6 65.3,230.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84,158.6 L97.4,204.7 Q84,196.7 70.6,204.7 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="136.8" y="262.8" width="6.4" height="11.200000000000001" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140,229.2 L160.0,262.8 Q140,254.8 120.0,262.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140,205.2 L155.6,241.2 Q140,233.2 124.4,241.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140,181.2 L151.2,219.6 Q140,211.6 128.8,219.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="216" width="130" height="80" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M580,218 L655,176 L730,218 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="640" y="246" width="30" height="50" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="600" y="232" width="28" height="24" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="690" y="232" width="22" height="24" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="696" y="176" width="14" height="30" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M580,218 Q620,226 655,214 Q690,226 730,218 L716,210 L594,210 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="236" y="262" width="64" height="36" rx="4" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="232" y="254" width="72" height="12" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M256,254 Q268,240 280,254" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252" y="274" width="32" height="10" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="530" cy="276" r="20" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="530" cy="244" r="14" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="520" y="218" width="20" height="14" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="515" y="230" width="30" height="5" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="526" cy="241" r="2" fill="#222"/>
+<circle cx="534" cy="241" r="2" fill="#222"/>
+<path d="M530,245 L542,247 L530,250 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,268 L408,268 L404,298 L376,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,268 Q390,252 408,268" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M368,268 Q364,220 390,216 Q416,220 412,268 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384,218 L396,218 L396,266 L384,266 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398,264 L430,264 L430,278 L398,278 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424,264 L438,264 L440,298 L420,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="200" r="22" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="390" cy="200" r="15" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="385" cy="198" r="2.2" fill="#222"/>
+<circle cx="395" cy="198" r="2.2" fill="#222"/>
+<path d="M385,205 Q390,209 395,205" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="176" r="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M404,232 L432,222 L434,232 L406,242 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="436" cy="226" r="7" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M432,232 L470,206" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470,206 L470,330" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470,330 L470,395" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M470,395 Q470,404 463,404" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="298" width="404" height="26" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="484" y="298" width="314" height="26" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52,298 Q100,290 160,298 Q220,292 280,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,298 Q640,290 720,298 Q760,292 798,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="324" width="746" height="150" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52,474 L52,446 Q150,430 260,448 Q380,462 500,444 Q640,430 798,450 L798,474 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="140" cy="452" rx="22" ry="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<ellipse cx="620" cy="448" rx="26" ry="13" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<ellipse cx="720" cy="456" rx="18" ry="10" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M90,448 Q76,410 88,372 Q94,410 98,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,448 Q316,410 328,372 Q334,410 338,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,448 Q546,410 558,372 Q564,410 568,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760,448 Q746,410 758,372 Q764,410 768,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197.3,414.0 L186.4,405.6 Q189.8,414.0 186.4,422.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M209.9,403.1 L212.4,397.2 L215.8,401.4 L219.2,396.4 L222.5,401.4 L225.9,397.2 L229.2,403.9 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195.6,414.0 Q207.4,401.4 230.5,403.9 Q243.5,407.3 246.0,414.0 Q243.5,420.7 230.5,424.1 Q207.4,426.6 195.6,414.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.8,422.4 L225.0,429.1 L229.2,421.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M203.6,408.0 Q205.7,406.7 207.8,408.0 L207.8,420.0 Q205.7,421.3 203.6,420.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.3,406.6 Q212.4,405.3 214.5,406.6 L214.5,421.4 Q212.4,422.7 210.3,421.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217.1,406.0 Q219.2,404.8 221.3,406.0 L221.3,422.0 Q219.2,423.2 217.1,422.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223.8,406.2 Q225.9,405.0 228.0,406.2 L228.0,421.8 Q225.9,423.0 223.8,421.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239.3" cy="411.5" r="2.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="239.9" cy="411.5" r="1.0" fill="#222"/>
+<path d="M234.3,408.1 Q231.8,414.0 234.3,419.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425.2,430.0 L435.6,421.2 Q432.4,430.0 435.6,438.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M422.0,419.6 Q412.4,409.2 399.6,418.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.8,430.0 Q425.2,414.8 405.2,416.4 Q390.0,419.6 387.6,430.0 Q390.0,440.4 405.2,443.6 Q425.2,445.2 426.8,430.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.2,438.0 L405.2,444.4 L401.2,437.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400.4" cy="429.2" rx="2.8" ry="3.6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M418.8,419.6 Q420.4,430.0 418.8,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.4,419.6 Q414.0,430.0 412.4,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M406.8,419.6 Q408.4,430.0 406.8,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="394.0" cy="426.8" r="2.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="393.4" cy="426.8" r="1.0" fill="#222"/>
+<path d="M398.8,424.4 Q401.2,430.0 398.8,435.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M495.8,400.0 L484.2,392.0 Q487.7,400.0 484.2,408.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511.2,389.2 Q520.0,382.4 529.6,390.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M494.0,400.0 Q508.0,388.0 530.0,390.4 Q545.1,393.6 547.8,400.0 Q545.1,406.4 530.0,409.6 Q508.0,412.0 494.0,400.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.8,408.0 L524.8,414.4 L528.8,407.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M502.8,391.2 Q506.4,394.4 510.0,391.2 Q506.4,389.2 502.8,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511.6,391.2 Q515.2,394.4 518.8,391.2 Q515.2,389.2 511.6,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.4,391.2 Q524.0,394.4 527.6,391.2 Q524.0,389.2 520.4,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="540.6" cy="397.6" r="2.8" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="541.2" cy="397.6" r="1.0" fill="#222"/>
+<path d="M535.8,394.4 Q533.4,400.0 535.8,405.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704.8,410.0 L714.4,402.8 Q711.2,410.0 714.4,417.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700.8,405.2 Q696.0,398.0 691.2,403.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M706.4,410.0 Q696.0,402.4 668.0,404.0 Q655.2,406.0 651.2,408.8 L651.2,411.6 Q655.2,414.0 668.0,416.0 Q696.0,417.6 706.4,410.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M679.2,418.0 L675.2,424.4 L671.2,417.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="697.6" cy="408.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="690.4" cy="412.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="683.2" cy="407.6" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="676.0" cy="412.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="669.6" cy="408.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="661.6" cy="407.6" r="2.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="661.0" cy="407.6" r="1.0" fill="#222"/>
+<path d="M666.4,404.4 Q668.8,410.0 666.4,415.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="380" r="5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="256" cy="360" r="4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="540" cy="366" r="5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="546" cy="346" r="3.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="54.0" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M91.9,536.0 L71.6,520.4 Q77.8,536.0 71.6,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115.3,515.7 L120.0,504.8 L126.2,512.6 L132.4,503.2 L138.7,512.6 L144.9,504.8 L151.2,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88.8,536.0 Q110.6,512.6 153.5,517.3 Q177.7,523.5 182.4,536.0 Q177.7,548.5 153.5,554.7 Q110.6,559.4 88.8,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,551.6 L143.4,564.1 L151.2,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.6,524.8 Q107.5,522.5 111.4,524.8 L111.4,547.2 Q107.5,549.5 103.6,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.1,522.2 Q120.0,519.9 123.9,522.2 L123.9,549.8 Q120.0,552.1 116.1,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128.5,521.2 Q132.4,518.9 136.3,521.2 L136.3,550.8 Q132.4,553.1 128.5,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141.0,521.5 Q144.9,519.2 148.8,521.5 L148.8,550.5 Q144.9,552.8 141.0,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.9" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="171.1" cy="531.3" r="1.9" fill="#222"/>
+<path d="M160.5,525.1 Q155.8,536.0 160.5,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="212.0" cy="510" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="212.0" y="517" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">1</text>
+<text x="144.0" y="590" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="241.5" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M279.4,536.0 L259.1,520.4 Q265.3,536.0 259.1,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.8,515.7 L307.5,504.8 L313.7,512.6 L319.9,503.2 L326.2,512.6 L332.4,504.8 L338.7,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.3,536.0 Q298.1,512.6 341.0,517.3 Q365.2,523.5 369.9,536.0 Q365.2,548.5 341.0,554.7 Q298.1,559.4 276.3,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,551.6 L330.9,564.1 L338.7,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.1,524.8 Q295.0,522.5 298.9,524.8 L298.9,547.2 Q295.0,549.5 291.1,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M303.6,522.2 Q307.5,519.9 311.4,522.2 L311.4,549.8 Q307.5,552.1 303.6,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316.0,521.2 Q319.9,518.9 323.8,521.2 L323.8,550.8 Q319.9,553.1 316.0,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328.5,521.5 Q332.4,519.2 336.3,521.5 L336.3,550.5 Q332.4,552.8 328.5,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="357.4" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="358.6" cy="531.3" r="1.9" fill="#222"/>
+<path d="M348.0,525.1 Q343.3,536.0 348.0,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="399.5" cy="510" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="399.5" y="517" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">1</text>
+<text x="331.5" y="590" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="429.0" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M466.9,536.0 L446.6,520.4 Q452.8,536.0 446.6,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M490.3,515.7 L495.0,504.8 L501.2,512.6 L507.4,503.2 L513.7,512.6 L519.9,504.8 L526.2,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M463.8,536.0 Q485.6,512.6 528.5,517.3 Q552.7,523.5 557.4,536.0 Q552.7,548.5 528.5,554.7 Q485.6,559.4 463.8,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,551.6 L518.4,564.1 L526.2,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M478.6,524.8 Q482.5,522.5 486.4,524.8 L486.4,547.2 Q482.5,549.5 478.6,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M491.1,522.2 Q495.0,519.9 498.9,522.2 L498.9,549.8 Q495.0,552.1 491.1,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503.5,521.2 Q507.4,518.9 511.3,521.2 L511.3,550.8 Q507.4,553.1 503.5,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516.0,521.5 Q519.9,519.2 523.8,521.5 L523.8,550.5 Q519.9,552.8 516.0,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="544.9" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="546.0" cy="531.3" r="1.9" fill="#222"/>
+<path d="M535.5,525.1 Q530.8,536.0 535.5,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="587.0" cy="510" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="587.0" y="517" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">1</text>
+<text x="519.0" y="590" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="616.5" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M673.1,504.8 L701.2,504.8 L701.2,540.7 Q730.8,542.2 733.9,554.7 L733.9,562.5 L673.1,562.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670.0,498.6 L704.3,498.6 L704.3,506.4 L670.0,506.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M673.1,556.3 L733.9,556.3 L733.9,562.5 L673.1,562.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,517.3 L701.2,522.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,526.6 L701.2,531.3" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,536.0 L701.2,540.7" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="774.5" cy="510" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="774.5" y="517" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">0</text>
+<text x="706.5" y="590" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Oops, a boot!</text>
+<rect x="54.0" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M104.4,656.0 L84.1,638.8 Q90.3,656.0 84.1,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.6,635.7 Q129.3,615.4 154.3,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.2,656.0 Q104.4,626.4 143.4,629.5 Q173.0,635.7 177.7,656.0 Q173.0,676.3 143.4,682.5 Q104.4,685.6 101.2,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,671.6 L143.4,684.1 L151.2,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="152.7" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M116.8,635.7 Q113.7,656.0 116.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129.3,635.7 Q126.2,656.0 129.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.2,635.7 Q137.1,656.0 140.2,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165.2" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="166.4" cy="649.8" r="1.9" fill="#222"/>
+<path d="M155.8,645.1 Q151.2,656.0 155.8,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="212.0" cy="630" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="212.0" y="637" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">2</text>
+<text x="144.0" y="710" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="241.5" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M291.9,656.0 L271.6,638.8 Q277.8,656.0 271.6,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298.1,635.7 Q316.8,615.4 341.8,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M288.7,656.0 Q291.9,626.4 330.9,629.5 Q360.5,635.7 365.2,656.0 Q360.5,676.3 330.9,682.5 Q291.9,685.6 288.7,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,671.6 L330.9,684.1 L338.7,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="340.2" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M304.3,635.7 Q301.2,656.0 304.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316.8,635.7 Q313.7,656.0 316.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M327.7,635.7 Q324.6,656.0 327.7,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="352.7" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="353.9" cy="649.8" r="1.9" fill="#222"/>
+<path d="M343.3,645.1 Q338.7,656.0 343.3,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="399.5" cy="630" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="399.5" y="637" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">2</text>
+<text x="331.5" y="710" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="429.0" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M479.4,656.0 L459.1,638.8 Q465.3,656.0 459.1,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M485.6,635.7 Q504.3,615.4 529.3,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M476.2,656.0 Q479.4,626.4 518.4,629.5 Q548.0,635.7 552.7,656.0 Q548.0,676.3 518.4,682.5 Q479.4,685.6 476.2,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,671.6 L518.4,684.1 L526.2,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="527.7" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M491.8,635.7 Q488.7,656.0 491.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M504.3,635.7 Q501.2,656.0 504.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M515.2,635.7 Q512.1,656.0 515.2,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="540.2" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="541.4" cy="649.8" r="1.9" fill="#222"/>
+<path d="M530.8,645.1 Q526.2,656.0 530.8,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="587.0" cy="630" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="587.0" y="637" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">2</text>
+<text x="519.0" y="710" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="616.5" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M649.3,656.0 L626.6,640.4 Q633.6,656.0 626.6,671.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M679.3,634.9 Q696.5,621.7 715.2,637.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645.8,656.0 Q673.1,632.6 716.0,637.3 Q745.4,643.5 750.7,656.0 Q745.4,668.5 716.0,674.7 Q673.1,679.4 645.8,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698.1,671.6 L705.9,684.1 L713.7,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M663.0,638.8 Q670.0,645.1 677.0,638.8 Q670.0,634.9 663.0,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.1,638.8 Q687.1,645.1 694.2,638.8 Q687.1,634.9 680.1,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697.3,638.8 Q704.3,645.1 711.3,638.8 Q704.3,634.9 697.3,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="736.7" cy="651.3" r="5.5" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="737.9" cy="651.3" r="1.9" fill="#222"/>
+<path d="M727.3,645.1 Q722.6,656.0 727.3,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="774.5" cy="630" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="774.5" y="637" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">3</text>
+<text x="706.5" y="710" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Walleye</text>
+<rect x="54.0" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M86.8,776.0 L64.1,760.4 Q71.1,776.0 64.1,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.8,754.9 Q134.0,741.7 152.7,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83.3,776.0 Q110.6,752.6 153.5,757.3 Q182.9,763.5 188.2,776.0 Q182.9,788.5 153.5,794.7 Q110.6,799.4 83.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,791.6 L143.4,804.1 L151.2,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100.5,758.8 Q107.5,765.1 114.5,758.8 Q107.5,754.9 100.5,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M117.6,758.8 Q124.6,765.1 131.7,758.8 Q124.6,754.9 117.6,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8,758.8 Q141.8,765.1 148.8,758.8 Q141.8,754.9 134.8,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="174.2" cy="771.3" r="5.5" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="175.4" cy="771.3" r="1.9" fill="#222"/>
+<path d="M164.8,765.1 Q160.1,776.0 164.8,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="212.0" cy="750" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="212.0" y="757" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">3</text>
+<text x="144.0" y="830" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Walleye</text>
+<rect x="241.5" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M279.4,776.0 L259.1,760.4 Q265.3,776.0 259.1,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304.3,754.9 Q321.5,741.7 340.2,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.3,776.0 Q298.1,752.6 341.0,757.3 Q365.2,763.5 369.9,776.0 Q365.2,788.5 341.0,794.7 Q298.1,799.4 276.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,791.6 L330.9,804.1 L338.7,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.6,777.6 Q321.5,771.3 362.1,777.6 Q321.5,783.8 285.6,777.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="298.1" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="310.6" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="323.1" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="335.5" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="304.3" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="326.2" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="357.4" cy="771.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="358.6" cy="771.3" r="1.9" fill="#222"/>
+<path d="M348.0,765.1 Q343.3,776.0 348.0,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="399.5" cy="750" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="399.5" y="757" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">4</text>
+<text x="331.5" y="830" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Rainbow trout</text>
+<rect x="429.0" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M466.9,776.0 L446.6,760.4 Q452.8,776.0 446.6,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M491.8,754.9 Q509.0,741.7 527.7,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M463.8,776.0 Q485.6,752.6 528.5,757.3 Q552.7,763.5 557.4,776.0 Q552.7,788.5 528.5,794.7 Q485.6,799.4 463.8,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,791.6 L518.4,804.1 L526.2,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M473.1,777.6 Q509.0,771.3 549.6,777.6 Q509.0,783.8 473.1,777.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485.6" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="498.1" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="510.6" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="523.0" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="491.8" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="513.7" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="544.9" cy="771.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="546.0" cy="771.3" r="1.9" fill="#222"/>
+<path d="M535.5,765.1 Q530.8,776.0 535.5,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="587.0" cy="750" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="587.0" y="757" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">4</text>
+<text x="519.0" y="830" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Rainbow trout</text>
+<rect x="616.5" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M653.1,776.0 L636.3,763.4 Q641.9,776.0 636.3,788.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M660.1,767.6 Q668.5,755.0 676.9,764.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650.3,776.0 Q668.5,762.7 717.5,765.5 Q739.9,769.0 746.9,773.9 L746.9,778.8 Q739.9,783.0 717.5,786.5 Q668.5,789.3 650.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697.9,790.0 L704.9,801.2 L711.9,788.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="665.7" cy="772.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="678.3" cy="779.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="690.9" cy="771.8" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="703.5" cy="779.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="714.7" cy="772.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="728.7" cy="771.8" r="3.8" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="729.8" cy="771.8" r="1.7" fill="#222"/>
+<path d="M720.3,766.2 Q716.1,776.0 720.3,785.8" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="774.5" cy="750" r="17" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="774.5" y="757" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">5</text>
+<text x="706.5" y="830" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Northern pike</text>
+<rect x="50" y="852" width="750" height="196" rx="18" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="72" y="882" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">How to play (2 to 4 players)</text>
+<text x="72" y="908" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">1. Cut out the 12 cards. Drop them in a bowl: your ice hole.</text>
+<text x="72" y="931" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">2. Take turns reaching in without looking. Catch 1 a turn.</text>
+<text x="72" y="954" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">3. Add your points after each catch. Most points wins!</text>
+<text x="72" y="977" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">4. Warm up: how many fish rest under the ice?</text>
+<rect x="422" y="958" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="72" y="1030" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#222" pointer-events="none">Level up: play to exactly 10. Go over and your last fish swims back in!</text>
+<text x="600" y="872" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">Ice check</text>
+<text x="600" y="894" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">Stay off new clear ice</text>
+<text x="600" y="912" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">under 4 inches, says the</text>
+<text x="600" y="930" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">Minnesota DNR. Color the</text>
+<text x="600" y="948" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">ruler up to the line.</text>
+<rect x="600" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="631" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="662" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="693" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="724" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="755" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="600" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">0</text>
+<text x="631" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">1</text>
+<text x="662" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">2</text>
+<text x="693" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">3</text>
+<text x="724" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">4</text>
+<text x="755" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">5</text>
+<text x="786" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">6</text>
+<path d="M724,952 L724,994" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<g data-variant="sums" style="display:none">
+<text x="425" y="92" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Ice Fishing Math" data-empty="Ice Fishing Math Catch">Ice Fishing Math Catch</text>
+<text x="425" y="128" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="400" fill="#222" pointer-events="none">Catch a fish, solve its sum, and keep the answer as your points!</text>
+<rect x="50" y="146" width="750" height="330" rx="20" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M120,200 Q118,176 146,178 Q158,160 182,170 Q204,162 210,182 Q230,184 226,200 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M300.0,163.0 L302.9,170.9 L311.3,169.5 L305.9,176.0 L311.3,182.5 L302.9,181.1 L300.0,189.0 L297.1,181.1 L288.7,182.5 L294.1,176.0 L288.7,169.5 L297.1,170.9 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760.0,174.0 L762.7,181.3 L770.4,180.0 L765.4,186.0 L770.4,192.0 L762.7,190.7 L760.0,198.0 L757.3,190.7 L749.6,192.0 L754.6,186.0 L749.6,180.0 L757.3,181.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M500.0,158.0 L502.7,165.3 L510.4,164.0 L505.4,170.0 L510.4,176.0 L502.7,174.7 L500.0,182.0 L497.3,174.7 L489.6,176.0 L494.6,170.0 L489.6,164.0 L497.3,165.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52,262 Q120,236 200,258 L200,298 L52,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="80.16" y="256.56" width="7.68" height="13.440000000000001" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M84,216.2 L108.0,256.6 Q84,248.6 60.0,256.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84,187.4 L102.7,230.6 Q84,222.6 65.3,230.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M84,158.6 L97.4,204.7 Q84,196.7 70.6,204.7 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="136.8" y="262.8" width="6.4" height="11.200000000000001" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M140,229.2 L160.0,262.8 Q140,254.8 120.0,262.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140,205.2 L155.6,241.2 Q140,233.2 124.4,241.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140,181.2 L151.2,219.6 Q140,211.6 128.8,219.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="590" y="216" width="130" height="80" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M580,218 L655,176 L730,218 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="640" y="246" width="30" height="50" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="600" y="232" width="28" height="24" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="690" y="232" width="22" height="24" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="696" y="176" width="14" height="30" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M580,218 Q620,226 655,214 Q690,226 730,218 L716,210 L594,210 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="236" y="262" width="64" height="36" rx="4" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="232" y="254" width="72" height="12" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M256,254 Q268,240 280,254" fill="none" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="252" y="274" width="32" height="10" rx="3" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="530" cy="276" r="20" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="530" cy="244" r="14" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<rect x="520" y="218" width="20" height="14" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="515" y="230" width="30" height="5" rx="2" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<circle cx="526" cy="241" r="2" fill="#222"/>
+<circle cx="534" cy="241" r="2" fill="#222"/>
+<path d="M530,245 L542,247 L530,250 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,268 L408,268 L404,298 L376,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M372,268 Q390,252 408,268" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M368,268 Q364,220 390,216 Q416,220 412,268 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M384,218 L396,218 L396,266 L384,266 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M398,264 L430,264 L430,278 L398,278 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M424,264 L438,264 L440,298 L420,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="200" r="22" class="f" fill="#fff" stroke="#222" stroke-width="3"/>
+<circle cx="390" cy="200" r="15" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="385" cy="198" r="2.2" fill="#222"/>
+<circle cx="395" cy="198" r="2.2" fill="#222"/>
+<path d="M385,205 Q390,209 395,205" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="390" cy="176" r="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M404,232 L432,222 L434,232 L406,242 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="436" cy="226" r="7" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M432,232 L470,206" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470,206 L470,330" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470,330 L470,395" fill="none" stroke="#222" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 4"/>
+<path d="M470,395 Q470,404 463,404" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="298" width="404" height="26" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<rect x="484" y="298" width="314" height="26" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52,298 Q100,290 160,298 Q220,292 280,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,298 Q640,290 720,298 Q760,292 798,298 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="52" y="324" width="746" height="150" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<path d="M52,474 L52,446 Q150,430 260,448 Q380,462 500,444 Q640,430 798,450 L798,474 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="140" cy="452" rx="22" ry="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<ellipse cx="620" cy="448" rx="26" ry="13" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<ellipse cx="720" cy="456" rx="18" ry="10" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M90,448 Q76,410 88,372 Q94,410 98,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M330,448 Q316,410 328,372 Q334,410 338,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M560,448 Q546,410 558,372 Q564,410 568,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M760,448 Q746,410 758,372 Q764,410 768,448 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197.3,414.0 L186.4,405.6 Q189.8,414.0 186.4,422.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M209.9,403.1 L212.4,397.2 L215.8,401.4 L219.2,396.4 L222.5,401.4 L225.9,397.2 L229.2,403.9 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195.6,414.0 Q207.4,401.4 230.5,403.9 Q243.5,407.3 246.0,414.0 Q243.5,420.7 230.5,424.1 Q207.4,426.6 195.6,414.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M220.8,422.4 L225.0,429.1 L229.2,421.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M203.6,408.0 Q205.7,406.7 207.8,408.0 L207.8,420.0 Q205.7,421.3 203.6,420.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M210.3,406.6 Q212.4,405.3 214.5,406.6 L214.5,421.4 Q212.4,422.7 210.3,421.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M217.1,406.0 Q219.2,404.8 221.3,406.0 L221.3,422.0 Q219.2,423.2 217.1,422.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M223.8,406.2 Q225.9,405.0 228.0,406.2 L228.0,421.8 Q225.9,423.0 223.8,421.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="239.3" cy="411.5" r="2.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="239.9" cy="411.5" r="1.0" fill="#222"/>
+<path d="M234.3,408.1 Q231.8,414.0 234.3,419.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M425.2,430.0 L435.6,421.2 Q432.4,430.0 435.6,438.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M422.0,419.6 Q412.4,409.2 399.6,418.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M426.8,430.0 Q425.2,414.8 405.2,416.4 Q390.0,419.6 387.6,430.0 Q390.0,440.4 405.2,443.6 Q425.2,445.2 426.8,430.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M409.2,438.0 L405.2,444.4 L401.2,437.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="400.4" cy="429.2" rx="2.8" ry="3.6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M418.8,419.6 Q420.4,430.0 418.8,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M412.4,419.6 Q414.0,430.0 412.4,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M406.8,419.6 Q408.4,430.0 406.8,440.4" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="394.0" cy="426.8" r="2.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="393.4" cy="426.8" r="1.0" fill="#222"/>
+<path d="M398.8,424.4 Q401.2,430.0 398.8,435.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M495.8,400.0 L484.2,392.0 Q487.7,400.0 484.2,408.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511.2,389.2 Q520.0,382.4 529.6,390.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M494.0,400.0 Q508.0,388.0 530.0,390.4 Q545.1,393.6 547.8,400.0 Q545.1,406.4 530.0,409.6 Q508.0,412.0 494.0,400.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.8,408.0 L524.8,414.4 L528.8,407.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M502.8,391.2 Q506.4,394.4 510.0,391.2 Q506.4,389.2 502.8,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M511.6,391.2 Q515.2,394.4 518.8,391.2 Q515.2,389.2 511.6,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M520.4,391.2 Q524.0,394.4 527.6,391.2 Q524.0,389.2 520.4,391.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="540.6" cy="397.6" r="2.8" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="541.2" cy="397.6" r="1.0" fill="#222"/>
+<path d="M535.8,394.4 Q533.4,400.0 535.8,405.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M704.8,410.0 L714.4,402.8 Q711.2,410.0 714.4,417.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M700.8,405.2 Q696.0,398.0 691.2,403.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M706.4,410.0 Q696.0,402.4 668.0,404.0 Q655.2,406.0 651.2,408.8 L651.2,411.6 Q655.2,414.0 668.0,416.0 Q696.0,417.6 706.4,410.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M679.2,418.0 L675.2,424.4 L671.2,417.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="697.6" cy="408.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="690.4" cy="412.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="683.2" cy="407.6" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="676.0" cy="412.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="669.6" cy="408.0" rx="2.4" ry="1.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="661.6" cy="407.6" r="2.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="661.0" cy="407.6" r="1.0" fill="#222"/>
+<path d="M666.4,404.4 Q668.8,410.0 666.4,415.6" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="250" cy="380" r="5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="256" cy="360" r="4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="540" cy="366" r="5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="546" cy="346" r="3.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<rect x="54.0" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M91.9,536.0 L71.6,520.4 Q77.8,536.0 71.6,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M115.3,515.7 L120.0,504.8 L126.2,512.6 L132.4,503.2 L138.7,512.6 L144.9,504.8 L151.2,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M88.8,536.0 Q110.6,512.6 153.5,517.3 Q177.7,523.5 182.4,536.0 Q177.7,548.5 153.5,554.7 Q110.6,559.4 88.8,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,551.6 L143.4,564.1 L151.2,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103.6,524.8 Q107.5,522.5 111.4,524.8 L111.4,547.2 Q107.5,549.5 103.6,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.1,522.2 Q120.0,519.9 123.9,522.2 L123.9,549.8 Q120.0,552.1 116.1,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M128.5,521.2 Q132.4,518.9 136.3,521.2 L136.3,550.8 Q132.4,553.1 128.5,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M141.0,521.5 Q144.9,519.2 148.8,521.5 L148.8,550.5 Q144.9,552.8 141.0,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="169.9" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="171.1" cy="531.3" r="1.9" fill="#222"/>
+<path d="M160.5,525.1 Q155.8,536.0 160.5,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58.0" y="570" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="112.0" y="589" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">2 + 1 =</text>
+<rect x="170.0" y="573" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="228.0" y="506" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="241.5" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M279.4,536.0 L259.1,520.4 Q265.3,536.0 259.1,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M302.8,515.7 L307.5,504.8 L313.7,512.6 L319.9,503.2 L326.2,512.6 L332.4,504.8 L338.7,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.3,536.0 Q298.1,512.6 341.0,517.3 Q365.2,523.5 369.9,536.0 Q365.2,548.5 341.0,554.7 Q298.1,559.4 276.3,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,551.6 L330.9,564.1 L338.7,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M291.1,524.8 Q295.0,522.5 298.9,524.8 L298.9,547.2 Q295.0,549.5 291.1,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M303.6,522.2 Q307.5,519.9 311.4,522.2 L311.4,549.8 Q307.5,552.1 303.6,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316.0,521.2 Q319.9,518.9 323.8,521.2 L323.8,550.8 Q319.9,553.1 316.0,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M328.5,521.5 Q332.4,519.2 336.3,521.5 L336.3,550.5 Q332.4,552.8 328.5,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="357.4" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="358.6" cy="531.3" r="1.9" fill="#222"/>
+<path d="M348.0,525.1 Q343.3,536.0 348.0,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="245.5" y="570" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="299.5" y="589" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">4 + 3 =</text>
+<rect x="357.5" y="573" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="415.5" y="506" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="429.0" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M466.9,536.0 L446.6,520.4 Q452.8,536.0 446.6,551.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M490.3,515.7 L495.0,504.8 L501.2,512.6 L507.4,503.2 L513.7,512.6 L519.9,504.8 L526.2,517.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M463.8,536.0 Q485.6,512.6 528.5,517.3 Q552.7,523.5 557.4,536.0 Q552.7,548.5 528.5,554.7 Q485.6,559.4 463.8,536.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,551.6 L518.4,564.1 L526.2,550.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M478.6,524.8 Q482.5,522.5 486.4,524.8 L486.4,547.2 Q482.5,549.5 478.6,547.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M491.1,522.2 Q495.0,519.9 498.9,522.2 L498.9,549.8 Q495.0,552.1 491.1,549.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M503.5,521.2 Q507.4,518.9 511.3,521.2 L511.3,550.8 Q507.4,553.1 503.5,550.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M516.0,521.5 Q519.9,519.2 523.8,521.5 L523.8,550.5 Q519.9,552.8 516.0,550.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="544.9" cy="531.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="546.0" cy="531.3" r="1.9" fill="#222"/>
+<path d="M535.5,525.1 Q530.8,536.0 535.5,546.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="433.0" y="570" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="487.0" y="589" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">5 + 0 =</text>
+<rect x="545.0" y="573" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="603.0" y="506" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Yellow perch</text>
+<rect x="616.5" y="488" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M673.1,504.8 L701.2,504.8 L701.2,540.7 Q730.8,542.2 733.9,554.7 L733.9,562.5 L673.1,562.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M670.0,498.6 L704.3,498.6 L704.3,506.4 L670.0,506.4 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M673.1,556.3 L733.9,556.3 L733.9,562.5 L673.1,562.5 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,517.3 L701.2,522.0" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,526.6 L701.2,531.3" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M691.8,536.0 L701.2,540.7" fill="none" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="620.5" y="570" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="674.5" y="589" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">0 + 0 =</text>
+<rect x="732.5" y="573" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="790.5" y="506" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Oops, a boot!</text>
+<rect x="54.0" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M104.4,656.0 L84.1,638.8 Q90.3,656.0 84.1,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M110.6,635.7 Q129.3,615.4 154.3,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101.2,656.0 Q104.4,626.4 143.4,629.5 Q173.0,635.7 177.7,656.0 Q173.0,676.3 143.4,682.5 Q104.4,685.6 101.2,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,671.6 L143.4,684.1 L151.2,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="152.7" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M116.8,635.7 Q113.7,656.0 116.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129.3,635.7 Q126.2,656.0 129.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M140.2,635.7 Q137.1,656.0 140.2,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="165.2" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="166.4" cy="649.8" r="1.9" fill="#222"/>
+<path d="M155.8,645.1 Q151.2,656.0 155.8,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58.0" y="690" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="112.0" y="709" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">6 + 2 =</text>
+<rect x="170.0" y="693" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="228.0" y="626" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="241.5" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M291.9,656.0 L271.6,638.8 Q277.8,656.0 271.6,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M298.1,635.7 Q316.8,615.4 341.8,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M288.7,656.0 Q291.9,626.4 330.9,629.5 Q360.5,635.7 365.2,656.0 Q360.5,676.3 330.9,682.5 Q291.9,685.6 288.7,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,671.6 L330.9,684.1 L338.7,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="340.2" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M304.3,635.7 Q301.2,656.0 304.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M316.8,635.7 Q313.7,656.0 316.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M327.7,635.7 Q324.6,656.0 327.7,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="352.7" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="353.9" cy="649.8" r="1.9" fill="#222"/>
+<path d="M343.3,645.1 Q338.7,656.0 343.3,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="245.5" y="690" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="299.5" y="709" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">3 + 3 =</text>
+<rect x="357.5" y="693" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="415.5" y="626" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="429.0" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M479.4,656.0 L459.1,638.8 Q465.3,656.0 459.1,673.2 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M485.6,635.7 Q504.3,615.4 529.3,632.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M476.2,656.0 Q479.4,626.4 518.4,629.5 Q548.0,635.7 552.7,656.0 Q548.0,676.3 518.4,682.5 Q479.4,685.6 476.2,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,671.6 L518.4,684.1 L526.2,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="527.7" cy="654.4" rx="5.5" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<path d="M491.8,635.7 Q488.7,656.0 491.8,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M504.3,635.7 Q501.2,656.0 504.3,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M515.2,635.7 Q512.1,656.0 515.2,676.3" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="540.2" cy="649.8" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="541.4" cy="649.8" r="1.9" fill="#222"/>
+<path d="M530.8,645.1 Q526.2,656.0 530.8,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="433.0" y="690" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="487.0" y="709" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">7 + 2 =</text>
+<rect x="545.0" y="693" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="603.0" y="626" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Bluegill</text>
+<rect x="616.5" y="608" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M649.3,656.0 L626.6,640.4 Q633.6,656.0 626.6,671.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M679.3,634.9 Q696.5,621.7 715.2,637.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M645.8,656.0 Q673.1,632.6 716.0,637.3 Q745.4,643.5 750.7,656.0 Q745.4,668.5 716.0,674.7 Q673.1,679.4 645.8,656.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M698.1,671.6 L705.9,684.1 L713.7,670.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M663.0,638.8 Q670.0,645.1 677.0,638.8 Q670.0,634.9 663.0,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M680.1,638.8 Q687.1,645.1 694.2,638.8 Q687.1,634.9 680.1,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697.3,638.8 Q704.3,645.1 711.3,638.8 Q704.3,634.9 697.3,638.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="736.7" cy="651.3" r="5.5" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="737.9" cy="651.3" r="1.9" fill="#222"/>
+<path d="M727.3,645.1 Q722.6,656.0 727.3,666.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="620.5" y="690" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="674.5" y="709" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">8 + 4 =</text>
+<rect x="732.5" y="693" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="790.5" y="626" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Walleye</text>
+<rect x="54.0" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M86.8,776.0 L64.1,760.4 Q71.1,776.0 64.1,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M116.8,754.9 Q134.0,741.7 152.7,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M83.3,776.0 Q110.6,752.6 153.5,757.3 Q182.9,763.5 188.2,776.0 Q182.9,788.5 153.5,794.7 Q110.6,799.4 83.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135.6,791.6 L143.4,804.1 L151.2,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100.5,758.8 Q107.5,765.1 114.5,758.8 Q107.5,754.9 100.5,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M117.6,758.8 Q124.6,765.1 131.7,758.8 Q124.6,754.9 117.6,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134.8,758.8 Q141.8,765.1 148.8,758.8 Q141.8,754.9 134.8,758.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="174.2" cy="771.3" r="5.5" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="175.4" cy="771.3" r="1.9" fill="#222"/>
+<path d="M164.8,765.1 Q160.1,776.0 164.8,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="58.0" y="810" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="112.0" y="829" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">5 + 5 =</text>
+<rect x="170.0" y="813" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="228.0" y="746" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Walleye</text>
+<rect x="241.5" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M279.4,776.0 L259.1,760.4 Q265.3,776.0 259.1,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M304.3,754.9 Q321.5,741.7 340.2,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M276.3,776.0 Q298.1,752.6 341.0,757.3 Q365.2,763.5 369.9,776.0 Q365.2,788.5 341.0,794.7 Q298.1,799.4 276.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M323.1,791.6 L330.9,804.1 L338.7,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M285.6,777.6 Q321.5,771.3 362.1,777.6 Q321.5,783.8 285.6,777.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="298.1" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="310.6" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="323.1" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="335.5" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="304.3" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="326.2" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="357.4" cy="771.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="358.6" cy="771.3" r="1.9" fill="#222"/>
+<path d="M348.0,765.1 Q343.3,776.0 348.0,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="245.5" y="810" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="299.5" y="829" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">9 + 3 =</text>
+<rect x="357.5" y="813" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="415.5" y="746" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Rainbow trout</text>
+<rect x="429.0" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M466.9,776.0 L446.6,760.4 Q452.8,776.0 446.6,791.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M491.8,754.9 Q509.0,741.7 527.7,757.3 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M463.8,776.0 Q485.6,752.6 528.5,757.3 Q552.7,763.5 557.4,776.0 Q552.7,788.5 528.5,794.7 Q485.6,799.4 463.8,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M510.6,791.6 L518.4,804.1 L526.2,790.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M473.1,777.6 Q509.0,771.3 549.6,777.6 Q509.0,783.8 473.1,777.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="485.6" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="498.1" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="510.6" cy="766.6" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="523.0" cy="763.5" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="491.8" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="513.7" cy="786.9" r="2.5" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="544.9" cy="771.3" r="4.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="546.0" cy="771.3" r="1.9" fill="#222"/>
+<path d="M535.5,765.1 Q530.8,776.0 535.5,786.9" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="433.0" y="810" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="487.0" y="829" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">6 + 7 =</text>
+<rect x="545.0" y="813" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="603.0" y="746" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Rainbow trout</text>
+<rect x="616.5" y="728" width="182" height="112" rx="12" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M653.1,776.0 L636.3,763.4 Q641.9,776.0 636.3,788.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M660.1,767.6 Q668.5,755.0 676.9,764.8 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M650.3,776.0 Q668.5,762.7 717.5,765.5 Q739.9,769.0 746.9,773.9 L746.9,778.8 Q739.9,783.0 717.5,786.5 Q668.5,789.3 650.3,776.0 Z" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M697.9,790.0 L704.9,801.2 L711.9,788.6 Z" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="665.7" cy="772.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="678.3" cy="779.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="690.9" cy="771.8" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="703.5" cy="779.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<ellipse cx="714.7" cy="772.5" rx="4.2" ry="2.4" class="f" fill="#fff" stroke="#222" stroke-width="2"/>
+<circle cx="728.7" cy="771.8" r="3.8" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<circle cx="729.8" cy="771.8" r="1.7" fill="#222"/>
+<path d="M720.3,766.2 Q716.1,776.0 720.3,785.8" fill="none" stroke="#222" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="620.5" y="810" width="174" height="26" rx="8" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="674.5" y="829" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">9 + 8 =</text>
+<rect x="732.5" y="813" width="40" height="20" rx="5" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-linejoin="round"/>
+<text x="790.5" y="746" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#222" pointer-events="none">Northern pike</text>
+<rect x="50" y="852" width="750" height="196" rx="18" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-linejoin="round"/>
+<text x="72" y="882" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">How to play (2 to 4 players)</text>
+<text x="72" y="908" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">1. Color and cut out the cards. Mix them in a bowl.</text>
+<text x="72" y="931" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">2. Catch 1 fish a turn and solve its sum.</text>
+<text x="72" y="954" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">3. The answer is your points. After 3 catches each,</text>
+<text x="72" y="977" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">   add your 3 answers. Biggest total wins!</text>
+<text x="72" y="1004" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="400" fill="#222" pointer-events="none">The boot is 0 + 0: a big laugh and 0 points!</text>
+<text x="72" y="1030" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#222" pointer-events="none">Level up: before you add, guess who is winning, then check.</text>
+<text x="600" y="872" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#222" pointer-events="none">Ice check</text>
+<text x="600" y="894" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">Stay off new clear ice</text>
+<text x="600" y="912" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">under 4 inches, says the</text>
+<text x="600" y="930" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">Minnesota DNR. Color the</text>
+<text x="600" y="948" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="400" fill="#222" pointer-events="none">ruler up to the line.</text>
+<rect x="600" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="631" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="662" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="693" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="724" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<rect x="755" y="960" width="31" height="28" rx="0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="600" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">0</text>
+<text x="631" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">1</text>
+<text x="662" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">2</text>
+<text x="693" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">3</text>
+<text x="724" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">4</text>
+<text x="755" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">5</text>
+<text x="786" y="1006" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#222" pointer-events="none">6</text>
+<path d="M724,952 L724,994" fill="none" stroke="#222" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="805" y="1068" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="13" fill="#888">printablesprout.com</text>
+</svg>
