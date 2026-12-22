@@ -50,9 +50,9 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 39 | done 2026-12-21 | the-big-sorry | Good Communication | original | Early reader | How to say sorry and fix it |
 | 40 | done 2026-12-19 | the-listening-ears | Good Communication | original | Read aloud | Taking turns to talk and listen |
 | 41 | done 2026-12-20 | the-truth-about-the-broken-vase | Good Communication | original | Early reader | Telling the truth even when it is hard |
-| 42 | todo | using-words-not-shouts | Good Communication | original | Early reader | Naming feelings and calming down |
+| 42 | done 2026-12-22 | using-words-not-shouts | Good Communication | original | Early reader | Naming feelings and calming down |
 | 43 | todo | asking-for-help-is-brave | Good Communication | original | Early reader | When and how to ask a grown up for help |
-| 44 | todo | the-new-kid-at-school | Kindness and Friends | original | Early reader | Making a new friend feel welcome |
+| 44 | done 2026-12-22 | the-new-kid-at-school | Kindness and Friends | original | Early reader | Making a new friend feel welcome |
 | 45 | todo | sharing-the-red-bike | Kindness and Friends | original | Read aloud | Sharing and taking turns |
 | 46 | todo | the-kindness-jar | Kindness and Friends | original | Early reader | Small kind acts add up, with a kindness jar activity |
 | 47 | todo | the-lonely-bench | Kindness and Friends | original | Confident reader | Including others at recess |
