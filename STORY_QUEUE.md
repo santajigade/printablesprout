@@ -55,9 +55,9 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 44 | done 2026-12-22 | the-new-kid-at-school | Kindness and Friends | original | Early reader | Making a new friend feel welcome |
 | 45 | done 2026-12-23 | sharing-the-red-bike | Kindness and Friends | original | Read aloud | Sharing and taking turns |
 | 46 | done 2026-12-24 | the-kindness-jar | Kindness and Friends | original | Early reader | Small kind acts add up, with a kindness jar activity |
-| 47 | todo | the-lonely-bench | Kindness and Friends | original | Confident reader | Including others at recess |
+| 47 | done 2026-12-25 | the-lonely-bench | Kindness and Friends | original | Confident reader | Including others at recess |
 | 48 | done 2026-12-24 | the-raindrop-who-traveled | Learning and Science | original | Early reader | The water cycle, NOAA facts |
-| 49 | todo | the-little-seed | Learning and Science | original | Read aloud | How seeds grow, with a bean in a jar activity |
+| 49 | done 2026-12-25 | the-little-seed | Learning and Science | original | Read aloud | How seeds grow, with a bean in a jar activity |
 | 50 | todo | the-trip-to-the-planets | Learning and Science | original | Confident reader | The planets in order, NASA facts |
 | 51 | todo | the-four-seasons-tree | Learning and Science | original | Read aloud | Seasons through one tree's year |
 | 52 | todo | the-recycling-robot | Learning and Science | original | Early reader | Sorting recycling, EPA facts |
