@@ -58,7 +58,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 47 | done 2026-12-25 | the-lonely-bench | Kindness and Friends | original | Confident reader | Including others at recess |
 | 48 | done 2026-12-24 | the-raindrop-who-traveled | Learning and Science | original | Early reader | The water cycle, NOAA facts |
 | 49 | done 2026-12-25 | the-little-seed | Learning and Science | original | Read aloud | How seeds grow, with a bean in a jar activity |
-| 50 | todo | the-trip-to-the-planets | Learning and Science | original | Confident reader | The planets in order, NASA facts |
+| 50 | done 2026-12-26 | the-trip-to-the-planets | Learning and Science | original | Confident reader | The planets in order, NASA facts |
 | 51 | todo | the-four-seasons-tree | Learning and Science | original | Read aloud | Seasons through one tree's year |
 | 52 | todo | the-recycling-robot | Learning and Science | original | Early reader | Sorting recycling, EPA facts |
 | 53 | todo | the-busy-bees | Learning and Science | original | Early reader | How bees help flowers, USDA facts |
@@ -72,7 +72,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 61 | done 2026-12-13 | the-christmas-giving-box | Holiday Stories | original | Early reader | Giving toys and food at Christmas, with a family giving box activity |
 | 62 | done 2026-12-14 | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
 | 63 | done 2026-12-13 | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
-| 64 | todo | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
+| 64 | done 2026-12-26 | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
 | 65 | todo | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
 | 66 | todo | the-gingerbread-man | Classic Tales | classic: American folk tale (St. Nicholas Magazine, 1875) | Read aloud | Gentle ending; staying close and not trusting tricksters |
 | 67 | todo | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
