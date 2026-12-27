@@ -59,7 +59,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 48 | done 2026-12-24 | the-raindrop-who-traveled | Learning and Science | original | Early reader | The water cycle, NOAA facts |
 | 49 | done 2026-12-25 | the-little-seed | Learning and Science | original | Read aloud | How seeds grow, with a bean in a jar activity |
 | 50 | done 2026-12-26 | the-trip-to-the-planets | Learning and Science | original | Confident reader | The planets in order, NASA facts |
-| 51 | todo | the-four-seasons-tree | Learning and Science | original | Read aloud | Seasons through one tree's year |
+| 51 | done 2026-12-27 | the-four-seasons-tree | Learning and Science | original | Read aloud | Seasons through one tree's year |
 | 52 | todo | the-recycling-robot | Learning and Science | original | Early reader | Sorting recycling, EPA facts |
 | 53 | todo | the-busy-bees | Learning and Science | original | Early reader | How bees help flowers, USDA facts |
 | 54 | todo | counting-stars-at-the-campout | Learning and Science | original | Read aloud | Counting to 10 and night sky facts |
@@ -73,7 +73,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 62 | done 2026-12-14 | the-snowman-who-shared-his-scarf | Holiday Stories | original | Read aloud | Sharing warmth with a friend on a cold Christmas Eve |
 | 63 | done 2026-12-13 | the-shortest-day-lantern-walk | Learning and Science | original | Early reader | The winter solstice and short winter days, NASA or NOAA facts |
 | 64 | done 2026-12-26 | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
-| 65 | todo | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
+| 65 | done 2026-12-27 | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
 | 66 | todo | the-gingerbread-man | Classic Tales | classic: American folk tale (St. Nicholas Magazine, 1875) | Read aloud | Gentle ending; staying close and not trusting tricksters |
 | 67 | todo | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
 | 68 | todo | the-princess-and-the-pea | Classic Tales | classic: Hans Christian Andersen | Early reader | Noticing small things and being yourself |
@@ -99,3 +99,33 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 88 | todo | why-the-moon-changes-shape | Learning and Science | original | Early reader | Moon phases, NASA facts, with a moon diary activity |
 | 89 | todo | the-penguin-and-polar-bear-mix-up | Learning and Science | original | Read aloud | Penguins live in the south, polar bears in the north, NOAA or zoo facts |
 | 90 | done 2026-12-20 | the-dream-kindness-paper-chain | Holiday Stories | original | Early reader | Kindness and fairness for Martin Luther King Jr. Day, facts from official sources, no likeness of real people |
+| 91 | todo | the-dove-and-the-ant | Classic Tales | classic: Aesop's Fables | Read aloud | One good turn deserves another |
+| 92 | todo | the-bundle-of-sticks | Classic Tales | classic: Aesop's Fables | Early reader | A family is stronger together |
+| 93 | todo | the-bremen-town-musicians | Classic Tales | classic: Brothers Grimm | Early reader | Friends who feel left behind find a home together, told gently |
+| 94 | todo | the-sweet-porridge | Classic Tales | classic: Brothers Grimm | Read aloud | Listening carefully and remembering the right words |
+| 95 | todo | the-mice-that-set-the-elephants-free | Jungle Tales | classic: Panchatantra | Early reader | Small friends can help big friends |
+| 96 | todo | the-cat-that-walked-by-himself | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Making fair deals and being yourself |
+| 97 | todo | how-the-first-letter-was-written | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Why clear pictures and words matter |
+| 98 | todo | the-quarrelsome-quails | Jungle Tales | classic: Jataka Tales | Early reader | Working together instead of quarreling |
+| 99 | todo | birbals-khichdi | Classic Tales | classic: Akbar and Birbal folk tale | Early reader | Being fair and keeping promises |
+| 100 | todo | thumbelina | Classic Tales | classic: Hans Christian Andersen | Confident reader | Kindness to a hurt swallow comes back to you, told gently |
+| 101 | todo | the-sneeze-in-your-elbow | Good Habits | original | Read aloud | Covering coughs and sneezes, CDC facts |
+| 102 | todo | the-backpack-check | Good Habits | original | Early reader | Packing your own school bag the night before |
+| 103 | todo | the-tidy-up-song | Good Habits | original | Read aloud | Putting toys away after play |
+| 104 | todo | the-sunscreen-shield | Good Habits | original | Early reader | Sun safety, AAP or CDC facts |
+| 105 | todo | the-family-recipe | Family and Respect | original | Early reader | Learning a family dish from a grandparent |
+| 106 | todo | quiet-please-baby-is-napping | Family and Respect | original | Read aloud | Being gentle when a little sibling naps |
+| 107 | todo | the-moving-day | Family and Respect | original | Confident reader | Big feelings about moving to a new home |
+| 108 | todo | the-feelings-weather-report | Good Communication | original | Early reader | Naming feelings with weather words |
+| 109 | todo | the-polite-phone-call | Good Communication | original | Early reader | Answering the phone and taking a message |
+| 110 | todo | the-i-feel-sentence | Good Communication | original | Confident reader | Saying how you feel without blaming |
+| 111 | todo | the-lost-mitten | Kindness and Friends | original | Read aloud | Returning lost things to their owner |
+| 112 | todo | the-get-well-card | Kindness and Friends | original | Early reader | Cheering up a friend who is sick at home |
+| 113 | todo | the-welcome-basket | Kindness and Friends | original | Early reader | Welcoming a new neighbor |
+| 114 | todo | hello-in-sign-language | Kindness and Friends | original | Confident reader | Learning a few signs to include a friend, facts from NIDCD |
+| 115 | todo | the-magnet-hunt | Learning and Science | original | Early reader | What magnets pick up, with a magnet hunt activity |
+| 116 | todo | the-rainbow-after-the-rain | Learning and Science | original | Read aloud | How rainbows form, NOAA facts |
+| 117 | todo | the-caterpillar-countdown | Learning and Science | original | Read aloud | Butterfly life cycle, zoo or USDA facts |
+| 118 | todo | the-fossil-dig | Learning and Science | original | Confident reader | How fossils form, Smithsonian or museum facts |
+| 119 | todo | the-lunar-new-year-lanterns | Holiday Stories | original | Early reader | Lunar New Year with family, museum or official facts, check the date |
+| 120 | todo | the-earth-day-cleanup | Holiday Stories | original | Early reader | Earth Day park cleanup, EPA facts |
