@@ -98,12 +98,12 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 88 | done 2026-12-26 | road-safety-game | Crossing Guard | life | 3-5, 6-8 | help animals cross only when the walk signal shows; facts from NHTSA pages read in the run | activities category |
 | 89 | done 2026-12-24 | lemonade-stand-game | Lemonade Stand | life | 9-10 | set prices, buy lemons and cups over five days of weather and track profit and loss; 3 levels | reward-sticker-chart |
 | 90 | done 2026-12-25 | map-skills-game | Compass Map Quest | life | 9-10 | follow N, S, E, W directions and a map scale to reach landmarks on a town map | treasure-map-printable |
-| 91 | todo | jigsaw-game | Jigsaw Puzzle | brain | 3-5, 6-8 | drag pieces into an original picture; 6, 9, then 16 pieces | activities category |
+| 91 | done 2026-12-27 | jigsaw-puzzle-game | Jigsaw Puzzle | brain | 3-5, 6-8 | drag pieces into an original picture; 6, 9, then 16 pieces | activities category |
 | 92 | done 2026-12-23 | river-crossing-puzzle-game | River Crossing Puzzle | brain | 9-10 | ferry animals across a river in a small boat without breaking the rules; 3 puzzles of rising difficulty | activities category |
 | 93 | done 2026-12-26 | nonogram-game | Picture Logic Grid | brain | 9-10 | fill cells using row and column number clues to reveal a picture on 5x5, 8x8 and 10x10 boards | activities category |
 | 94 | todo | block-slide-game | Traffic Jam Puzzle | brain | 6-8, 9-10 | slide cars up, down, left and right to free the red car; more cars each level, with a move counter | activities category |
 | 95 | done 2026-12-10 | 2x2-cube-solver | Cube Coach | brain | 9-10 | scan (camera) or paint a real 2x2 cube, then follow the 3D turn by turn solution; also learn R, U, F notation and solve 3 practice cubes; special request from Santaji, not a daily slot | activities category |
-| 96 | todo | multiplication-game | Garden Grid Multiplication | math | 9-10 | plant seed packets in a multiplication grid; split big products into tens and ones parts (area model) to fill the bed; 3 levels up to 2 digit by 1 digit | activities category |
+| 96 | done 2026-12-27 | area-model-multiplication-game | Garden Grid Multiplication | math | 9-10 | plant seed packets in a multiplication grid; split big products into tens and ones parts (area model) to fill the bed; 3 levels up to 2 digit by 1 digit | activities category |
 | 97 | todo | volume-game | Box Packer | math | 9-10 | pack unit cubes into boxes to match a volume, then find length x width x height for odd shaped crates; 3 levels | activities category |
 | 98 | todo | shape-hunt-game | Shape Hunt Town | math | 3-5 | tap circles, squares, triangles and rectangles hidden in a town picture; count each kind | activities category |
 | 99 | todo | counting-by-tens-game | Bead String Tens | math | 3-5, 6-8 | slide beads in groups of ten on an abacus string to show a number | number-tracing-1-to-10 |
