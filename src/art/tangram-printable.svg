@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100">
+<rect x="20" y="20" width="810" height="1060" rx="28" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<g data-variant="starter">
+<text x="425" y="80" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Tangram Island Trip" data-empty="Tangram Island Trip">Tangram Island Trip</text>
+<text x="425" y="112" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none">Seven magic pieces can turn into a boat, a cat, a fish and a bunny. Can you build them all?</text>
+<text x="205.0" y="161" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none">Color, then cut out your 7 pieces</text>
+<polygon points="55.0,175.0 355.0,175.0 205.0,325.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="205.0" cy="225.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="205.0" y="231.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">1</text>
+<polygon points="55.0,175.0 205.0,325.0 55.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="105.0" cy="325.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="105.0" y="331.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">2</text>
+<polygon points="355.0,325.0 355.0,475.0 205.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="305.0" cy="425.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="305.0" y="431.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">3</text>
+<polygon points="355.0,175.0 355.0,325.0 280.0,250.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="330.0" cy="250.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="330.0" y="256.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">4</text>
+<polygon points="205.0,325.0 280.0,250.0 355.0,325.0 280.0,400.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="280.0" cy="325.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="280.0" y="331.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">5</text>
+<polygon points="205.0,325.0 280.0,400.0 130.0,400.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="205.0" cy="375.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="205.0" y="381.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">6</text>
+<polygon points="55.0,475.0 130.0,400.0 280.0,400.0 205.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="167.5" cy="437.5" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="167.5" y="443.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">7</text>
+<text x="205.0" y="501" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Cut on the thick lines.</text>
+<rect x="400" y="150" width="395" height="335" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="420" y="184" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#222" pointer-events="none">Captain's mission</text>
+<text x="422" y="212" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">1.</text>
+<text x="446" y="212" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Color each piece a different color.</text>
+<text x="422" y="235" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">2.</text>
+<text x="446" y="235" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Cut out all 7 pieces.</text>
+<text x="422" y="258" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">3.</text>
+<text x="446" y="258" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Build a puzzle card. Use all 7 pieces,</text>
+<text x="422" y="281" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none"></text>
+<text x="446" y="281" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">lay them flat, and do not overlap them.</text>
+<text x="422" y="304" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">4.</text>
+<text x="446" y="304" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Color the card to match your pieces,</text>
+<text x="422" y="327" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none"></text>
+<text x="446" y="327" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">then color its star. Puzzle solved!</text>
+<text x="420" y="360" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Count your pieces:</text>
+<text x="422" y="393" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Big triangles</text>
+<rect x="550" y="374" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="612" y="393" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Medium triangle</text>
+<rect x="752" y="374" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="422" y="426" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Small triangles</text>
+<rect x="550" y="407" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="612" y="426" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Square</text>
+<rect x="752" y="407" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="422" y="459" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Parallelogram</text>
+<rect x="550" y="440" width="30" height="26" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<text x="612" y="449" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">Tip: it flips over</text>
+<text x="612" y="466" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">to fit some puzzles!</text>
+<rect x="40" y="510" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="58" y="542" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Captain's Sailboat</text>
+<polygon points="382.0,520.0 386.2,530.2 397.2,531.1 388.8,538.2 391.4,548.9 382.0,543.2 372.6,548.9 375.2,538.2 366.8,531.1 377.8,530.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="226.0,690.0 270.0,646.0 226.0,602.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="182.0,690.0 226.0,690.0 226.0,646.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="204.0,668.0 226.0,646.0 226.0,602.0 204.0,624.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="226.0,602.0 248.0,580.0 226.0,558.0 204.0,580.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="182.0,690.0 226.0,734.0 270.0,690.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="248.0,712.0 292.0,712.0 270.0,690.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="204.0,712.0 182.0,690.0 160.0,712.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="226.0" y="766" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">Sail to the island!</text>
+<rect x="438" y="510" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="456" y="542" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Island Cat</text>
+<polygon points="780.0,520.0 784.2,530.2 795.2,531.1 786.8,538.2 789.4,548.9 780.0,543.2 770.6,548.9 773.2,538.2 764.8,531.1 775.8,530.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="586.3,608.3 611.4,633.4 636.6,608.3 611.4,583.1" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="586.3,608.3 611.4,583.1 586.3,558.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="636.6,608.3 636.6,558.0 611.4,583.1" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="561.1,683.7 661.7,683.7 611.4,633.4" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="561.1,683.7 611.4,734.0 661.7,683.7" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="561.1,683.7 561.1,734.0 611.4,734.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="611.4,734.0 661.7,734.0 686.9,708.9 636.6,708.9" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="615.2" cy="603.3" r="4.5" fill="#222" pointer-events="none"/>
+<text x="624.0" y="766" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">Meow! Who is on board?</text>
+<rect x="40" y="792" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="58" y="824" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Jumping Fish</text>
+<polygon points="382.0,802.0 386.2,812.2 397.2,813.1 388.8,820.2 391.4,830.9 382.0,825.2 372.6,830.9 375.2,820.2 366.8,813.1 377.8,812.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="200.9,940.6 301.4,940.6 251.1,890.3" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="200.9,940.6 251.1,990.9 301.4,940.6" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="200.9,940.6 150.6,890.3 150.6,940.6" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="150.6,940.6 175.7,965.7 200.9,940.6" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="226.0,915.4 251.1,890.3 251.1,840.0 226.0,865.1" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="251.1,990.9 276.3,1016.0 301.4,990.9 276.3,965.7" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="226.0,965.7 226.0,1016.0 251.1,990.9" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="278.8" cy="928.0" r="4.5" fill="#222" pointer-events="none"/>
+<text x="226.0" y="1048" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">Splash next to the boat</text>
+<rect x="438" y="792" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="456" y="824" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Beach Bunny</text>
+<polygon points="780.0,802.0 784.2,812.2 795.2,813.1 786.8,820.2 789.4,830.9 780.0,825.2 770.6,830.9 773.2,820.2 764.8,813.1 775.8,812.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="602.0,906.0 624.0,928.0 646.0,906.0 624.0,884.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="602.0,906.0 624.0,884.0 624.0,840.0 602.0,862.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="624.0,884.0 646.0,906.0 646.0,862.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="580.0,972.0 668.0,972.0 624.0,928.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="580.0,972.0 624.0,1016.0 668.0,972.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="624.0,1016.0 668.0,1016.0 668.0,972.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="668.0,972.0 668.0,928.0 646.0,950.0" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<circle cx="630.6" cy="902.7" r="4.5" fill="#222" pointer-events="none"/>
+<text x="624.0" y="1048" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#222" pointer-events="none">Hop onto the sand</text>
+<text x="425" y="1066" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#222" pointer-events="none" fill-opacity="0.75">printablesprout.com</text>
+</g>
+<g data-variant="shadow" style="display:none">
+<text x="425" y="80" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Tangram Shadow Challenge" data-empty="Tangram Shadow Challenge">Tangram Shadow Challenge</text>
+<text x="425" y="112" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="400" fill="#222" pointer-events="none">No lines this time! Only the shadow shows. Can you find where every piece goes?</text>
+<text x="205.0" y="161" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#222" pointer-events="none">Color, then cut out your 7 pieces</text>
+<polygon points="55.0,175.0 355.0,175.0 205.0,325.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="205.0" cy="225.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="205.0" y="231.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">1</text>
+<polygon points="55.0,175.0 205.0,325.0 55.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="105.0" cy="325.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="105.0" y="331.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">2</text>
+<polygon points="355.0,325.0 355.0,475.0 205.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="305.0" cy="425.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="305.0" y="431.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">3</text>
+<polygon points="355.0,175.0 355.0,325.0 280.0,250.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="330.0" cy="250.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="330.0" y="256.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">4</text>
+<polygon points="205.0,325.0 280.0,250.0 355.0,325.0 280.0,400.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="280.0" cy="325.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="280.0" y="331.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">5</text>
+<polygon points="205.0,325.0 280.0,400.0 130.0,400.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="205.0" cy="375.0" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="205.0" y="381.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">6</text>
+<polygon points="55.0,475.0 130.0,400.0 280.0,400.0 205.0,475.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="167.5" cy="437.5" r="13" fill="none" stroke="#222" stroke-width="2" pointer-events="none"/>
+<text x="167.5" y="443.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">7</text>
+<text x="205.0" y="501" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Cut on the thick lines.</text>
+<rect x="400" y="150" width="395" height="335" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="420" y="184" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#222" pointer-events="none">Big kid rules</text>
+<text x="422" y="214" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Use all 7 pieces in every shadow.</text>
+<text x="422" y="239" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Pieces lay flat and touch,</text>
+<text x="422" y="264" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">but never overlap.</text>
+<text x="422" y="289" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Stuck? Find the 2 big triangles first.</text>
+<text x="422" y="314" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Write your time in the clock box.</text>
+<text x="420" y="351" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">The hardest puzzle of all:</text>
+<text x="420" y="375" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">Mix up your pieces and build the</text>
+<text x="420" y="399" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="400" fill="#222" pointer-events="none">square again without peeking!</text>
+<rect x="700" y="347" width="70" height="70" class="f" fill="#fff" stroke="#222" stroke-width="3.5"/>
+<text x="420" y="435" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">My square time:</text>
+<rect x="560" y="413" width="110" height="30" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="40" y="510" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="58" y="542" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Swimming Swan</text>
+<polygon points="382.0,520.0 386.2,530.2 397.2,531.1 388.8,538.2 391.4,548.9 382.0,543.2 372.6,548.9 375.2,538.2 366.8,531.1 377.8,530.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="151.0,601.0 121.0,571.0 181.0,571.0 211.0,601.0 211.0,661.0 241.0,631.0 271.0,661.0 331.0,601.0 331.0,661.0 271.0,721.0 151.0,721.0 181.0,691.0 181.0,631.0 151.0,601.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="182.5" cy="592.0" r="4.5" fill="#222" pointer-events="none"/>
+<text x="58" y="762" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">My time:</text>
+<rect x="132" y="740" width="100" height="30" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="438" y="510" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="456" y="542" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Sleepy Fox</text>
+<polygon points="780.0,520.0 784.2,530.2 795.2,531.1 786.8,538.2 789.4,548.9 780.0,543.2 770.6,548.9 773.2,538.2 764.8,531.1 775.8,530.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="550.7,734.0 550.7,734.0 550.7,675.3 492.0,675.3 521.3,646.0 521.3,587.3 550.7,616.7 550.7,558.0 580.0,587.3 550.7,616.7 609.3,675.3 609.3,675.3 638.7,704.7 697.3,704.7 726.7,675.3 756.0,704.7 726.7,734.0 550.7,734.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="533.1" cy="653.3" r="4.5" fill="#222" pointer-events="none"/>
+<text x="456" y="762" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">My time:</text>
+<rect x="530" y="740" width="100" height="30" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="40" y="792" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="58" y="824" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Turtle Trek</text>
+<polygon points="382.0,802.0 386.2,812.2 397.2,813.1 388.8,820.2 391.4,830.9 382.0,825.2 372.6,830.9 375.2,820.2 366.8,813.1 377.8,812.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<polygon points="121.0,958.0 121.0,958.0 181.0,898.0 181.0,898.0 181.0,898.0 301.0,898.0 331.0,868.0 361.0,898.0 331.0,928.0 301.0,958.0 301.0,958.0 301.0,958.0 301.0,958.0 301.0,958.0 271.0,988.0 241.0,958.0 241.0,958.0 181.0,958.0 151.0,988.0 91.0,988.0" class="f" fill="#fff" stroke="#222" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="338.5" cy="892.0" r="4.5" fill="#222" pointer-events="none"/>
+<text x="58" y="1044" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">My time:</text>
+<rect x="132" y="1022" width="100" height="30" rx="6" class="f" fill="#fff" stroke="#222" stroke-width="2.5"/>
+<rect x="438" y="792" width="372" height="268" rx="18" fill="#fff" stroke="#222" stroke-width="3"/>
+<text x="456" y="824" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#222" pointer-events="none">Invent a creature</text>
+<polygon points="780.0,802.0 784.2,812.2 795.2,813.1 786.8,820.2 789.4,830.9 780.0,825.2 770.6,830.9 773.2,820.2 764.8,813.1 775.8,812.2" class="f" fill="#fff" stroke="#222" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="456" y="852" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Make your own animal with all 7 pieces.</text>
+<text x="456" y="874" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#222" pointer-events="none">Trace around them here, then name it!</text>
+<rect x="456" y="888" width="336" height="122" rx="10" class="f" fill="#fff" stroke="#222" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="456" y="1044" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#222" pointer-events="none">Its name:</text>
+<line x1="538" y1="1044" x2="790" y2="1044" stroke="#222" stroke-width="2"/>
+<text x="425" y="1066" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="13" font-weight="400" fill="#222" pointer-events="none" fill-opacity="0.75">printablesprout.com</text>
+</g>
+</svg>
