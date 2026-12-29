@@ -61,7 +61,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 50 | done 2026-12-26 | the-trip-to-the-planets | Learning and Science | original | Confident reader | The planets in order, NASA facts |
 | 51 | done 2026-12-27 | the-four-seasons-tree | Learning and Science | original | Read aloud | Seasons through one tree's year |
 | 52 | done 2026-12-28 | the-recycling-robot | Learning and Science | original | Early reader | Sorting recycling, EPA facts |
-| 53 | todo | the-busy-bees | Learning and Science | original | Early reader | How bees help flowers, USDA facts |
+| 53 | done 2026-12-29 | the-busy-bees | Learning and Science | original | Early reader | How bees help flowers, USDA facts |
 | 54 | todo | counting-stars-at-the-campout | Learning and Science | original | Read aloud | Counting to 10 and night sky facts |
 | 55 | done 2026-11-30 | the-snowflake-who-was-different | Holiday Stories | original | Read aloud | Every snowflake is unique, NOAA facts |
 | 56 | done 2026-11-25 | the-christmas-cookie-mix-up | Holiday Stories | original | Early reader | Sharing and giving at Christmas |
@@ -75,7 +75,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 64 | done 2026-12-26 | the-little-red-hen | Classic Tales | classic: English folk tale | Read aloud | Everyone helps, everyone shares (kind ending where the friends learn to help) |
 | 65 | done 2026-12-27 | stone-soup | Classic Tales | classic: European folk tale | Early reader | Sharing a little makes a lot for everyone |
 | 66 | done 2026-12-28 | the-gingerbread-man | Classic Tales | classic: American folk tale (St. Nicholas Magazine, 1875) | Read aloud | Gentle ending; staying close and not trusting tricksters |
-| 67 | todo | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
+| 67 | done 2026-12-29 | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
 | 68 | todo | the-princess-and-the-pea | Classic Tales | classic: Hans Christian Andersen | Early reader | Noticing small things and being yourself |
 | 69 | todo | the-dog-and-his-reflection | Classic Tales | classic: Aesop's Fables | Read aloud | Being happy with what you have |
 | 70 | todo | the-milkmaid-and-her-pail | Classic Tales | classic: Aesop's Fables | Early reader | Dream big, but take one step at a time |
