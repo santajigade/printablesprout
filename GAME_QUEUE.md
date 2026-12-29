@@ -105,9 +105,9 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 95 | done 2026-12-10 | 2x2-cube-solver | Cube Coach | brain | 9-10 | scan (camera) or paint a real 2x2 cube, then follow the 3D turn by turn solution; also learn R, U, F notation and solve 3 practice cubes; special request from Santaji, not a daily slot | activities category |
 | 96 | done 2026-12-27 | area-model-multiplication-game | Garden Grid Multiplication | math | 9-10 | plant seed packets in a multiplication grid; split big products into tens and ones parts (area model) to fill the bed; 3 levels up to 2 digit by 1 digit | activities category |
 | 97 | done 2026-12-28 | volume-game | Box Packer | math | 9-10 | pack unit cubes into boxes to match a volume, then find length x width x height for odd shaped crates; 3 levels | activities category |
-| 98 | todo | shape-hunt-game | Shape Hunt Town | math | 3-5 | tap circles, squares, triangles and rectangles hidden in a town picture; count each kind | activities category |
+| 98 | done 2026-12-29 | shape-hunt-game | Shape Hunt Town | math | 3-5 | tap circles, squares, triangles and rectangles hidden in a town picture; count each kind | activities category |
 | 99 | todo | counting-by-tens-game | Bead String Tens | math | 3-5, 6-8 | slide beads in groups of ten on an abacus string to show a number | number-tracing-1-to-10 |
-| 100 | todo | homophones-game | Homophone Hotel | english | 9-10 | check guests into the right room: their, there, they're; to, too, two; pick by meaning in a sentence; 3 floors | activities category |
+| 100 | done 2026-12-29 | homophones-game | Homophone Hotel | english | 9-10 | check guests into the right room: their, there, they're; to, too, two; pick by meaning in a sentence; 3 floors | activities category |
 | 101 | todo | reading-comprehension-game | Clue Reader Detective | english | 9-10 | read a short original mystery in 4 parts and collect clues to answer who, where and why; 3 cases | activities category |
 | 102 | todo | alphabet-order-game | ABC Bookshelf | english | 6-8 | drag books onto a shelf in alphabetical order, then by second letter | activities category |
 | 103 | todo | vowel-sounds-game | Short Vowel Soup | english | 3-5, 6-8 | drop the missing vowel into a soup pot to finish CVC picture words | activities category |
