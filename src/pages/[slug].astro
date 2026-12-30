@@ -6,6 +6,8 @@ import Ad from '../components/Ad.astro';
 import ColorTool from '../components/ColorTool.astro';
 import Share from '../components/Share.astro';
 import { allPrintables } from '../lib/printables';
+import { allStories } from '../lib/stories';
+import { nearby } from '../lib/related';
 import { SITE, AUTHOR, catByName, occBySlug, fmtDate } from '../lib/site';
 export async function getStaticPaths() {
   const items = await allPrintables();
@@ -18,13 +20,12 @@ export async function getStaticPaths() {
 const { entry, kind, items } = Astro.props;
 const { Content } = await render(entry);
 const d = entry.data;
-let jsonld, related = [], cat, occ;
+let jsonld, related = [], stories = [], cat, occ;
 if (kind === 'printable') {
   cat = catByName(d.category);
   occ = d.occasion ? occBySlug(d.occasion) : undefined;
-  const same = items.filter((p) => p.data.slug !== d.slug && ((d.occasion && p.data.occasion === d.occasion) || p.data.category === d.category));
-  const rest = items.filter((p) => p.data.slug !== d.slug && !same.includes(p));
-  related = [...same, ...rest].slice(0, 4);
+  related = nearby(items, d, 6, (p) => (d.occasion && p.data.occasion === d.occasion) || p.data.category === d.category);
+  stories = nearby(await allStories(), d, 2, (st) => !!d.occasion && st.data.occasion === d.occasion);
   const url = `${SITE.url}/${d.slug}/`;
   const crumbs = [{ name: 'Home', item: `${SITE.url}/` }, { name: d.category, item: `${SITE.url}/category/${cat.slug}/` }];
   if (occ) crumbs.push({ name: occ.name, item: `${SITE.url}/holiday/${occ.slug}/` });
@@ -80,6 +81,12 @@ const initials = AUTHOR.name.split(' ').map((s) => s[0]).join('');
     <section class="wrap section">
       <div class="sec-head"><h2>{occ ? `More ${occ.name} printables` : `More ${d.category}`}</h2><a href={occ ? `/holiday/${occ.slug}/` : `/category/${cat.slug}/`}>View all</a></div>
       <div class="grid">{related.map((p) => <Card item={p} />)}</div>
+    </section>
+  )}
+  {stories.length > 0 && (
+    <section class="wrap section">
+      <div class="sec-head"><h2>Read a story together</h2><a href="/stories/">All stories</a></div>
+      <div class="story-grid">{stories.map((st) => <a class="story-card" href={`/stories/${st.data.slug}/`}><img src={st.data.image} alt={st.data.imageAlt} width="1200" height="800" loading="lazy" /><div class="story-card-body"><h3>{st.data.title.split(':')[0]}</h3></div></a>)}</div>
     </section>
   )}
 </Base>

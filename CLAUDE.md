@@ -3,8 +3,8 @@
 Static Astro site of free printables for US parents and teachers. Every push to `main` builds and deploys to Hostinger by FTP (`.github/workflows/deploy.yml`, secrets `FTP_SERVER`, `FTP_USERNAME`, `FTP_PASSWORD` under Settings > Secrets and variables > Actions). Live about 2 minutes after push. This project is separate from every other site: never copy files, secrets or settings from other repos.
 
 The daily publishing steps are in `DAILY_RUN.md`. Topics come from `TOPIC_QUEUE.md`.
-The daily story run (2 stories a day since 2026-12-01, was 3) follows `STORY_RUN.md`, with topics from `STORY_QUEUE.md`.
-The daily learning games run (2 games a day since 2026-12-01, at least 1 a big game for ages 9 to 10, 8 AM IST) follows `GAMES_RUN.md`, with ideas from `GAME_QUEUE.md`.
+The daily story run (1 story a day from 2026-12-31 to 2027-01-31 so Google can catch up on indexing, then back to 2; was 3 before 2026-12-01) follows `STORY_RUN.md`, with topics from `STORY_QUEUE.md`.
+The daily learning games run (1 game a day from 2026-12-31 to 2027-01-31, alternating big games for ages 9 to 10 and younger games, then back to 2 a day with at least 1 big game; 8 AM IST) follows `GAMES_RUN.md`, with ideas from `GAME_QUEUE.md`.
 
 ## Repo layout
 - `src/content/printables/<slug>.md` : one printable page (frontmatter + page text)
@@ -18,6 +18,8 @@ The daily learning games run (2 games a day since 2026-12-01, at least 1 a big g
 - `scripts/check_games.py` and `scripts/playtest_games.py` : game checks and the browser play test
 - `src/content/stories/<slug>.md`, `public/stories/<slug>/<keyword-name>.svg`, `src/pages/stories/` : illustrated kids' stories at /stories/<slug>/ (blog style). Draw illustrations with `scripts/stories/kit.py`; share images with `python3 scripts/stories/render_story.py <slug>`; no Read Story narration (button removed 2026-12-10)
 - `src/pages/name-tracing-worksheet.astro`, `public/js/name-tracing.js`, `public/js/name-tracing-font.js` (Hershey Sans and EMS Allure single stroke letters) : the free Name Tracing Worksheet Maker at /name-tracing-worksheet/ (social images: `python3 scripts/render_name_tracing.py`)
+- `src/lib/related.ts` : related links (date neighbors, same category, theme or occasion first) used by printable and story pages so older pages keep getting internal links
+- `public/robots.txt` blocks `/pdf/` (since 2026-12-30) so Google spends its crawls on real pages; the PDFs still download for people
 - `scripts/check.py` : quality checks, must pass before every push
 - `scripts/dupes.py` : duplicate check, run before every new topic
 - `scripts/social/` : daily social videos, thumbnails and jingle (see `SOCIAL_RUN.md`); output goes to `social-out/` (git ignored, never deployed)
@@ -45,7 +47,7 @@ The daily learning games run (2 games a day since 2026-12-01, at least 1 a big g
 
 ## Story rules (src/content/stories)
 
-- Daily: 2 stories since 2026-12-01 (was 3; STORY_RUN.md, topics from STORY_QUEUE.md). Themes: Good Habits, Family and Respect, Kindness and Friends, Good Communication, Learning and Science, Classic Tales, Jungle Tales, Holiday Stories.
+- Daily: 1 story from 2026-12-31 to 2027-01-31, then 2 (was 3 before 2026-12-01; STORY_RUN.md, topics from STORY_QUEUE.md). Themes: Good Habits, Family and Respect, Kindness and Friends, Good Communication, Learning and Science, Classic Tales, Jungle Tales, Holiday Stories.
 - `type: "original"` stories are our own. `type: "classic"` stories retell public domain tales only (published before 1929 or traditional folk tales: Aesop, Panchatantra, Jataka, Grimm, Andersen, Kipling's Jungle Book and Just So Stories, Akbar Birbal, Tenali Rama) in our own words with `retoldFrom` set; never use anything from film versions (songs, character designs, added characters). Kind, safe themes; no scary, violent or mean content; soften harsh endings for small children.
 - Length by `level`: Read aloud (ages 3 to 5) 300 to 500 words, Early reader (4 to 8) 400 to 700, Confident reader (8 to 10) 600 to 1,000. Short sentences, dialogue, 3 or 4 specific `##` headings.
 - Original stories: one `hero` name used in the text and `heroIs: "girl"` or `"boy"` (the page lets parents swap in their child's name and pick Girl or Boy). Wrap every pronoun that refers to the hero: `<span data-p="subj">she</span>`, `<span data-p="obj">her</span>`, `<span data-p="poss">her</span>` (he/him/his for a boy). Keep side characters' names different from the hero's, and keep hero pronouns out of `quiz`, `lesson` and headings.

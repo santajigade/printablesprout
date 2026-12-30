@@ -5,6 +5,8 @@ import Share from '../../components/Share.astro';
 import Ad from '../../components/Ad.astro';
 import { SITE, AUTHOR, occBySlug, fmtDate } from '../../lib/site';
 import { allStories, readMins } from '../../lib/stories';
+import { allPrintables } from '../../lib/printables';
+import { nearby } from '../../lib/related';
 export async function getStaticPaths() {
   const list = await allStories();
   return list.map((entry) => ({ params: { slug: entry.data.slug }, props: { entry, list } }));
@@ -15,7 +17,9 @@ const d = entry.data;
 const url = `${SITE.url}/stories/${d.slug}/`;
 const mins = readMins(entry.body ?? '');
 const occ = d.occasion ? occBySlug(d.occasion) : undefined;
-const more = list.filter((s) => s.data.slug !== d.slug).slice(0, 3);
+const sameTheme = nearby(list, d, 4, (s) => s.data.theme === d.theme || (!!d.occasion && s.data.occasion === d.occasion));
+const more = [...sameTheme, ...nearby(list.filter((s) => !sameTheme.includes(s)), d, 2)];
+const sheets = nearby(await allPrintables(), d, 2, (p) => (!!d.occasion && p.data.occasion === d.occasion) || p.data.category === 'Coloring Pages');
 const jsonld = { '@context': 'https://schema.org', '@graph': [
   { '@type': 'Article', headline: d.title, description: d.description, mainEntityOfPage: url, genre: 'Children\'s short story',
     image: [new URL(`/og/stories-${d.slug}.png`, SITE.url).href], datePublished: d.date.toISOString(), dateModified: (d.updated ?? d.date).toISOString(),
@@ -88,6 +92,9 @@ const jsonld = { '@context': 'https://schema.org', '@graph': [
     <Ad />
     {more.length > 0 && <section class="more-stories"><h2>More stories to read</h2><div class="story-grid">
       {more.map((s) => <a class="story-card" href={`/stories/${s.data.slug}/`}><img src={s.data.image} alt={s.data.imageAlt} width="1200" height="800" loading="lazy" /><div class="story-card-body"><h3>{s.data.title.split(':')[0]}</h3></div></a>)}
+    </div></section>}
+    {sheets.length > 0 && <section class="more-stories"><h2>Printables to go with this story</h2><div class="story-grid">
+      {sheets.map((p) => <a class="story-card" href={`/${p.data.slug}/`}><img src={`/thumbs/${p.data.slug}.png`} alt={p.data.imageAlt} width="600" height="776" loading="lazy" style="aspect-ratio:3/2;object-fit:cover;object-position:top" /><div class="story-card-body"><h3>{p.data.title.split(':')[0]}</h3></div></a>)}
     </div></section>}
   </article>
   <script is:inline>

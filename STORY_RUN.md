@@ -1,4 +1,4 @@
-# Story run (scheduled daily: 2 stories, cut from 3 on 2026-12-01)
+# Story run (scheduled daily: 1 story from 2026-12-31 to 2027-01-31, then 2; cut from 3 on 2026-12-01)
 
 Read `CLAUDE.md` first: the **Story rules** and the style, facts and "no dashes" rules apply to every story.
 

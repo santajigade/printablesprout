@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /search/
+# PDFs are copies of the printable pages (canonical header points to the page); keep crawls for real pages
+Disallow: /pdf/
 
 Sitemap: https://printablesprout.com/sitemap-index.xml
