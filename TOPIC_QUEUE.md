@@ -35,9 +35,9 @@ The daily run takes topics from this table. Rules:
 | 23 | done 2026-11-20 | kindness-challenge-calendar | Activities |  | kindness challenge for kids | 30 days of small kind acts, color one a day |
 | 24 | done 2026-11-21 | 100th-day-of-school-printable | Activities |  | 100th day of school printable | Count to 100 chart, I can do 100 things page |
 | 24a | done 2026-12-08 | christmas-memory-matching-game | Activities | christmas | printable memory matching game | PRIORITY (Search Console 2026-12-08: "matching games printable" and "memory game printable" get impressions but we rank 55 to 85). Cut-out picture cards to color (24 cards, 12 pairs), easy and hard sets, rules by age, links to the online memory match game |
-| 25 | todo | valentines-coloring-page | Coloring Pages | valentines-day | valentines day coloring page | Hearts and animals, write a kind message |
-| 26 | todo | valentines-bingo | Activities | valentines-day | valentines bingo printable | Four cards plus caller sheet for class parties |
-| 27 | todo | heart-pattern-coloring-page | Coloring Pages | valentines-day | heart coloring page | Pattern practice, symmetry talk |
+| 25 | done 2026-12-30 | valentines-coloring-page | Coloring Pages | valentines-day | valentines day coloring page | Valentine Mail Mix-Up: hedgehog mail carrier, 5 animal mailboxes with picture stamps, 12 lost cards to find, color-match and count, kind note line; math mail version with sums within 20 and house numbers |
+| 26 | skip | valentines-bingo | Activities | valentines-day | valentines bingo printable | Four cards plus caller sheet for class parties |
+| 27 | done 2026-12-30 | heart-pattern-coloring-page | Coloring Pages | valentines-day | heart coloring page | Heart Repair Shop: bear and mouse shop scene, 8 broken hearts to match by mirrored pattern and color in pairs, 5 hidden hearts; Mirror Heart Challenge version with symmetry drawing and AB, ABB, ABC pattern trains |
 | 28 | todo | st-patricks-day-coloring-page | Coloring Pages | st-patricks-day | st patricks day coloring page | Shamrocks and rainbow, original art |
 | 29 | done 2026-11-21 | rainbow-coloring-page | Coloring Pages |  | rainbow coloring page | Color order lesson using NOAA rainbow facts |
 | 30 | skip | spring-scavenger-hunt | Activities |  | spring scavenger hunt printable | Nature checklist with pictures |
