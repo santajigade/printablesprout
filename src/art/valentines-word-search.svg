@@ -1,0 +1,1083 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 1100">
+<rect x="20" y="20" width="810" height="1060" rx="28" class="f" fill="#fff" stroke="#222" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+<text x="425" y="80" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" class="f" fill="#fff" stroke="#222" stroke-width="3" paint-order="stroke" data-field="name" data-tpl="{name}'s Love Bug Word Search" data-empty="Love Bug Word Search">Love Bug Word Search</text>
+<g data-variant="easy"><text x="425.0" y="116.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Find 8 Valentine words. They go across or down. Color a heart spot for each one!</text>
+<rect x="44.0" y="134.0" width="444.0" height="444.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="50.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="104.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="158.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="212.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="266.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="320.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="374.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="428.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="50.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="104.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="158.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="212.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="266.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="374.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="428.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="50.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="104.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="158.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="212.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="266.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="320.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="374.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="428.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="50.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="104.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="158.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="212.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="266.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="320.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="374.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="428.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="104.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="158.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="212.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="266.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="320.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="374.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="428.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="104.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="158.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="212.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="266.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="320.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="374.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="428.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="50.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="104.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="158.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="212.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="266.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="374.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="428.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="50.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="104.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="158.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="212.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="266.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="320.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="374.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="428.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<path d="M588 320 L550 304 L544 320" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 370 L550 370 L544 386" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 420 L550 436 L544 452" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 320 L786 304 L792 320" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 370 L786 370 L792 386" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 420 L786 436 L792 452" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M650 210 Q634 164 612 160" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M686 210 Q702 164 724 160" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M608.0 169.4 C591.8 158.6 599.0 145.4 608.0 153.2 C617.0 145.4 624.2 158.6 608.0 169.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M728.0 169.4 C711.8 158.6 719.0 145.4 728.0 153.2 C737.0 145.4 744.2 158.6 728.0 169.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="668.0" cy="242.0" r="50.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="668.0" cy="372.0" rx="112.0" ry="118.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="668.0" y1="256.0" x2="668.0" y2="490.0" stroke="#222" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="650.0" cy="232.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="686.0" cy="232.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="651.0" cy="234.0" r="5.0" fill="#222"/>
+<circle cx="685.0" cy="234.0" r="5.0" fill="#222"/>
+<path d="M655.0 252.0 Q668.0 264.0 681.0 252.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="634.0" cy="252.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="702.0" cy="252.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M619.2 316.1 C596.2 300.9 606.4 282.1 619.2 293.2 C631.9 282.1 642.1 300.9 619.2 316.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M716.8 316.1 C693.9 300.9 704.1 282.1 716.8 293.2 C729.6 282.1 739.8 300.9 716.8 316.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M606.9 373.5 C583.9 358.2 594.1 339.5 606.9 350.5 C619.6 339.5 629.8 358.2 606.9 373.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M729.1 373.5 C706.2 358.2 716.4 339.5 729.1 350.5 C741.9 339.5 752.1 358.2 729.1 373.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M610.6 430.8 C587.6 415.5 597.8 396.8 610.6 407.9 C623.3 396.8 633.5 415.5 610.6 430.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M725.4 430.8 C702.5 415.5 712.7 396.8 725.4 407.9 C738.2 396.8 748.4 415.5 725.4 430.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M635.3 488.1 C612.3 472.9 622.5 454.1 635.3 465.2 C648.0 454.1 658.2 472.9 635.3 488.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M700.7 488.1 C677.8 472.9 688.0 454.1 700.7 465.2 C713.5 454.1 723.7 472.9 700.7 488.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="668.0" y="534.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Love Bug lost her spots!</text>
+<text x="668.0" y="556.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Color one heart spot</text>
+<text x="668.0" y="576.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">for every word you find.</text>
+<rect x="45.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M93.0 680.8 C60.6 659.2 75.0 632.8 93.0 648.4 C111.0 632.8 125.4 659.2 93.0 680.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="173.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">HEART</text>
+<rect x="235.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="253.0" y="638.0" width="60.0" height="40.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M253 638 L283 662 L313 638" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M283.0 670.6 C273.6 664.4 277.8 656.6 283.0 661.2 C288.2 656.6 292.4 664.4 283.0 670.6 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="363.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">CARD</text>
+<rect x="425.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M473 662 Q477 676 473 688" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="463.0" cy="676.0" rx="9.0" ry="5.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-30 463.0 676.0)"/>
+<ellipse cx="483.0" cy="680.0" rx="9.0" ry="5.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(30 483.0 680.0)"/>
+<path d="M457 644 Q455 666 473 666 Q491 666 489 644 Q481 650 473 642 Q465 650 457 644 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M467 654 Q473 662 479 654" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="553.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">ROSE</text>
+<rect x="615.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="645.0" cy="640.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="681.0" cy="640.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="663.0" cy="658.0" r="24.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="663.0" cy="666.0" rx="10.0" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="663.0" cy="663.0" r="3.0" fill="#222"/>
+<circle cx="654.0" cy="653.0" r="3.0" fill="#222"/>
+<circle cx="672.0" cy="653.0" r="3.0" fill="#222"/>
+<text x="743.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BEAR</text>
+<rect x="45.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="93.0" cy="738.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="89.0" y1="730.0" x2="83.0" y2="722.0" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+<line x1="97.0" y1="730.0" x2="103.0" y2="722.0" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="93.0" cy="760.0" r="22.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="93.0" y1="738.0" x2="93.0" y2="782.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M83.0 760.8 C76.2 756.2 79.2 750.8 83.0 754.0 C86.8 750.8 89.8 756.2 83.0 760.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M103.0 760.8 C96.2 756.2 99.2 750.8 103.0 754.0 C106.8 750.8 109.8 756.2 103.0 760.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M84.0 773.8 C78.6 770.2 81.0 765.8 84.0 768.4 C87.0 765.8 89.4 770.2 84.0 773.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M102.0 773.8 C96.6 770.2 99.0 765.8 102.0 768.4 C105.0 765.8 107.4 770.2 102.0 773.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="173.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BUG</text>
+<rect x="235.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M283.0 730.0 L290.4 747.8 L309.6 749.3 L295.0 761.9 L299.5 780.7 L283.0 770.6 L266.5 780.7 L271.0 761.9 L256.4 749.3 L275.6 747.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="363.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">STAR</text>
+<rect x="425.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="449.0" y="750.0" width="48.0" height="34.0" rx="3" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="445.0" y="740.0" width="56.0" height="12.0" rx="3" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="473.0" y1="740.0" x2="473.0" y2="784.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="464.0" cy="733.0" rx="9.0" ry="6.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(20 464.0 733.0)"/>
+<ellipse cx="482.0" cy="733.0" rx="9.0" ry="6.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-20 482.0 733.0)"/>
+<text x="553.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">GIFT</text>
+<rect x="615.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<ellipse cx="659.0" cy="742.0" rx="9.0" ry="13.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-20 659.0 742.0)"/>
+<ellipse cx="673.0" cy="744.0" rx="9.0" ry="13.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(25 673.0 744.0)"/>
+<ellipse cx="667.0" cy="762.0" rx="22.0" ry="15.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="661.0" y1="748.0" x2="661.0" y2="776.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="673.0" y1="748.0" x2="673.0" y2="776.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="641.0" cy="758.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="638.0" cy="756.0" r="2.5" fill="#222"/>
+<text x="743.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BEE</text>
+<rect x="45.0" y="820.0" width="760.0" height="106.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="850.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Secret corner word: color the 4 corner squares of the grid.</text>
+<text x="425.0" y="872.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Read them top left, top right, bottom left, bottom right:</text>
+<rect x="340.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="384.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="428.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="472.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="45.0" y="940.0" width="760.0" height="100.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M80.0 1005.2 C58.4 990.8 68.0 973.2 80.0 983.6 C92.0 973.2 101.6 990.8 80.0 1005.2 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="108.0" y="972.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Race mode: 2 players, 2 crayons. Take turns finding words.</text>
+<text x="108.0" y="996.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Circle yours in your color. Most circles wins!</text>
+<text x="108.0" y="1022.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Real bug fact: ladybugs spend winter huddled in groups.</text></g>
+<g data-variant="hard" style="display:none"><text x="425.0" y="116.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Find 12 words across, down and diagonal. The leftover letters hide a secret!</text>
+<rect x="44.0" y="134.0" width="462.0" height="462.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="50.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="95.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="140.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="185.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="230.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">V</text>
+<rect x="275.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="365.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="410.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="455.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="50.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="95.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="140.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="185.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="230.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="275.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="320.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="365.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="410.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="455.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="50.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="95.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="140.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="185.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">V</text>
+<rect x="230.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="275.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="365.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="410.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="455.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="50.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="95.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="140.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="185.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="230.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="275.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="365.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="410.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="455.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="50.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="95.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="140.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="185.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="230.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="275.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="320.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="365.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="410.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="455.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="50.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="95.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="140.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="185.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="230.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="275.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="365.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="410.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="455.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="50.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="95.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="140.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="185.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="230.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="275.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="320.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="365.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="410.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="455.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="50.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="95.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="140.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="185.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="230.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="275.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="320.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="365.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="410.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="455.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="50.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="95.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="140.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="185.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="230.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="275.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="320.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="365.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="410.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="455.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="95.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="140.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="185.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="230.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="275.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="320.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="365.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="410.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="455.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<path d="M588 310 L550 294 L544 310" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 360 L550 360 L544 376" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 410 L550 426 L544 442" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 310 L786 294 L792 310" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 360 L786 360 L792 376" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 410 L786 426 L792 442" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M650 200 Q634 154 612 150" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M686 200 Q702 154 724 150" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M608.0 159.4 C591.8 148.6 599.0 135.4 608.0 143.2 C617.0 135.4 624.2 148.6 608.0 159.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M728.0 159.4 C711.8 148.6 719.0 135.4 728.0 143.2 C737.0 135.4 744.2 148.6 728.0 159.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="668.0" cy="232.0" r="50.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="668.0" cy="362.0" rx="112.0" ry="118.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="668.0" y1="246.0" x2="668.0" y2="480.0" stroke="#222" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="650.0" cy="222.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="686.0" cy="222.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="651.0" cy="224.0" r="5.0" fill="#222"/>
+<circle cx="685.0" cy="224.0" r="5.0" fill="#222"/>
+<path d="M655.0 242.0 Q668.0 254.0 681.0 242.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="634.0" cy="242.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="702.0" cy="242.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M619.2 303.3 C600.3 290.7 608.7 275.3 619.2 284.4 C629.7 275.3 638.1 290.7 619.2 303.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M716.8 303.3 C697.9 290.7 706.3 275.3 716.8 284.4 C727.3 275.3 735.7 290.7 716.8 303.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M609.6 337.7 C590.7 325.1 599.1 309.7 609.6 318.8 C620.1 309.7 628.5 325.1 609.6 337.7 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M726.4 337.7 C707.5 325.1 715.9 309.7 726.4 318.8 C736.9 309.7 745.3 325.1 726.4 337.7 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M606.4 372.1 C587.5 359.5 595.9 344.1 606.4 353.2 C616.9 344.1 625.3 359.5 606.4 372.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M729.6 372.1 C710.7 359.5 719.1 344.1 729.6 353.2 C740.1 344.1 748.5 359.5 729.6 372.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M608.6 406.5 C589.7 393.9 598.1 378.5 608.6 387.6 C619.1 378.5 627.5 393.9 608.6 406.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M727.4 406.5 C708.5 393.9 716.9 378.5 727.4 387.6 C737.9 378.5 746.3 393.9 727.4 406.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M616.8 440.9 C597.9 428.3 606.3 412.9 616.8 422.0 C627.3 412.9 635.7 428.3 616.8 440.9 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M719.2 440.9 C700.3 428.3 708.7 412.9 719.2 422.0 C729.7 412.9 738.1 428.3 719.2 440.9 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M635.3 475.3 C616.4 462.7 624.8 447.3 635.3 456.4 C645.8 447.3 654.2 462.7 635.3 475.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M700.7 475.3 C681.8 462.7 690.2 447.3 700.7 456.4 C711.2 447.3 719.6 462.7 700.7 475.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="668.0" y="534.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Love Bug needs 12 spots!</text>
+<text x="668.0" y="556.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Color one heart spot</text>
+<text x="668.0" y="576.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">for every word you find.</text>
+<rect x="45.0" y="612.0" width="760.0" height="196.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M75.0 654.4 C58.8 643.6 66.0 630.4 75.0 638.2 C84.0 630.4 91.2 643.6 75.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">VALENTINE</text>
+<path d="M325.0 654.4 C308.8 643.6 316.0 630.4 325.0 638.2 C334.0 630.4 341.2 643.6 325.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">FRIENDSHIP</text>
+<path d="M575.0 654.4 C558.8 643.6 566.0 630.4 575.0 638.2 C584.0 630.4 591.2 643.6 575.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">LADYBUG</text>
+<path d="M75.0 698.4 C58.8 687.6 66.0 674.4 75.0 682.2 C84.0 674.4 91.2 687.6 75.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">ENVELOPE</text>
+<path d="M325.0 698.4 C308.8 687.6 316.0 674.4 325.0 682.2 C334.0 674.4 341.2 687.6 325.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">KINDNESS</text>
+<path d="M575.0 698.4 C558.8 687.6 566.0 674.4 575.0 682.2 C584.0 674.4 591.2 687.6 575.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">CUPCAKE</text>
+<path d="M75.0 742.4 C58.8 731.6 66.0 718.4 75.0 726.2 C84.0 718.4 91.2 731.6 75.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">MAILBOX</text>
+<path d="M325.0 742.4 C308.8 731.6 316.0 718.4 325.0 726.2 C334.0 718.4 341.2 731.6 325.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">FLOWERS</text>
+<path d="M575.0 742.4 C558.8 731.6 566.0 718.4 575.0 726.2 C584.0 718.4 591.2 731.6 575.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">TEDDY</text>
+<path d="M75.0 786.4 C58.8 775.6 66.0 762.4 75.0 770.2 C84.0 762.4 91.2 775.6 75.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">SMILE</text>
+<path d="M325.0 786.4 C308.8 775.6 316.0 762.4 325.0 770.2 C334.0 762.4 341.2 775.6 325.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">HUGS</text>
+<path d="M575.0 786.4 C558.8 775.6 566.0 762.4 575.0 770.2 C584.0 762.4 591.2 775.6 575.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">HEART</text>
+<rect x="45.0" y="822.0" width="760.0" height="150.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="852.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Secret message: read the leftover letters row by row.</text>
+<rect x="73.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="103.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="133.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="163.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="193.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="223.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="253.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="283.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="329.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="359.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="389.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="419.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="449.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="479.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="525.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="555.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="601.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="631.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="661.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="691.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="721.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="751.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="948.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Big kid challenge: all 12 words in 15 minutes. My time: ________</text>
+<rect x="45.0" y="984.0" width="760.0" height="58.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="1019.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Bonus: which word in the list has 10 letters? Color its heart gold!</text></g>
+<g data-variant="easykey" style="display:none"><text x="425.0" y="116.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Find 8 Valentine words. They go across or down. Color a heart spot for each one!</text>
+<rect x="44.0" y="134.0" width="444.0" height="444.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="50.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="104.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="158.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="212.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="266.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="320.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="374.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="428.0" y="140.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="178.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="50.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="104.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="158.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="212.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="266.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="374.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="428.0" y="194.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="232.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="50.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="104.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="158.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="212.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="266.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="320.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="374.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="428.0" y="248.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="286.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="50.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="104.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="158.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="212.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="266.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="320.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="374.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="428.0" y="302.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="340.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="104.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="158.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="212.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="266.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="320.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="374.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="428.0" y="356.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="394.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="104.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="158.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="212.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="266.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="320.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="374.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="428.0" y="410.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="448.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="50.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="104.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="158.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="212.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="266.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="374.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="428.0" y="464.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="502.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="50.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="77.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="104.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="131.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="158.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="185.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="212.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="239.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">J</text>
+<rect x="266.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="293.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="320.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="347.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="374.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="401.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="428.0" y="518.0" width="54.0" height="54.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="455.0" y="556.5" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="109.4" y="307.4" width="259.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 239.0 329.0)"/>
+<rect x="109.4" y="469.4" width="205.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 212.0 491.0)"/>
+<rect x="163.4" y="145.4" width="205.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 266.0 167.0)"/>
+<rect x="298.4" y="280.4" width="205.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 401.0 302.0)"/>
+<rect x="244.4" y="334.4" width="205.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 347.0 356.0)"/>
+<rect x="109.4" y="415.4" width="205.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 212.0 437.0)"/>
+<rect x="109.4" y="199.4" width="151.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 185.0 221.0)"/>
+<rect x="379.4" y="307.4" width="151.2" height="43.2" rx="21.6" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 455.0 329.0)"/>
+<path d="M588 320 L550 304 L544 320" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 370 L550 370 L544 386" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 420 L550 436 L544 452" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 320 L786 304 L792 320" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 370 L786 370 L792 386" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 420 L786 436 L792 452" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M650 210 Q634 164 612 160" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M686 210 Q702 164 724 160" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M608.0 169.4 C591.8 158.6 599.0 145.4 608.0 153.2 C617.0 145.4 624.2 158.6 608.0 169.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M728.0 169.4 C711.8 158.6 719.0 145.4 728.0 153.2 C737.0 145.4 744.2 158.6 728.0 169.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="668.0" cy="242.0" r="50.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="668.0" cy="372.0" rx="112.0" ry="118.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="668.0" y1="256.0" x2="668.0" y2="490.0" stroke="#222" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="650.0" cy="232.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="686.0" cy="232.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="651.0" cy="234.0" r="5.0" fill="#222"/>
+<circle cx="685.0" cy="234.0" r="5.0" fill="#222"/>
+<path d="M655.0 252.0 Q668.0 264.0 681.0 252.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="634.0" cy="252.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="702.0" cy="252.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M619.2 316.1 C596.2 300.9 606.4 282.1 619.2 293.2 C631.9 282.1 642.1 300.9 619.2 316.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M716.8 316.1 C693.9 300.9 704.1 282.1 716.8 293.2 C729.6 282.1 739.8 300.9 716.8 316.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M606.9 373.5 C583.9 358.2 594.1 339.5 606.9 350.5 C619.6 339.5 629.8 358.2 606.9 373.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M729.1 373.5 C706.2 358.2 716.4 339.5 729.1 350.5 C741.9 339.5 752.1 358.2 729.1 373.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M610.6 430.8 C587.6 415.5 597.8 396.8 610.6 407.9 C623.3 396.8 633.5 415.5 610.6 430.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M725.4 430.8 C702.5 415.5 712.7 396.8 725.4 407.9 C738.2 396.8 748.4 415.5 725.4 430.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M635.3 488.1 C612.3 472.9 622.5 454.1 635.3 465.2 C648.0 454.1 658.2 472.9 635.3 488.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M700.7 488.1 C677.8 472.9 688.0 454.1 700.7 465.2 C713.5 454.1 723.7 472.9 700.7 488.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="668.0" y="534.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Love Bug lost her spots!</text>
+<text x="668.0" y="556.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Color one heart spot</text>
+<text x="668.0" y="576.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">for every word you find.</text>
+<rect x="45.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M93.0 680.8 C60.6 659.2 75.0 632.8 93.0 648.4 C111.0 632.8 125.4 659.2 93.0 680.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="173.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">HEART</text>
+<rect x="235.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="253.0" y="638.0" width="60.0" height="40.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M253 638 L283 662 L313 638" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M283.0 670.6 C273.6 664.4 277.8 656.6 283.0 661.2 C288.2 656.6 292.4 664.4 283.0 670.6 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="363.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">CARD</text>
+<rect x="425.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M473 662 Q477 676 473 688" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="463.0" cy="676.0" rx="9.0" ry="5.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-30 463.0 676.0)"/>
+<ellipse cx="483.0" cy="680.0" rx="9.0" ry="5.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(30 483.0 680.0)"/>
+<path d="M457 644 Q455 666 473 666 Q491 666 489 644 Q481 650 473 642 Q465 650 457 644 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<path d="M467 654 Q473 662 479 654" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="553.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">ROSE</text>
+<rect x="615.0" y="610.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="645.0" cy="640.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="681.0" cy="640.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="663.0" cy="658.0" r="24.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="663.0" cy="666.0" rx="10.0" ry="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="663.0" cy="663.0" r="3.0" fill="#222"/>
+<circle cx="654.0" cy="653.0" r="3.0" fill="#222"/>
+<circle cx="672.0" cy="653.0" r="3.0" fill="#222"/>
+<text x="743.0" y="666.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BEAR</text>
+<rect x="45.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="93.0" cy="738.0" r="9.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="89.0" y1="730.0" x2="83.0" y2="722.0" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+<line x1="97.0" y1="730.0" x2="103.0" y2="722.0" stroke="#222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="93.0" cy="760.0" r="22.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="93.0" y1="738.0" x2="93.0" y2="782.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<path d="M83.0 760.8 C76.2 756.2 79.2 750.8 83.0 754.0 C86.8 750.8 89.8 756.2 83.0 760.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M103.0 760.8 C96.2 756.2 99.2 750.8 103.0 754.0 C106.8 750.8 109.8 756.2 103.0 760.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M84.0 773.8 C78.6 770.2 81.0 765.8 84.0 768.4 C87.0 765.8 89.4 770.2 84.0 773.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M102.0 773.8 C96.6 770.2 99.0 765.8 102.0 768.4 C105.0 765.8 107.4 770.2 102.0 773.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="173.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BUG</text>
+<rect x="235.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M283.0 730.0 L290.4 747.8 L309.6 749.3 L295.0 761.9 L299.5 780.7 L283.0 770.6 L266.5 780.7 L271.0 761.9 L256.4 749.3 L275.6 747.8 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="363.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">STAR</text>
+<rect x="425.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="449.0" y="750.0" width="48.0" height="34.0" rx="3" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="445.0" y="740.0" width="56.0" height="12.0" rx="3" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="473.0" y1="740.0" x2="473.0" y2="784.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<ellipse cx="464.0" cy="733.0" rx="9.0" ry="6.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(20 464.0 733.0)"/>
+<ellipse cx="482.0" cy="733.0" rx="9.0" ry="6.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-20 482.0 733.0)"/>
+<text x="553.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">GIFT</text>
+<rect x="615.0" y="710.0" width="180.0" height="90.0" rx="12" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<ellipse cx="659.0" cy="742.0" rx="9.0" ry="13.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(-20 659.0 742.0)"/>
+<ellipse cx="673.0" cy="744.0" rx="9.0" ry="13.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3" transform="rotate(25 673.0 744.0)"/>
+<ellipse cx="667.0" cy="762.0" rx="22.0" ry="15.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="661.0" y1="748.0" x2="661.0" y2="776.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="673.0" y1="748.0" x2="673.0" y2="776.0" stroke="#222" stroke-width="2.5" stroke-linecap="round"/>
+<circle cx="641.0" cy="758.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="638.0" cy="756.0" r="2.5" fill="#222"/>
+<text x="743.0" y="766.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">BEE</text>
+<rect x="45.0" y="820.0" width="760.0" height="106.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="850.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Secret corner word: color the 4 corner squares of the grid.</text>
+<text x="425.0" y="872.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Read them top left, top right, bottom left, bottom right:</text>
+<rect x="340.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="384.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="428.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="472.0" y="882.0" width="36.0" height="36.0" rx="6" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<rect x="45.0" y="940.0" width="760.0" height="100.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M80.0 1005.2 C58.4 990.8 68.0 973.2 80.0 983.6 C92.0 973.2 101.6 990.8 80.0 1005.2 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="108.0" y="972.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Race mode: 2 players, 2 crayons. Take turns finding words.</text>
+<text x="108.0" y="996.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Circle yours in your color. Most circles wins!</text>
+<text x="108.0" y="1022.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Real bug fact: ladybugs spend winter huddled in groups.</text>
+<text x="358.0" y="909.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">H</text>
+<text x="402.0" y="909.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">U</text>
+<text x="446.0" y="909.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">G</text>
+<text x="490.0" y="909.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#222" pointer-events="none">S</text></g>
+<g data-variant="hardkey" style="display:none"><text x="425.0" y="116.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Find 12 words across, down and diagonal. The leftover letters hide a secret!</text>
+<rect x="44.0" y="134.0" width="462.0" height="462.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<rect x="50.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="95.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="140.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="185.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="230.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">V</text>
+<rect x="275.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="365.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="410.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="455.0" y="140.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="172.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="50.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="95.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="140.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="185.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="230.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="275.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="320.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="365.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="410.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="455.0" y="185.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="217.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">X</text>
+<rect x="50.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="95.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">F</text>
+<rect x="140.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="185.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">V</text>
+<rect x="230.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="275.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="365.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="410.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="455.0" y="230.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="262.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="50.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="95.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="140.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="185.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="230.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="275.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="320.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="365.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="410.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="455.0" y="275.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="307.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="50.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="95.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="140.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="185.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="230.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="275.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="320.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="365.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="410.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="455.0" y="320.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="352.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="50.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="95.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="140.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="185.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">M</text>
+<rect x="230.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="275.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="320.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">O</text>
+<rect x="365.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="410.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="455.0" y="365.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="397.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="50.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="95.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="140.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="185.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="230.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="275.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="320.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="365.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="410.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="455.0" y="410.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="442.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="50.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="95.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="140.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="185.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="230.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="275.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="320.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="365.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="410.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="455.0" y="455.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="487.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="50.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="95.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="140.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="185.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="230.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="275.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="320.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="365.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="410.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="455.0" y="500.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="532.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="50.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="72.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="95.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="117.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="140.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="162.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="185.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="207.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="230.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="252.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">C</text>
+<rect x="275.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="297.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="320.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="342.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">K</text>
+<rect x="365.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="387.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="410.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="432.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">R</text>
+<rect x="455.0" y="545.0" width="45.0" height="45.0" rx="4" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<text x="477.5" y="577.6" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#222" pointer-events="none">P</text>
+<rect x="-29.4" y="347.0" width="608.8" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(45.0 275.0 365.0)"/>
+<rect x="54.5" y="324.5" width="396.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 252.5 342.5)"/>
+<rect x="34.3" y="302.0" width="481.5" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(45.0 275.0 320.0)"/>
+<rect x="-103.0" y="392.0" width="351.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 72.5 410.0)"/>
+<rect x="133.6" y="279.5" width="417.8" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(45.0 342.5 297.5)"/>
+<rect x="99.5" y="549.5" width="306.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 252.5 567.5)"/>
+<rect x="189.5" y="189.5" width="306.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 342.5 207.5)"/>
+<rect x="-35.5" y="369.5" width="306.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 117.5 387.5)"/>
+<rect x="54.5" y="369.5" width="216.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 162.5 387.5)"/>
+<rect x="99.5" y="414.5" width="216.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(90.0 207.5 432.5)"/>
+<rect x="279.5" y="144.5" width="216.0" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(0.0 387.5 162.5)"/>
+<rect x="251.5" y="347.0" width="226.9" height="36.0" rx="18.0" fill="none" stroke="#222" stroke-width="3" transform="rotate(45.0 365.0 365.0)"/>
+<path d="M588 310 L550 294 L544 310" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 360 L550 360 L544 376" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M588 410 L550 426 L544 442" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 310 L786 294 L792 310" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 360 L786 360 L792 376" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M748 410 L786 426 L792 442" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+<path d="M650 200 Q634 154 612 150" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M686 200 Q702 154 724 150" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.5"/>
+<path d="M608.0 159.4 C591.8 148.6 599.0 135.4 608.0 143.2 C617.0 135.4 624.2 148.6 608.0 159.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M728.0 159.4 C711.8 148.6 719.0 135.4 728.0 143.2 C737.0 135.4 744.2 148.6 728.0 159.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<circle cx="668.0" cy="232.0" r="50.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<ellipse cx="668.0" cy="362.0" rx="112.0" ry="118.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<line x1="668.0" y1="246.0" x2="668.0" y2="480.0" stroke="#222" stroke-width="3.5" stroke-linecap="round"/>
+<circle cx="650.0" cy="222.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="686.0" cy="222.0" r="11.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="651.0" cy="224.0" r="5.0" fill="#222"/>
+<circle cx="685.0" cy="224.0" r="5.0" fill="#222"/>
+<path d="M655.0 242.0 Q668.0 254.0 681.0 242.0" fill="none" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="3"/>
+<circle cx="634.0" cy="242.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<circle cx="702.0" cy="242.0" r="7.0" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2"/>
+<path d="M619.2 303.3 C600.3 290.7 608.7 275.3 619.2 284.4 C629.7 275.3 638.1 290.7 619.2 303.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M716.8 303.3 C697.9 290.7 706.3 275.3 716.8 284.4 C727.3 275.3 735.7 290.7 716.8 303.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M609.6 337.7 C590.7 325.1 599.1 309.7 609.6 318.8 C620.1 309.7 628.5 325.1 609.6 337.7 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M726.4 337.7 C707.5 325.1 715.9 309.7 726.4 318.8 C736.9 309.7 745.3 325.1 726.4 337.7 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M606.4 372.1 C587.5 359.5 595.9 344.1 606.4 353.2 C616.9 344.1 625.3 359.5 606.4 372.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M729.6 372.1 C710.7 359.5 719.1 344.1 729.6 353.2 C740.1 344.1 748.5 359.5 729.6 372.1 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M608.6 406.5 C589.7 393.9 598.1 378.5 608.6 387.6 C619.1 378.5 627.5 393.9 608.6 406.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M727.4 406.5 C708.5 393.9 716.9 378.5 727.4 387.6 C737.9 378.5 746.3 393.9 727.4 406.5 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M616.8 440.9 C597.9 428.3 606.3 412.9 616.8 422.0 C627.3 412.9 635.7 428.3 616.8 440.9 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M719.2 440.9 C700.3 428.3 708.7 412.9 719.2 422.0 C729.7 412.9 738.1 428.3 719.2 440.9 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M635.3 475.3 C616.4 462.7 624.8 447.3 635.3 456.4 C645.8 447.3 654.2 462.7 635.3 475.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M700.7 475.3 C681.8 462.7 690.2 447.3 700.7 456.4 C711.2 447.3 719.6 462.7 700.7 475.3 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="668.0" y="534.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Love Bug needs 12 spots!</text>
+<text x="668.0" y="556.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Color one heart spot</text>
+<text x="668.0" y="576.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">for every word you find.</text>
+<rect x="45.0" y="612.0" width="760.0" height="196.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<path d="M75.0 654.4 C58.8 643.6 66.0 630.4 75.0 638.2 C84.0 630.4 91.2 643.6 75.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">VALENTINE</text>
+<path d="M325.0 654.4 C308.8 643.6 316.0 630.4 325.0 638.2 C334.0 630.4 341.2 643.6 325.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">FRIENDSHIP</text>
+<path d="M575.0 654.4 C558.8 643.6 566.0 630.4 575.0 638.2 C584.0 630.4 591.2 643.6 575.0 654.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="650.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">LADYBUG</text>
+<path d="M75.0 698.4 C58.8 687.6 66.0 674.4 75.0 682.2 C84.0 674.4 91.2 687.6 75.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">ENVELOPE</text>
+<path d="M325.0 698.4 C308.8 687.6 316.0 674.4 325.0 682.2 C334.0 674.4 341.2 687.6 325.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">KINDNESS</text>
+<path d="M575.0 698.4 C558.8 687.6 566.0 674.4 575.0 682.2 C584.0 674.4 591.2 687.6 575.0 698.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="694.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">CUPCAKE</text>
+<path d="M75.0 742.4 C58.8 731.6 66.0 718.4 75.0 726.2 C84.0 718.4 91.2 731.6 75.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">MAILBOX</text>
+<path d="M325.0 742.4 C308.8 731.6 316.0 718.4 325.0 726.2 C334.0 718.4 341.2 731.6 325.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">FLOWERS</text>
+<path d="M575.0 742.4 C558.8 731.6 566.0 718.4 575.0 726.2 C584.0 718.4 591.2 731.6 575.0 742.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="738.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">TEDDY</text>
+<path d="M75.0 786.4 C58.8 775.6 66.0 762.4 75.0 770.2 C84.0 762.4 91.2 775.6 75.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="97.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">SMILE</text>
+<path d="M325.0 786.4 C308.8 775.6 316.0 762.4 325.0 770.2 C334.0 762.4 341.2 775.6 325.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="347.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">HUGS</text>
+<path d="M575.0 786.4 C558.8 775.6 566.0 762.4 575.0 770.2 C584.0 762.4 591.2 775.6 575.0 786.4 Z" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="597.0" y="782.0" text-anchor="start" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">HEART</text>
+<rect x="45.0" y="822.0" width="760.0" height="150.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="852.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#222" pointer-events="none">Secret message: read the leftover letters row by row.</text>
+<rect x="73.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="86.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="103.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="116.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">A</text>
+<rect x="133.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="146.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="163.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="176.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">Y</text>
+<rect x="193.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="206.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">B</text>
+<rect x="223.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="236.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="253.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="266.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">G</text>
+<rect x="283.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="296.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">S</text>
+<rect x="329.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="342.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">H</text>
+<rect x="359.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="372.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">U</text>
+<rect x="389.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="402.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="419.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="432.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">D</text>
+<rect x="449.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="462.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">L</text>
+<rect x="479.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="492.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="525.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="538.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="555.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="568.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="601.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="614.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">W</text>
+<rect x="631.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="644.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">I</text>
+<rect x="661.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="674.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">N</text>
+<rect x="691.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="704.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">T</text>
+<rect x="721.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="734.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">E</text>
+<rect x="751.0" y="866.0" width="26.0" height="44.0" rx="5" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="764.0" y="897.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#222" pointer-events="none">R</text>
+<text x="425.0" y="948.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" fill="#222" pointer-events="none">Big kid challenge: all 12 words in 15 minutes. My time: ________</text>
+<rect x="45.0" y="984.0" width="760.0" height="58.0" rx="14" class="f" fill="#fff" stroke="#222" stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5"/>
+<text x="425.0" y="1019.0" text-anchor="middle" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#222" pointer-events="none">Bonus: which word in the list has 10 letters? Color its heart gold!</text></g>
+<text x="805" y="1068" text-anchor="end" font-family="Trebuchet MS, Segoe UI, Arial, sans-serif" font-size="13" fill="#888">printablesprout.com</text>
+</svg>
