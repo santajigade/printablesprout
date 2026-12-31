@@ -116,7 +116,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 106 | todo | hindi-opposites-game | Hindi Opposites Seesaw | hindi-marathi | 6-8 | balance a seesaw with Hindi opposite word pairs; verify words in 2 dictionaries | activities category |
 | 107 | todo | first-aid-game | Little Helper Kit | life | 6-8 | pick the safe first step for small bumps and scrapes and when to call a grown up; facts from AAP or Red Cross pages | activities category |
 | 108 | todo | packing-game | Pack the Backpack | life | 3-5 | drag school things into a backpack and leave out what stays home | morning-routine-chart |
-| 109 | todo | water-cycle-game | Water Cycle Journey | life | 9-10 | guide a water drop through evaporation, condensation, precipitation and collection by changing heat and wind; facts from NOAA or USGS pages | activities category |
+| 109 | done 2026-12-31 | water-cycle-game | Water Cycle Journey | life | 9-10 | guide a water drop through evaporation, condensation, precipitation and collection by changing heat and wind; facts from NOAA or USGS pages | activities category |
 | 110 | todo | recipe-fractions-game | Recipe Scaler Kitchen | life, math | 9-10 | double and halve a recipe by pouring measuring cups; 3 recipes with fractions of a cup | activities category |
 | 111 | todo | sorting-game | Toy Box Sort | brain | 3-5 | sort toys by color, then by shape, then by size into bins | activities category |
 | 112 | todo | path-coding-game | Robot Path Coder | brain | 6-8, 9-10 | plan a list of arrow commands so a robot reaches the battery; loops in level 3 | activities category |
