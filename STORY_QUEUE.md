@@ -83,7 +83,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 72 | todo | the-white-seal | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Never giving up on finding a safe home, told gently |
 | 73 | todo | how-the-whale-got-his-throat | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Thinking your way out of trouble |
 | 74 | todo | the-butterfly-that-stamped | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Confident reader | Not bragging, and keeping peace at home |
-| 75 | todo | the-ready-for-school-race | Good Habits | original | Read aloud | Getting ready in the morning, links to morning routine chart |
+| 75 | done 2027-01-01 | the-ready-for-school-race | Good Habits | original | Read aloud | Getting ready in the morning, links to morning routine chart |
 | 76 | todo | the-water-bottle-buddy | Good Habits | original | Early reader | Drinking water during the day, CDC facts |
 | 77 | todo | the-library-book-promise | Good Habits | original | Early reader | Taking care of borrowed things |
 | 78 | todo | the-coat-flip-trick | Good Habits | original | Read aloud | Learning to do things by yourself |
