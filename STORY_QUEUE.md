@@ -78,7 +78,7 @@ The daily story run takes 2 rows a day (3 until 2026-11-30). Rules:
 | 67 | done 2026-12-29 | the-golden-goose | Classic Tales | classic: Brothers Grimm | Confident reader | Kindness to strangers comes back to you |
 | 68 | done 2026-12-30 | the-princess-and-the-pea | Classic Tales | classic: Hans Christian Andersen | Early reader | Noticing small things and being yourself |
 | 69 | done 2026-12-31 | the-dog-and-his-reflection | Classic Tales | classic: Aesop's Fables | Read aloud | Being happy with what you have |
-| 70 | todo | the-milkmaid-and-her-pail | Classic Tales | classic: Aesop's Fables | Early reader | Dream big, but take one step at a time |
+| 70 | done 2027-01-02 | the-milkmaid-and-her-pail | Classic Tales | classic: Aesop's Fables | Early reader | Dream big, but take one step at a time |
 | 71 | todo | how-the-rhinoceros-got-his-skin | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Good manners and sharing food |
 | 72 | todo | the-white-seal | Jungle Tales | classic: Rudyard Kipling, The Jungle Book (1894) | Confident reader | Never giving up on finding a safe home, told gently |
 | 73 | todo | how-the-whale-got-his-throat | Jungle Tales | classic: Rudyard Kipling, Just So Stories (1902) | Early reader | Thinking your way out of trouble |
