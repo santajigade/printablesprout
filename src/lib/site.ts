@@ -40,7 +40,7 @@ export const OCCASIONS = [
   { name: 'Thanksgiving', slug: 'thanksgiving', next: '2027-11-25', label: 'Thanksgiving is Thursday, November 25' },
   { name: 'Christmas', slug: 'christmas', next: '2027-12-25', label: 'Christmas is Saturday, December 25' },
   { name: 'Winter', slug: 'winter', next: '2027-12-21', label: 'Winter break activities' },
-  { name: 'New Year', slug: 'new-year', next: '2027-01-01', label: 'New Year is Friday, January 1' },
+  { name: 'New Year', slug: 'new-year', next: '2028-01-01', label: 'New Year is Saturday, January 1' },
   { name: "Valentine's Day", slug: 'valentines-day', next: '2027-02-14', label: "Valentine's Day is Sunday, February 14" },
   { name: "St. Patrick's Day", slug: 'st-patricks-day', next: '2027-03-17', label: "St. Patrick's Day is Wednesday, March 17" },
   { name: 'Easter', slug: 'easter', next: '2027-03-28', label: 'Easter is Sunday, March 28' },
