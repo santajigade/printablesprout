@@ -2217,6 +2217,29 @@ export const GAMES: Game[] = [
     ],
     related: ['winter-color-by-number', 'number-tracing-1-to-10'],
   },
+  {
+    slug: 'alphabetical-order-game', name: 'Olive\'s ABC Bookshelf', blurb: 'Help Olive the librarian owl shelve her new books in ABC order. Drag books by first letter, then close letters, then by the second letter.',
+    ageLabel: 'Ages 6 to 8', ages: ['6-8'], minAge: 5, maxAge: 8, subjects: ['english'],
+    sheet: '/alphabet-tracing-practice/', sheetName: 'Alphabet tracing practice',
+    alt: 'A purple owl with round glasses next to a wooden bookcase with five colorful books marked A, B, C, D and E',
+    title: 'Alphabetical Order Game: ABC Bookshelf for Ages 6 to 8',
+    description: 'Free alphabetical order game for ages 6 to 8. Drag books onto Olive the owl\'s shelf in ABC order by first letter, close letters and second letter.',
+    keywords: 'alphabetical order game, abc order game, alphabetical order for kids, abc order by second letter, 1st grade alphabet game, 2nd grade abc order',
+    h1: 'Olive\'s ABC Bookshelf: Put Words in Alphabetical Order',
+    intro: 'Olive the librarian owl has a cart full of new books, and every shelf in her library has to be in ABC order. Your child drags each book to its spot on the shelf, from A on the left to Z on the right, and every finished shelf fills a nook in Olive\'s big bookcase.',
+    sections: [
+      { h: 'How to shelve a cart of books', html: '<ol><li>Look at the books on the blue cart. Each one has a word and a small picture on the cover, with the first letter in red.</li><li>Find the book that comes first in the ABC. Drag it up to the shelf spot where it belongs, or tap the book and then tap the spot.</li><li>If the spot is right, the book drops into place and Olive hops. If it is wrong, the book slides back to the cart and Olive explains which letter comes first, such as "fox comes before goat because f comes before g".</li><li>When every spot is full, the books bounce from left to right and the shelf goes into Olive\'s bookcase. Eight shelves fill the bookcase and finish the level.</li></ol><p>A wrong try never takes away a book that is already shelved, so children can experiment without losing progress. The ABC strip above the shelf is there to check the order at any time.</p>' },
+      { h: 'Which letter decides? Three levels, three steps', html: '<table><thead><tr><th>Level</th><th>Example cart</th><th>What your child has to notice</th></tr></thead><tbody><tr><td>1 First letter</td><td>zebra, cat, moon</td><td>Only the first letter matters. The first letters light up on the ABC strip in the same color as their books.</td></tr><tr><td>2 Close letters</td><td>kite, lion, juice, moon, nut</td><td>The first letters sit close together, so children have to know the order without the strip lighting up: j, k, l, m, n.</td></tr><tr><td>3 Second letter</td><td>bus, bat, bird, boat</td><td>Every word starts with b, so the second letter decides: a, i, o, u gives bat, bird, boat, bus. Later carts mix words that share a first letter with words that do not.</td></tr></tbody></table><p>Level 3 is the step many children find hard on paper, because they stop after the first letter. In the game, the second letter is colored purple on every cover, and Olive\'s hints say exactly which letter to compare.</p>' },
+      { h: 'A real bookshelf version for home or class', html: '<p>Pick five picture books from your own shelf and lay them on the floor with the titles showing. Ask your child to put them in ABC order by the first word of the title, then check together by singing the alphabet and pointing. To make it harder, choose books whose titles start with the same letter. In a classroom, hand each child a card with a word on it and let the group line up in ABC order without talking, then read the line aloud from left to right.</p><p>Short daily practice works better than one long session. One level takes about ten minutes, so a level a day across three days covers the whole game, and a replay later in the week shows how much faster your child has become.</p>' },
+      { h: 'More letter practice on paper and on screen', html: '<p>For handwriting practice, print the <a href="/alphabet-tracing-practice/">alphabet tracing practice</a> sheet and have your child trace the letters in order. Olive has a cousin on the <a href="/owl-coloring-page/">owl coloring page</a>, which makes a calm break after a level. Children who still mix up letter shapes can start with <a href="/games/letter-recognition-game/">the letter recognition game</a>, and <a href="/games/spelling-builder/">the spelling builder</a> is a good next step once ABC order feels easy.</p>' },
+    ],
+    faq: [
+      { q: 'What does alphabetical order mean?', a: 'It means putting words in the same order as the letters of the alphabet, from A to Z. You look at the first letter of each word. If two words start with the same letter, you look at the second letter, then the third, until the letters are different.' },
+      { q: 'How do I explain ABC order by the second letter?', a: 'Cover the first letter of each word with a finger. If all the first letters match, the words are sorted by the letters that are left. For bat, bed and bus, covering the b leaves a, e and u, so the order is bat, bed, bus.' },
+      { q: 'My child can sing the alphabet but still gets stuck. What helps?', a: 'Singing the whole song to find one letter is slow. Point to letters on a printed alphabet strip or the strip in the game, and practice small chunks such as what comes after m or what comes before t. Level 2 of this game gives exactly that kind of practice.' },
+    ],
+    related: ['alphabet-tracing-practice', 'owl-coloring-page'],
+  },
 ];
 
 export const gameBySlug = (s: string) => GAMES.find((g) => g.slug === s);

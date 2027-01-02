@@ -109,7 +109,7 @@ Subjects: math, english, hindi-marathi, life, brain. Ages: 3-5, 6-8, 9-10.
 | 99 | done 2026-12-30 | counting-by-tens-game | Bead String Tens | math | 3-5, 6-8 | slide beads in groups of ten on an abacus string to show a number | number-tracing-1-to-10 |
 | 100 | done 2026-12-29 | homophones-game | Homophone Hotel | english | 9-10 | check guests into the right room: their, there, they're; to, too, two; pick by meaning in a sentence; 3 floors | activities category |
 | 101 | done 2026-12-30 | reading-comprehension-game | Clue Reader Detective | english | 9-10 | read a short original mystery in 4 parts and collect clues to answer who, where and why; 3 cases | activities category |
-| 102 | todo | alphabet-order-game | ABC Bookshelf | english | 6-8 | drag books onto a shelf in alphabetical order, then by second letter | activities category |
+| 102 | done 2027-01-02 | alphabetical-order-game | ABC Bookshelf (Olive's ABC Bookshelf) | english | 6-8 | drag books onto a shelf in alphabetical order, then by second letter | activities category |
 | 103 | todo | vowel-sounds-game | Short Vowel Soup | english | 3-5, 6-8 | drop the missing vowel into a soup pot to finish CVC picture words | activities category |
 | 104 | done 2027-01-01 | hindi-numbers-to-50-game | Hindi Ginti 21 to 50 (Bindu's Bead Bazaar) | hindi-marathi | 6-8, 9-10 | build Hindi number words by tens and ones and match them to bead counts; verify every word in 2 sources | activities category |
 | 105 | todo | marathi-animals-game | Marathi Animal Farm | hindi-marathi | 3-5 | lead each animal to its pen when its Marathi name is read; verify words in 2 dictionaries | activities category |
